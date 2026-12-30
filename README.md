@@ -1,8 +1,6 @@
-# Contoh Undangan Digital
+# Katalog Undangan Digital
 
 Platform undangan pernikahan digital: pilih desain, pesan paket, isi sendiri, lalu bagikan tautannya.
-
-> Repo portofolio. Nama usaha "Contoh" dan logonya fiktif. Nama pasangan, rekening, dan ulasan di dalamnya fiktif.
 
 ## Tampilan
 
