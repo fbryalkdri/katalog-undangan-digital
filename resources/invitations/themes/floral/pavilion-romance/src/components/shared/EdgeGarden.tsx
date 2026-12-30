@@ -1,0 +1,2 @@
+import PaintedBotanical from "./PaintedBotanical";
+export default function EdgeGarden({sides=["left","right"],width="clamp(88px,24vw,148px)",opacity=.45,zIndex=1}:{sides?:("left"|"right")[];width?:string;opacity?:number;zIndex?:number}) {return <>{sides.map((s,i)=><div key={s} aria-hidden="true" data-enter={s} className="pavilion-edge-garden" style={{[s]:-24,width,opacity,zIndex,transform:s==="right"?"scaleX(-1)":undefined}}><PaintedBotanical file="LushSideGarden.webp" sway={i}/></div>)}</>;}

@@ -1,0 +1,149 @@
+{
+  "templateId": "sage-amour-scroll",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "path": "public/images/demo-couple.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 204408,
+      "sha256": "b0a2e18c83e76cdac38179487e3462995e7cd0bc4fbe49d969ed7f8ef5b22079",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/demo-walk.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "bytes": 213358,
+      "sha256": "0a7a67bbae9e3ed1a029260d3cdeee34c0278b69d4e6467961413672d9255b18",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/eucalyptus.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 720,
+        "height": 480
+      },
+      "transparent": true,
+      "bytes": 81448,
+      "sha256": "482e7fc7699db5f2fd357967a0e6ae9e124bccb452b5e010bc80c7d2cd8166fa",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/sage-wash.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 600,
+        "height": 900
+      },
+      "transparent": true,
+      "bytes": 76268,
+      "sha256": "d9622d4a7cf7c3e1a4952ebba60654eec6aac23214c05a1daf73934bf7804eed",
+      "source": "Original built-in imagegen asset for Sage Amour",
+      "licenseStatus": "generated"
+    },
+    {
+      "path": "public/images/paper-grain.svg",
+      "format": "svg",
+      "bytes": 324,
+      "sha256": "c0eb104b183a0b32437a5fe42f039d7b48b62ec00016560029ffcf1f644c9253",
+      "source": "Original Contoh code-native stationery layout/texture",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/audio/sage-letter.wav",
+      "format": "wav",
+      "bytes": 512044,
+      "sha256": "5f9ab3b659daecf3e17ff4785f311fe7999223984d0c9236a0077d872821551f",
+      "source": "Original synthesized Contoh demo phrase",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/video/garden-moments.webm",
+      "format": "webm",
+      "bytes": 1139640,
+      "sha256": "3d89c8de07f4a1048b20b4159ac5946ffe5b978bd7101b7f0adad70403c552b4",
+      "source": "Original local film generated from Sage Amour photos",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/components/Ornaments.tsx",
+      "format": "tsx",
+      "bytes": 1760,
+      "sha256": "5f4781e50deabd8896c1c9a6c034479a86601eefc4a1e6b92f55fb3b4b1eefd8",
+      "source": "Existing Contoh line-icon kit with Sage Amour eucalyptus composition",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "src/app/globals.css",
+      "format": "css",
+      "bytes": 22681,
+      "sha256": "24b60a59cd7e083dca41f6680593719de32fceb1d3283042151f2ffdac7d2cb3",
+      "source": "Original Contoh code-native stationery layout/texture",
+      "licenseStatus": "owned"
+    },
+    {
+      "path": "public/icon.png",
+      "purpose": "Contoh branding in the Twilight-style closing bar; unchanged original brand asset",
+      "format": "png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 153187,
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f",
+      "source": "Existing Contoh icon copied from Twilight Castle",
+      "licenseStatus": "existing-brand-asset"
+    },
+    {
+      "path": "public/images/demo-rings-bouquet.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 1200,
+        "height": 900
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 125296,
+      "sha256": "5627ac7569434680bc8d9202dc4064cf37481f088fee3206a0f540358fa8d9e6"
+    },
+    {
+      "path": "public/images/demo-garden-celebration.webp",
+      "format": "webp",
+      "dimensions": {
+        "width": 960,
+        "height": 1200
+      },
+      "transparent": false,
+      "source": "Original AI-generated editorial wedding photograph made with imagegen for the elegant masters",
+      "licenseStatus": "generated",
+      "purpose": "Illustrative catalog gallery; never used as fallback customer media",
+      "bytes": 325162,
+      "sha256": "367ccbf7f1cb9df4549479651b9879c4c80c9f0a348c97f23933f5b9d6e8cb22"
+    }
+  ],
+  "platformFonts": [
+    {
+      "url": "/assets/fonts/PlayfairDisplaySC-Regular.ttf",
+      "source": "Existing Contoh font; accompany distribution with its font license"
+    },
+    {
+      "url": "/assets/fonts/MazzardM-Regular.otf",
+      "source": "User-provided Contoh font; commercial license not independently verified"
+    }
+  ]
+}

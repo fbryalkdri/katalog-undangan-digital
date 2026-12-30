@@ -1,0 +1,41 @@
+/* Wisteria Glasshouse opening: the first frame of the renderer's cover stage — the garden by the fountain
+   (scaled 1.18 about the stage's vanishing point, 50% 46%) and a frosted glass pane with an arched top, wisteria
+   at its shoulders and hydrangeas at its sill — plus the guest's name and the button. Pane geometry matches the
+   stage's .wg-stage-copy exactly (a 702 × 1300 composition, sizes in cqw), so on "Buka Undangan" the pane fades
+   (350ms) while the whole scene dissolves (450ms from 150ms) onto the stage, which clears its own pane and then
+   dollies back through the stone arch into the glass conservatory. */
+.contoh-opening[data-cover=wisteria-glasshouse]{--wgo-ink:#6E7447;--wgo-muted:#6B6650;--wgo-cream:#FDFBF7;--wgo-lilac:#9C88C4;background:#F4F0EA!important;color:var(--wgo-ink);overflow:hidden;opacity:1;transition:opacity .45s cubic-bezier(.45,0,.25,1) .15s,visibility 0s linear .6s}
+.contoh-opening[data-cover=wisteria-glasshouse]::before,.contoh-opening[data-cover=wisteria-glasshouse]::after{display:none!important}
+.contoh-opening[data-cover=wisteria-glasshouse][data-state=leaving]{transform:none!important;opacity:0!important;pointer-events:none}
+.contoh-opening[data-cover=wisteria-glasshouse][data-state=leaving] .wgo-pane{opacity:0;transition:opacity .35s ease-in}
+.wgo-scene{position:relative;width:100%;height:100%;min-height:100dvh;overflow:hidden}
+.wgo-garden{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform-origin:50% 46%;scale:1.18}
+.wgo-composition{position:absolute;left:50%;top:50%;width:min(100%,calc(100dvh*702/1300),520px);aspect-ratio:702/1300;translate:-50% -50%;container-type:inline-size}
+.wgo-pane{position:absolute;top:11%;left:8%;right:8%;bottom:9.5%;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18cqw 7cqw 22cqw;text-align:center;border-radius:50% 50% 2cqw 2cqw/38cqw 38cqw 2cqw 2cqw;background:linear-gradient(#FDFBF7EB,#FDFBF7DB);-webkit-backdrop-filter:blur(4px) saturate(1.05);backdrop-filter:blur(4px) saturate(1.05);box-shadow:0 0 0 1px #FFFFFFB3 inset,0 4cqw 9cqw -5cqw #4A453680}
+.wgo-pane::before,.wgo-pane::after{content:"";position:absolute;pointer-events:none}
+.wgo-pane::before{inset:2.2cqw;border:1px solid #CDBF9F;border-radius:50% 50% 1cqw 1cqw/36cqw 36cqw 1cqw 1cqw}
+.wgo-pane::after{inset:3.3cqw;border:1px solid #D7CBE6;border-radius:50% 50% .6cqw .6cqw/35cqw 35cqw .6cqw .6cqw}
+.wgo-pane>*{position:relative;z-index:1}
+.wgo-pane>.wgo-sprig{position:absolute;top:7cqw;width:21cqw;height:auto;z-index:2}
+.wgo-sprig-left{left:-8cqw}
+.wgo-sprig-right{right:-8cqw;scale:-1 1}
+.wgo-pane>.wgo-butterfly{position:absolute;left:50%;top:7.5cqw;width:9cqw;height:auto;translate:-50% 0;rotate:-8deg}
+.wgo-pane>.wgo-cluster{position:absolute;left:-7cqw;right:-7cqw;bottom:-13cqw;width:calc(100% + 14cqw);height:auto;z-index:2;filter:drop-shadow(0 2cqw 2.4cqw #4A453633)}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-caps{margin:0;font:600 3.1cqw/1.5 'Cormorant Garamond',Georgia,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--wgo-muted)}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-caps-large{margin-top:.6cqw;font-size:6.4cqw;font-weight:500;letter-spacing:.16em;line-height:1.15;color:var(--wgo-ink)}
+.wgo-flourish{display:flex;align-items:center;gap:2.4cqw;margin:3.2cqw 0;color:var(--wgo-lilac)}
+.wgo-flourish::before,.wgo-flourish::after{content:"";width:15cqw;height:1px;background:linear-gradient(90deg,#9C88C400,#9C88C4)}
+.wgo-flourish::after{background:linear-gradient(90deg,#9C88C4,#9C88C400)}
+.wgo-flourish i{width:1.7cqw;height:1.7cqw;rotate:45deg;border:1px solid currentColor;box-shadow:-2.6cqw 2.6cqw 0 -.6cqw #D9A3AE,2.6cqw -2.6cqw 0 -.6cqw #D9A3AE}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-names{display:grid;margin:0;padding:0 .1em;max-width:none;font:400 16cqw/.98 'Imperial Script',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--wgo-ink)!important;text-shadow:none}
+.wgo-names span:first-child{translate:-7% 0}
+.wgo-names span:last-child{translate:7% 0}
+.wgo-amp{display:block;font-size:.5em;line-height:1.1;color:var(--wgo-lilac)}
+.wgo-date{font:700 3.6cqw/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:var(--wgo-muted)}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-guest{display:grid;gap:.6cqw;margin:4.4cqw 0 0;font:700 5cqw/1.25 'Cormorant Garamond',Georgia,serif;color:var(--wgo-ink);overflow-wrap:anywhere}
+.wgo-guest small{font:600 2.9cqw/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.22em;text-transform:uppercase;color:#76705E}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-button{min-height:44px;margin-top:4cqw;padding:3cqw 8cqw;border:0;border-radius:999px;background:var(--wgo-ink);color:var(--wgo-cream);font:600 3.9cqw/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 3cqw 5cqw -3cqw #4A4536;cursor:pointer}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-button:disabled{opacity:.6;cursor:progress}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-button:focus-visible{outline:2px solid var(--wgo-ink);outline-offset:4px}
+.contoh-opening[data-cover=wisteria-glasshouse] .wgo-demo{margin:2cqw 0 0;font:500 2.8cqw/1.4 'Cormorant Garamond',Georgia,serif;color:var(--wgo-muted)}
+@media (prefers-reduced-motion:reduce){.contoh-opening[data-cover=wisteria-glasshouse]{transition:none}}

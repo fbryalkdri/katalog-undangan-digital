@@ -1,0 +1,9 @@
+{
+  "name": "contoh-balairung-seri",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs balairung-seri",
+    "typecheck": "node typecheck.mjs"
+  }
+}

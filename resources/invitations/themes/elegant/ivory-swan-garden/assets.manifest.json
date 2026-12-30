@@ -1,0 +1,360 @@
+{
+  "templateId": "ivory-swan-garden",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/ivory-swan-garden",
+  "reference": "workspace-references: Pinterest video pin 1020206121860288983 (ivory envelope / swan garden film), analysed frame by frame",
+  "referenceLimit": "Composition, palette and camera timing were studied from the reference film. No reference frame, ornament or photo is copied; every painted slot is an original ImageGen render made for Ivory Swan Garden.",
+  "replaceableSlots": "Every painted WebP keeps its role in its name (isg-lace-card, isg-oval-frame, isg-swans…). A new render with the same name, a transparent background and the same proportions replaces it without code changes; run build-assets.mjs on the PNG renders.",
+  "assets": {
+    "audio/isg-spring-path.wav": {
+      "bytes": 6467412,
+      "source": "resources/invitations/themes/floral/flower-garden/public/audio/fg-spring-path.wav",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "icon.png": {
+      "bytes": 153187,
+      "source": "resources/invitations/themes/floral/conte-fleuri-scroll/public/icon.png",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Renderer icon"
+    },
+    "images/isg-bouquet.webp": {
+      "width": 900,
+      "height": 415,
+      "bytes": 125228,
+      "sha256": "e99c395f0b388241978e967c6f641b06107e13fc485d586c196b2b80ace50cd3",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Buket mawar putih, mawar kuning pucat dan anggrek di kaki kartu renda, galeri dan busana"
+    },
+    "images/isg-butterfly-pearl.webp": {
+      "width": 260,
+      "height": 211,
+      "bytes": 22236,
+      "sha256": "a0a9b1ed772ccdafe730015eed76469d317dd561ca39665d0ab3f7f7f01ef815",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kupu-kupu mutiara kedua dengan sayap ekor walet"
+    },
+    "images/isg-butterfly.webp": {
+      "width": 240,
+      "height": 183,
+      "bytes": 17982,
+      "sha256": "ab51e054943e1ddf4f028896feaff2600d4e29268e485e3e807d87c2c0d31f24",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kupu-kupu ivory tembus pandang yang terbang melintas"
+    },
+    "images/isg-calendar-plaque.webp": {
+      "width": 960,
+      "height": 745,
+      "bytes": 97972,
+      "sha256": "559b9c0afa5e69397f04661b211bb0a617e03a2dda1c0fcb000c722b7a29f6d8",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Plakat oval renda dengan ornamen sepasang angsa; kalender bulan pernikahan dicetak di atasnya"
+    },
+    "images/isg-cartouche.webp": {
+      "width": 960,
+      "height": 660,
+      "bytes": 85550,
+      "sha256": "d78a74b6abf733786446d557e6373359febf5a0d7791db7f91a81c0b79770b1c",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Plakat kartus barok untuk motto sampul serta judul sambutan, RSVP dan penutup"
+    },
+    "images/isg-colonnade-front.webp": {
+      "width": 1200,
+      "height": 333,
+      "bytes": 102514,
+      "sha256": "5e618acd4b759ae65c0ea4dc72cabf21c5486a30774aa9942d7ecae92714eeaa",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lapis depan pagar marmer dan pot mawar untuk penutup"
+    },
+    "images/isg-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-bride.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-couple.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-3.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-4.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-5.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-6.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-7.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-8.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-groom.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-poster.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/isg-envelope-liner.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 93506,
+      "sha256": "d2db5f0c0673b79238da7186d8a5a0da959faf5da5f7d7aeff4c31ac468bc905",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kertas lapisan dalam amplop: damask emboss mawar dan angsa, terlihat saat tutup terbuka"
+    },
+    "images/isg-flower-cluster.webp": {
+      "width": 900,
+      "height": 599,
+      "bytes": 230454,
+      "sha256": "4b95c7f49b6d05624b43d159ee969ecaf2388ba7dd0818a13a1d8777123d1fb8",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gugusan mawar putih, lisianthus dan baby breath di belakang foto dan plakat"
+    },
+    "images/isg-garden-backdrop.webp": {
+      "width": 1080,
+      "height": 1890,
+      "bytes": 151326,
+      "sha256": "ef073d388011c6e6d7ae36712e51c3b01194629d2489e3bbc7d2092f5ad08ea5",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lukisan taman klasik: kolonade marmer, gazebo berkubah, air terjun dan pepohonan; tetap di belakang semua halaman dan menjadi latar panggung sampul"
+    },
+    "images/isg-lace-card.webp": {
+      "width": 820,
+      "height": 1039,
+      "bytes": 205916,
+      "sha256": "0757a5cf8fa5592c50f736d40b6e86ffa959f8801d59707cf6daa37b6576d715",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kartu renda potong dengan bunga emboss; keluar dari amplop dan memuat nama pasangan"
+    },
+    "images/isg-oval-frame.webp": {
+      "width": 720,
+      "height": 914,
+      "bytes": 107682,
+      "sha256": "8c72cebac1ed663209cf9cc573751faef40c352f7ae9f7b96b13e37653b98fc4",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai oval barok berjendela transparan untuk foto pasangan, mempelai dan kisah"
+    },
+    "images/isg-paper-pearl.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 71946,
+      "sha256": "918c81adefdf95609919253045cffce3e9a96764ab95f9e17fc808db77a6f231",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tekstur kertas amplop mutiara (tile) untuk badan, kantong dan tutup amplop CSS"
+    },
+    "images/isg-pearl-garland.webp": {
+      "width": 1100,
+      "height": 243,
+      "bytes": 38548,
+      "sha256": "6b1464bbd4f1499b9c5a3bc00de1b98f3606802b7da0d3711101a38a6bd59ba2",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian mutiara dan bunga kecil yang menjuntai di plakat kalender dan turut mengundang"
+    },
+    "images/isg-petal.webp": {
+      "width": 96,
+      "height": 91,
+      "bytes": 3652,
+      "sha256": "8c422cd10949d6071ff110a68f20bbe14f49c7612135ef4e7c3d61a9997347ce",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelopak mawar putih untuk partikel jatuh"
+    },
+    "images/isg-ribbon-bow.webp": {
+      "width": 480,
+      "height": 458,
+      "bytes": 37874,
+      "sha256": "a9c1b8b9ce83c2fd3b2f218583c7843a483c5347de2b246c7e12a9e3e22c7567",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pita satin gading dengan simpul mutiara pengikat buket dan kartu rekening"
+    },
+    "images/isg-rose-spray.webp": {
+      "width": 700,
+      "height": 1004,
+      "bytes": 165350,
+      "sha256": "0bd1401216c8d30a7a77b02c64f3a7054eb16096f5e96d9e0aff2796ef78c910",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian mawar gading dan eukaliptus untuk sudut atas panggung, salam dan penutup"
+    },
+    "images/isg-sparkle.webp": {
+      "width": 200,
+      "height": 204,
+      "bytes": 6622,
+      "sha256": "06d2045b7a717790c7b6b6c40cadd00efe2957dd7c2a0babee6307cdb99a3e3f",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kilau cahaya emas pucat yang menandai ornamen saat mendarat"
+    },
+    "images/isg-sprig.webp": {
+      "width": 320,
+      "height": 1044,
+      "bytes": 74016,
+      "sha256": "cb0b39626fddfa0f019fa3539fab99e955f00424e0bca3a44e619960abf31709",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tangkai bunga putih kecil yang bergoyang di sisi kartu dan kartu acara"
+    },
+    "images/isg-swans.webp": {
+      "width": 900,
+      "height": 459,
+      "bytes": 75292,
+      "sha256": "6131826d9fa2618e3f6713cb912f35ef281765360509ac1fb27c2d5ff0c4f38b",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sepasang angsa porselen yang lehernya membentuk hati"
+    },
+    "images/isg-wax-seal.webp": {
+      "width": 360,
+      "height": 365,
+      "bytes": 31334,
+      "sha256": "ba9e3a5cfcf7c542c2587f3c3d5742d3e37b2ba80ae114afea9b6e3cfcedc343",
+      "source": "Original ImageGen illustration for Ivory Swan Garden (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Segel lilin emas bermotif mawar di ujung tutup amplop; juga hiasan kartu acara dan hadiah"
+    },
+    "opening.css": {
+      "bytes": 5810,
+      "source": "Written for Ivory Swan Garden",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Opening scene styles"
+    },
+    "video/isg-pre-wedding.webm": {
+      "bytes": 6108450,
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    }
+  }
+}

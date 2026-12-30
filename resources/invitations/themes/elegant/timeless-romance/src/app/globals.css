@@ -1,0 +1,353 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Timeless Romance — an evening theatre after the reference: a dark room (#17130E), oxblood velvet (#48110C), aged brass
+ * and ivory paper. Few objects, much darkness: frames, curtains and chandelier are plain carved metal and cloth, flowers
+ * appear once per scene. Scenes hand over through cloth and paper — a valance hanging over the room before it, the
+ * day's panel standing still between curtains while its pages pass, a torn edge, a waved hem. Ornaments take 2.5–3
+ * seconds and arrive one after another (see Stationery `aos`).
+ */
+:root{--bg:#17130E;--surface:#E7E4DB;--surface2:#48110C;--text:#E7E4DB;--textMuted:#BDB29A;--textDim:#8E8370;--accent:#A29166;--gold:#B8A274;--goldLight:#E3D3A6;--goldDim:#7E6E4C;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:Jost,Arial,sans-serif;--font-script:'Imperial Script','Great Vibes','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-display);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote{margin:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--goldLight);outline-offset:4px}
+
+.tr-master{--w-arch:16.6% 15.9% 19.0% 15.6%;--w-mirror:18.4% 13.8% 10.4% 13.7%;--w-portrait:9.6% 12.6% 9.7% 12.6%;--w-landscape:14.6% 9.6% 13.9% 9.6%;--r-arch:900/1386;--r-mirror:900/1419;--r-portrait:800/1083;--r-landscape:1000/713;--r-cartouche:800/259;--ink:#3A2E24;--wine:var(--surface2);--tr-ease:ease;--tr-play:paused;position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:500 17px/1.6 var(--font-display)}
+.tr-master .contoh-slideshow{height:100%;width:100%}
+.tr-master [data-scroll-reader]{scrollbar-width:none;background:var(--bg)}.tr-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.tr-master [data-continuous-sections] .master-slide{min-height:0}
+.tr-master .master-stage{overflow-x:hidden}
+.tr-master .master-slide{overflow:visible}
+
+/* ——— Shared type ——— */
+.tr-sec{position:relative;padding:96px 26px;text-align:center;isolation:isolate;overflow:clip;background:var(--bg)}
+.tr-script{font:400 clamp(46px,14cqw,60px)/1.12 var(--font-script);color:var(--accent);overflow-wrap:anywhere;text-wrap:balance;padding:.12em .2em .1em}
+.tr-eyebrow{font-size:17px;color:var(--text)}
+.tr-lede{max-width:320px;margin:14px auto 0;color:var(--text);text-wrap:pretty}
+.tr-prose{white-space:pre-line;overflow-wrap:anywhere;text-wrap:pretty}
+.tr-note{font-size:14px;line-height:1.5;color:var(--textMuted)}
+.tr-hashtag{color:var(--text)}
+.tr-caps{font:500 17px/1.5 var(--font-display);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.tr-art{display:block;pointer-events:none;user-select:none}.tr-art>img{display:block;width:100%;height:auto}
+.tr-button,.tr-text-button{display:inline-flex;justify-content:center;align-items:center;min-height:46px;max-width:100%;padding:10px 26px;border:0;border-radius:999px;background:var(--accent);color:#17130E;font:600 17px/1.3 var(--font-display);text-decoration:none;transition:filter .3s ease,transform .3s ease}
+.tr-button:hover{filter:brightness(1.1)}.tr-button:active{transform:scale(.98)}
+.tr-button-dark{background:#56483B;color:#F1EDE3}
+.tr-text-button{min-height:44px;padding:8px 2px;background:none;color:inherit;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+.tr-feedback{display:block;min-height:1em;font-size:15px;line-height:1.5;margin-top:8px;overflow-wrap:anywhere}
+.tr-photo-fallback{display:grid;place-items:center;width:100%;height:100%;background:#2A221A;font:400 56px var(--font-script);color:var(--accent)}
+.tr-ivory-card{position:relative;max-width:400px;margin:34px auto 0;padding:28px 24px;background:var(--surface);color:var(--ink);border-radius:16px;text-align:left}
+
+/* ——— Frames: the photo sits in the opening, the carved metal above it ——— */
+.tr-arch,.tr-mirror,.tr-gilt{position:relative;isolation:isolate}
+.tr-arch{aspect-ratio:var(--r-arch)}.tr-mirror{aspect-ratio:var(--r-mirror)}.tr-gilt-portrait{aspect-ratio:var(--r-portrait)}.tr-gilt-landscape{aspect-ratio:var(--r-landscape)}
+.tr-arch-window,.tr-mirror-window,.tr-gilt-window{position:absolute;overflow:hidden;background:#2A221A}
+.tr-arch-window{inset:var(--w-arch);-webkit-mask:url(/assets/renderers/timeless-romance/images/hero-arch-mask.webp) 0 0/100% 100%;mask:url(/assets/renderers/timeless-romance/images/hero-arch-mask.webp) 0 0/100% 100%}
+.tr-mirror-window{inset:var(--w-mirror);-webkit-mask:url(/assets/renderers/timeless-romance/images/tr-mirror-mask.webp) 0 0/100% 100%;mask:url(/assets/renderers/timeless-romance/images/tr-mirror-mask.webp) 0 0/100% 100%}
+.tr-gilt-portrait .tr-gilt-window{inset:var(--w-portrait)}.tr-gilt-landscape .tr-gilt-window{inset:var(--w-landscape)}
+.tr-arch-frame,.tr-mirror-frame,.tr-gilt-frame{position:absolute;inset:0;z-index:1}
+.tr-arch-window img,.tr-mirror-window img,.tr-gilt-window img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.tr-master[data-ambient=on] :is(.tr-arch-window,.tr-mirror-window) img{animation:tr-look 16s ease-in-out infinite alternate;animation-play-state:var(--tr-play)}
+@keyframes tr-look{from{transform:scale(1.01)}to{transform:scale(1.07)}}
+
+/* ——— Curtains, light ——— */
+.tr-drapes{position:absolute;inset:0;pointer-events:none}
+.tr-drape{position:absolute;top:0}.tr-drape-left{left:0}.tr-drape-right{right:0;scale:-1 1}
+.tr-chandelier{position:absolute;left:50%;translate:-50% 0}
+.tr-chandelier>img{transform-origin:50% 0}
+.tr-chandelier::before{content:"";position:absolute;inset:0 -20%;border-radius:50%;background:radial-gradient(circle,#E9B96326,transparent 62%);pointer-events:none}
+.tr-candles{position:absolute;display:block}.tr-candles>img{display:block;width:100%;height:auto}
+.tr-flame{position:absolute;width:20%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#FFDf9a88 0,#FFC46426 40%,transparent 70%);mix-blend-mode:screen;pointer-events:none}
+.tr-flame-1{left:32%;top:4%}.tr-flame-2{left:14%;top:21%}.tr-flame-3{left:45%;top:39%}
+.tr-smoke{position:absolute;left:28%;top:-34%;width:12%;height:36%;pointer-events:none}.tr-smoke i{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e8e2d655,transparent 68%);opacity:0}
+
+/* ——— Cover ——— */
+.tr-cover{position:relative;min-height:100svh;padding:0 20px 90px;text-align:center;overflow:clip;isolation:isolate;background:radial-gradient(ellipse 80% 40% at 50% 40%,#231C14,var(--bg) 76%)}
+.tr-cover .tr-drape{width:min(50cqw,250px)}
+.tr-cover .tr-chandelier{top:0;width:min(34cqw,160px);z-index:1}
+.tr-cover .tr-monogram{position:relative;z-index:1;padding-top:min(41cqw,190px)}
+.tr-cover-stage{position:relative;z-index:2;width:min(66cqw,300px);margin:14px auto 0}
+.tr-cover-roses{position:absolute;left:-21%;bottom:-9%;width:46%;z-index:3}
+.tr-cover-peonies{position:absolute;right:-19%;bottom:25%;width:44%;z-index:-1}
+.tr-cover-candles{right:-23%;bottom:-1%;width:51%;z-index:3}
+.tr-cover[data-has-photo=false] .tr-cover-stage{min-height:210px}
+.tr-cover-copy{position:relative;z-index:3;margin-top:46px}
+.tr-monogram{display:flex;justify-content:center;font:400 46px/1 var(--font-script);color:var(--gold);height:64px;box-sizing:content-box}
+.tr-monogram span:last-child{margin-left:-.42em;margin-top:.26em}
+.tr-names{display:grid;font-size:min(clamp(54px,17cqw,72px),195cqw/var(--word,1));line-height:1.18}
+.tr-names span:last-child{padding-left:.9em}
+.tr-date{margin-top:8px;color:var(--text)}
+.tr-guest{display:grid;margin-top:22px;line-height:1.4}.tr-guest small{font-size:15px;color:var(--textMuted)}.tr-guest strong{font-weight:600;font-size:19px}
+
+/* ——— Greeting: an ivory card, two small paintings on the wall beside it ——— */
+.tr-greeting{padding:40px 24px 150px;text-align:left}
+.tr-quote-card{position:relative;width:min(70cqw,310px);padding:84px 24px;background:var(--surface);color:var(--wine);border-radius:18px}
+.tr-quote-card h2{margin:0 -.1em 14px;padding:0;font-size:clamp(42px,12.4cqw,54px);line-height:1;color:var(--wine)}
+.tr-quote-card blockquote{margin-top:20px;font-style:italic}
+.tr-greeting-lake{position:absolute;right:-13%;top:9%;width:37%;max-width:190px}
+.tr-greeting-floral{position:absolute;right:5%;bottom:46px;width:29%;max-width:150px;z-index:2}
+
+/* ——— Couple ——— */
+.tr-couple{padding-top:70px;padding-bottom:210px}
+.tr-person{position:relative;margin-top:62px}
+.tr-person-name{font-size:clamp(46px,13.6cqw,60px);line-height:1.05;text-align:left;color:var(--text);padding-inline:.12em}
+.tr-parents{max-width:250px;margin:16px 0 0 auto;text-align:right;line-height:1.45;text-wrap:balance}
+.tr-ig{display:flex;width:max-content;max-width:100%;align-items:center;gap:7px;min-height:44px;margin:2px 0 0 auto;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}.tr-ig svg{width:17px;height:17px}
+.tr-person-stage{position:relative;width:min(62cqw,290px);margin:20px 0 0 4%}
+.tr-person-satin{position:absolute;left:52%;top:28%;width:112%;z-index:-1;rotate:-6deg}
+.tr-person-roses{position:absolute;right:-21%;bottom:-7%;width:46%;z-index:2}
+.tr-person-peonies{position:absolute;right:9%;bottom:-11%;width:28%;z-index:3}
+.tr-ampersand{margin:74px 0 0;font-size:64px}
+.tr-person-groom{margin-top:46px}
+.tr-person-groom .tr-person-stage{margin:20px 4% 0 auto}
+.tr-person-groom .tr-person-name{text-align:right}
+.tr-person-groom :is(.tr-parents,.tr-ig){margin-left:0;margin-right:auto;text-align:left}
+.tr-person-groom .tr-person-satin{left:auto;right:52%;scale:-1 1;rotate:6deg}
+.tr-person-groom .tr-person-roses{right:auto;left:-21%;scale:-1 1}
+.tr-person-groom .tr-person-peonies{right:auto;left:9%;scale:-1 1}
+
+/* ——— Save the date: a valance over the dark room, marble, velvet on the floor ——— */
+.tr-savedate{position:relative;isolation:isolate;text-align:center;background:var(--wine);padding-top:min(82cqw,410px);padding-bottom:min(72cqw,380px);min-height:100svh;overflow-x:clip}
+.tr-stage-wall{position:absolute;inset:0;z-index:-1;background:linear-gradient(#0009,#0000 22% 78%,#0006),url(/assets/renderers/timeless-romance/images/tr-damask-woven.webp) 50% 0/210px,var(--wine);background-blend-mode:normal,multiply,normal}
+.tr-stage-valance{position:absolute;top:-14px;left:50%;width:146%;max-width:none;translate:-50% 0;z-index:3}
+.tr-stage-pillar{position:absolute;top:min(17cqw,86px);bottom:18%;width:min(17cqw,96px);overflow:hidden;z-index:0}
+.tr-stage-pillar>img{width:100%;height:100%;object-fit:fill;filter:brightness(.62) sepia(.18)}
+.tr-stage-pillar-left{left:-3cqw}.tr-stage-pillar-right{right:-3cqw;scale:-1 1}
+.tr-stage-chandelier{top:min(33cqw,168px);width:min(42cqw,205px);z-index:2}
+.tr-stage-copy{position:relative;z-index:4;padding-inline:14cqw}
+.tr-stage-copy .tr-script{color:var(--gold)}
+.tr-countdown{display:grid;grid-template-columns:repeat(4,1fr);margin:30px auto 30px;max-width:320px}
+.tr-countdown>div{display:flex;flex-direction:column;align-items:center;gap:12px}
+.tr-countdown dd{margin:0;font:500 36px/1 var(--font-display);color:var(--gold);font-variant-numeric:tabular-nums lining-nums}
+.tr-countdown dt{font-size:16px;line-height:1;color:var(--text)}
+.tr-stage-satin{position:absolute;left:-6%;right:-6%;bottom:0;z-index:1;-webkit-mask-image:linear-gradient(#000 62%,#0000);mask-image:linear-gradient(#000 62%,#0000)}
+.tr-stage-urn{position:absolute;bottom:min(19cqw,100px);width:min(33cqw,170px);z-index:2}
+.tr-stage-urn-left{left:-3cqw}.tr-stage-urn-right{right:-3cqw;scale:-1 1}
+
+/* ——— The wedding day: the panel and curtains stand still, the pages pass between them ——— */
+.tr-day{position:relative;text-align:center;color:var(--wine)}
+.tr-day-opens{padding-top:1px;background:var(--wine)}
+.tr-day-rail{position:absolute;left:0;top:0;width:100%;height:var(--tr-day,100%);pointer-events:none;z-index:1}
+.tr-day-front{z-index:3}
+.tr-day-stand{position:sticky;top:0;height:100dvh;overflow:hidden}
+.tr-day-back .tr-day-stand{background:var(--wine)}
+.tr-day-panel{position:absolute;inset:3% calc(50% - var(--pw)/2 + 8px) 3%;background:url(/assets/renderers/timeless-romance/images/tr-damask-woven.webp) 50% 0/230px,var(--surface)}
+.tr-day-stand{--pw:min(100cqw,460px)}
+.tr-day-surround{position:absolute;inset:0 calc(50% - var(--pw)/2);display:flex;flex-direction:column;padding-block:max(3.4dvh,20px) max(3dvh,18px);background:linear-gradient(var(--wine) 0 0) top/100% calc(max(3.4dvh,20px) + 2px) no-repeat,linear-gradient(var(--wine) 0 0) bottom/100% calc(max(3dvh,18px) + 2px) no-repeat}
+.tr-day-surround svg{display:block;width:100%;height:calc(var(--pw)*.325);flex:none;fill:var(--wine)}
+.tr-day-surround svg:last-child{scale:1 -1}
+.tr-day-surround i{flex:1;margin-block:-1px;border-inline:calc(var(--pw)*.025) solid var(--wine)}
+/* Words dissolve into the paper before they reach the dome and the hem. */
+.tr-day-surround::after{content:"";position:absolute;inset:max(3.4dvh,20px) calc(var(--pw)*.025) calc(max(3dvh,18px) + 2px);z-index:-1;background:linear-gradient(var(--surface),#E7E4DB00) top/100% 90px no-repeat,linear-gradient(#E7E4DB00,var(--surface)) bottom/100% 84px no-repeat}
+.tr-day-surround{isolation:isolate}
+.tr-day-stand::before{content:"";position:absolute;inset:0 calc(50% + var(--pw)/2 - 1px) 0 0;background:var(--wine)}.tr-day-stand::after{content:"";position:absolute;inset:0 0 0 calc(50% + var(--pw)/2 - 1px);background:var(--wine)}
+.tr-day-drapes{z-index:2}.tr-day-drapes .tr-drape{width:min(46cqw,270px)}
+.tr-day-page{position:relative;z-index:2;max-width:460px;margin:0 auto;padding:7dvh 66px}
+.tr-day-first{padding-top:calc(max(3.4dvh,20px) + min(48cqw,222px))}
+.tr-day-closes .tr-day-page{padding-bottom:26dvh}
+.tr-day-chandelier{top:max(3.4dvh,20px);width:min(35cqw,166px)}
+.tr-day-title{color:var(--wine);font-size:clamp(48px,14.6cqw,64px)}
+.tr-day-page .tr-script{padding-inline:0;margin-inline:-20px}
+.tr-datebox{position:relative;display:grid;align-content:center;width:min(62cqw,280px);aspect-ratio:var(--r-cartouche);margin:26px 50% 0;translate:-50% 0;line-height:1.35}
+.tr-datebox .tr-art{position:absolute;inset:0}.tr-datebox .tr-art img{height:100%}
+.tr-datebox p{position:relative}
+.tr-date-crest{display:flex;justify-content:center}.tr-date-crest span{padding:0 9px;line-height:1.1}.tr-date-crest span+span{border-left:1px solid currentColor}
+.tr-event{display:grid;justify-items:center;padding-top:42px}
+.tr-event-mark{width:44px;height:44px;color:#9A8856}
+.tr-event h3{color:#8E7B48;font-size:clamp(46px,13.6cqw,60px)}
+.tr-event-time{color:#75653A;font-weight:600}
+.tr-venue{margin-top:8px;font-weight:600;font-size:18px;line-height:1.4;text-wrap:balance}
+.tr-address{line-height:1.5;white-space:pre-line}
+.tr-actions{display:flex;flex-direction:column;align-items:center;margin-top:6px}
+.tr-day-floral{position:absolute;right:-6px;bottom:-34px;width:84px}
+.tr-day-lake{position:absolute;left:0;bottom:-42px;width:84px}
+
+/* ——— Dress code ——— */
+.tr-dress{margin-top:12px}.tr-dress h3{font-weight:600;font-size:19px}.tr-dress p{max-width:300px;margin:6px auto 0;text-wrap:pretty}
+.tr-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 10px;margin:24px -20px 0}
+.tr-swatch-item{display:grid;justify-items:center;gap:8px;width:72px}
+.tr-swatch{width:50px;height:50px;border-radius:50%;background:var(--tr-swatch);box-shadow:0 0 0 3px var(--surface),0 0 0 4px #A08A55}
+.tr-swatch-item small{font-size:15px;line-height:1.2}
+.tr-attire-avoid{margin-top:22px}.tr-attire-avoid h4{font-weight:600}
+
+/* ——— Rundown: one frame travels between the moments ——— */
+.tr-rundown,.tr-shipping,.tr-thanks,.tr-brand{background:var(--wine)}
+.tr-rundown{padding-top:80px;padding-bottom:170px}
+.tr-programme{position:relative;max-width:360px;margin:16px auto 0}
+.tr-itinerary h3{padding-top:34px;margin-bottom:22px}
+.tr-itinerary ol{list-style:none;margin:0;padding:0}
+.tr-itinerary li{display:grid;place-items:center;min-height:82px;padding:10px 62px}
+.tr-moment{display:flex;align-items:center;gap:10px;line-height:1.3;text-align:left;text-wrap:balance;color:var(--text)}
+.tr-moment time{flex:none;font-variant-numeric:lining-nums}.tr-moment i{align-self:stretch;width:1px;min-height:18px;background:currentColor;opacity:.6}
+.tr-itinerary li>.tr-moment>*{transition:opacity .8s ease}.tr-itinerary li[data-active=false]>.tr-moment>*{opacity:.5}
+.tr-cartouche{position:absolute;inset:0;z-index:1;pointer-events:none}
+.tr-cartouche>.tr-art{position:absolute;transition:transform 1s cubic-bezier(.45,0,.2,1)}
+.tr-cartouche-frame{left:50%;top:0;width:min(100%,318px);margin-left:calc(min(100%,318px)/-2);transform:translateY(calc(var(--tr-frame-y,96px) + var(--tr-frame-h,82px)/2 - 50%))}
+.tr-cartouche-ribbon{left:-2%;top:-26px;width:62px;transform:translateY(calc(var(--tr-frame-y,96px) + var(--tr-frame-h,82px)/2 - 24px))}
+.tr-cartouche-glass{right:0;top:-46px;width:38px;transform:translateY(calc(var(--tr-frame-y,96px) + var(--tr-frame-h,82px)/2)) rotate(calc(14deg + var(--tr-turns,0)*180deg))}
+.tr-tear{position:absolute;left:0;right:0;bottom:-1px;height:96px;background:url(/assets/renderers/timeless-romance/images/tr-tear.webp) 50% 100%/max(100%,560px) 100%;pointer-events:none}
+
+/* ——— Gallery: a salon wall walked past sideways ——— */
+.tr-gallery{padding-inline:0}
+.tr-wall{display:flex;gap:18px;margin-top:20px;padding:6px 26px 14px;overflow:auto hidden;scroll-snap-type:x proximity;scroll-padding-inline:26px;scrollbar-width:none;overscroll-behavior-x:contain}.tr-wall::-webkit-scrollbar{display:none}
+.tr-wall-column{flex:none;width:min(80cqw,360px);display:grid;grid-template-columns:.78fr 1.32fr;gap:12px;align-content:center;align-items:center;scroll-snap-align:start}
+.tr-wall button{display:block;padding:0;border:0;background:none;color:inherit}
+.tr-wall-0{grid-column:span 2}.tr-wall-column[data-flip=true] .tr-wall-0{order:3}
+.tr-wall-column[data-count="2"] .tr-wall-1{grid-column:span 2;width:62%;margin-inline:auto}
+.tr-master [data-gallery-hint]{margin:14px 26px 0!important;font-size:15px!important;color:var(--textMuted)}
+.tr-master [data-gallery-controls]{display:none}
+.tr-master [data-gallery-dialog]{background:#0D0A07F2!important;color:#fff!important}
+.tr-master [data-gallery-dialog] [data-gallery-controls]{display:flex}
+.tr-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.tr-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Love story: sheets of parchment under one clip; each step draws the front sheet away ——— */
+.tr-story{background:var(--bg);text-align:center}
+.tr-story-track{height:calc(100dvh + (var(--n) - 1)*78dvh)}
+.tr-story-stage{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;align-items:center;overflow:hidden;padding:max(4.5dvh,26px) 0 2.5dvh}
+.tr-story-title{font-size:clamp(42px,12.6cqw,58px)}
+.tr-dots{display:flex;justify-content:center}.tr-dots button{display:grid;place-items:center;width:32px;height:44px;padding:0;border:0;background:none}.tr-dots button::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.4;transition:opacity .5s,scale .5s}.tr-dots button[aria-current]::before{opacity:1;scale:1.25}
+.tr-sheaf{position:relative;flex:1;min-height:0;width:min(88cqw,400px);margin-top:44px}
+.tr-sheaf-clip{position:absolute;left:4%;top:-50px;width:92px;z-index:20;rotate:-3deg}
+.tr-sheaf ol{list-style:none;margin:0;padding:0;height:100%}
+.tr-sheet{position:absolute;inset:0;z-index:calc(10 - var(--i));transform-origin:22% 0;transition:transform 1.25s cubic-bezier(.5,.02,.2,1),opacity 1s ease .15s,visibility 0s}
+.tr-sheet[data-place=front]{transform:rotate(0)}
+.tr-sheet[data-place=under]{transform:rotate(var(--tilt)) translateY(calc(var(--depth,1)*4px))}
+.tr-sheet[data-place=gone]{transform:translateX(78%) rotate(38deg);opacity:0;visibility:hidden;transition:transform 1.25s cubic-bezier(.5,.02,.2,1),opacity .9s ease .2s,visibility 0s 1.3s}
+.tr-sheet-paper{position:absolute;inset:0}.tr-sheet-paper>img{height:100%}
+.tr-sheet[data-place=under] .tr-sheet-paper>img{filter:brightness(.72)}.tr-sheet-paper>img{transition:filter 1s}
+.tr-sheet-copy{position:absolute;inset:9% 12% 12%;display:flex;flex-direction:column;align-items:center;color:var(--wine);overflow:hidden auto;scrollbar-width:none;transition:opacity .7s .3s}
+.tr-sheet[data-place=under] .tr-sheet-copy{opacity:0}
+.tr-sheet-photo{flex:0 1 auto;width:100%;aspect-ratio:4/3.1;min-height:120px;overflow:hidden}.tr-sheet-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:sepia(.14)}
+.tr-sheet-copy h3{margin-top:12px;color:var(--wine);font-size:clamp(38px,11cqw,48px);padding-block:.06em}
+.tr-sheet-copy p{max-width:270px;line-height:1.5;text-wrap:pretty}.tr-sheet-copy .tr-story-year{color:#75653A;font-weight:600;font-variant-numeric:lining-nums;margin-bottom:6px}
+.tr-sheet-seal{position:absolute;left:3%;bottom:1.5%;width:74px;rotate:-12deg}
+
+/* ——— Footage ——— */
+.tr-video{padding-top:110px}
+.tr-footage{max-width:400px;margin:34px auto 0;padding:12px 12px 14px;background:var(--surface);border-radius:16px}
+.tr-film video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#000;border-radius:8px}
+.tr-film [role=alert]{color:var(--ink);padding-top:10px}
+.tr-footage-caption{margin:10px 4px 0;text-align:right;line-height:1.3;font-weight:600;color:var(--wine)}
+
+/* ——— RSVP ——— */
+.tr-rsvp{padding-top:60px}
+.tr-rsvp .tr-note{color:#6E604C;margin-bottom:8px}
+.tr-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.tr-rsvp label,.tr-rsvp legend{display:block;font-weight:600;font-size:16px;color:var(--ink);margin-bottom:6px;padding:0}
+.tr-rsvp input:not([type=radio]),.tr-rsvp textarea{width:100%;min-height:48px;margin:0 0 16px;padding:10px 14px;border:1px solid #8B7A66;border-radius:12px;background:#0000000a;font-size:17px;color:var(--ink)}
+.tr-rsvp textarea{display:block;resize:vertical}
+.tr-attendance{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px!important}
+.tr-attendance label{position:relative;display:grid;place-items:center;min-height:58px;margin:0;padding:8px 10px;border:1px solid #8B7A66;border-radius:12px;text-align:center;line-height:1.25;font-weight:500;cursor:pointer;transition:background .4s,color .4s}
+.tr-attendance label:has(:checked){background:var(--wine);border-color:var(--wine);color:#F1EDE3}
+.tr-attendance label:has(:focus-visible){outline:2px solid #75653A;outline-offset:2px}
+.tr-attendance input{position:absolute;opacity:0;width:1px;height:1px}
+.tr-rsvp button[type=submit]{width:100%;background:#56483B;color:#F1EDE3}
+
+/* ——— Gift: an envelope and the accounts; the parcel's address on parchment in the velvet room ——— */
+.tr-gift{padding-top:60px}
+.tr-envelope{width:min(58cqw,250px);margin:26px auto 0}
+.tr-accounts{margin-top:-34px;padding-top:28px;text-align:center}
+.tr-envelope{position:relative;z-index:0}.tr-accounts{z-index:1}
+.tr-account+.tr-account{margin-top:20px;padding-top:20px;border-top:1px solid #C9BEA8}
+.tr-account h3{font-weight:600;font-size:18px;color:var(--wine)}
+.tr-account-number{font-size:27px;line-height:1.35;font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+.tr-account .tr-button,.tr-letter .tr-button{margin-top:12px}
+.tr-accounts>.tr-note{margin-top:14px;color:#6E604C}
+.tr-shipping{padding-top:64px;padding-bottom:190px;text-align:left}
+.tr-shipping-drape .tr-drape-left{display:none}.tr-shipping-drape .tr-drape{width:min(48cqw,260px)}
+.tr-shipping-floral{width:min(27cqw,130px);margin-bottom:20px}
+.tr-shipping>.tr-script{padding-inline:0;position:relative}
+.tr-letter{position:relative;max-width:400px;margin:24px auto 0;padding:46px 40px 40px;color:var(--wine);isolation:isolate}
+.tr-letter-paper{position:absolute;inset:0;z-index:-1}.tr-letter-paper>img{height:100%}
+.tr-letter-name{font-weight:600;font-size:20px}.tr-letter-note{font-size:15px;margin-top:6px}
+.tr-letter-copy{max-width:78%}
+.tr-letter-peonies{position:absolute;right:-22px;bottom:-26px;width:42%}
+
+/* ——— Families ——— */
+.tr-family{margin-top:26px}.tr-family h3{font-size:20px;font-weight:600;line-height:1.35}.tr-family p{color:var(--textMuted)}
+
+/* ——— Thank you: a waved hem, two paintings, the grand stair ——— */
+.tr-thanks{padding-top:130px;padding-bottom:0}
+.tr-thanks::before{content:"";position:absolute;left:0;right:0;top:-1px;height:26px;background:var(--bg);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26' preserveAspectRatio='none'%3E%3Cpath d='M0 0H120V12C100 12 90 24 60 24S20 12 0 12Z'/%3E%3C/svg%3E") 0 0/120px 26px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 26' preserveAspectRatio='none'%3E%3Cpath d='M0 0H120V12C100 12 90 24 60 24S20 12 0 12Z'/%3E%3C/svg%3E") 0 0/120px 26px repeat-x}
+.tr-thanks-lake{position:absolute;left:-7%;top:52px;width:24%;max-width:130px}.tr-thanks-floral{position:absolute;right:-6%;top:170px;width:22%;max-width:120px}
+.tr-thanks .tr-prose{max-width:250px;margin:18px auto 0}
+.tr-signoff{display:grid;margin-top:20px}
+.tr-stairway{width:max(100cqw,430px);max-width:none;margin:40px 50% 0;translate:-50% 0}
+
+/* ——— Farewell ——— */
+.tr-footnote{padding:84px 22px 0}
+.tr-footnote-names{font-size:min(clamp(48px,14.4cqw,64px),195cqw/var(--word,1))}
+.tr-footnote-stage{position:relative;width:min(70cqw,330px);margin:26px auto 0;padding-bottom:min(26cqw,130px)}
+.tr-footnote-stage[data-has-photo=false]{padding-top:240px}
+.tr-mirror{z-index:1}
+.tr-footnote-satin{position:absolute;left:50%;width:max(156%,100cqw);translate:-50% 0;bottom:0;z-index:0}
+.tr-footnote-candles{left:-27%;bottom:min(23cqw,116px);width:50%;z-index:2}
+.tr-footnote-urn{position:absolute;right:-26%;bottom:min(15cqw,76px);width:47%;z-index:2}
+.tr-footnote-roses{position:absolute;right:16%;bottom:min(13cqw,64px);width:38%;z-index:3}
+.tr-footnote-jewels{position:absolute;left:-19%;bottom:min(5cqw,26px);width:46%;z-index:3}
+.tr-brand{display:flex;justify-content:center;padding:54px 0 64px;color:var(--text)}
+.tr-brand svg,.tr-brand img{height:34px;width:auto}
+
+.tr-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.tr-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent)}
+
+/* ——— Dust in the candlelight ——— */
+.tr-dust{position:absolute;inset:0;z-index:5;overflow:hidden;pointer-events:none}
+.tr-dust i{position:absolute;top:102%;width:var(--tr-speck);aspect-ratio:1;border-radius:50%;background:#EBD9A8;opacity:0;animation:tr-dust var(--tr-fall) linear var(--tr-fall-delay) infinite;animation-play-state:var(--tr-dust-play,running)}
+.tr-master:has(dialog[open]) .tr-dust i,.tr-master[data-motion-state=paused] .tr-dust i{--tr-dust-play:paused}
+@keyframes tr-dust{0%{opacity:0;transform:translate(0,0)}15%{opacity:.4}50%{opacity:.18;transform:translate(26px,-52dvh)}80%{opacity:.36}to{opacity:0;transform:translate(-14px,-106dvh)}}
+
+/* ——— AOS: every element names its entrance; duration and delay come from --tr-dur / --tr-delay ——— */
+.tr-master[data-animation=on] [data-tr-reveal]{transition-property:opacity,transform;transition-duration:var(--tr-dur,1000ms);transition-timing-function:var(--tr-ease);transition-delay:var(--tr-delay,0ms)}
+.tr-master[data-animation=on] [data-tr-state=pending]{opacity:0;transition-duration:0s;transition-delay:0s}
+.tr-master[data-animation=on] [data-tr-reveal=fade][data-tr-state=pending]{transform:none}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up][data-tr-state=pending]{transform:translate3d(0,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down][data-tr-state=pending]{transform:translate3d(0,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-left][data-tr-state=pending]{transform:translate3d(100px,0,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-right][data-tr-state=pending]{transform:translate3d(-100px,0,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down-left][data-tr-state=pending]{transform:translate3d(100px,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-down-right][data-tr-state=pending]{transform:translate3d(-100px,-100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up-left][data-tr-state=pending]{transform:translate3d(100px,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=fade-up-right][data-tr-state=pending]{transform:translate3d(-100px,100px,0)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in][data-tr-state=pending]{transform:scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-out][data-tr-state=pending]{transform:scale(1.2)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-up][data-tr-state=pending]{transform:translate3d(0,100px,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-down][data-tr-state=pending]{transform:translate3d(0,-100px,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-left][data-tr-state=pending]{transform:translate3d(100px,0,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-in-right][data-tr-state=pending]{transform:translate3d(-100px,0,0) scale(.6)}
+.tr-master[data-animation=on] [data-tr-reveal=zoom-out-up][data-tr-state=pending]{transform:translate3d(0,100px,0) scale(1.2)}
+/* ——— Ink ——— */
+.tr-master[data-animation=on] [data-tr-reveal=write]{transition-property:opacity,clip-path,filter;transition-timing-function:cubic-bezier(.65,.05,.36,1)}
+.tr-master[data-animation=on] [data-tr-reveal=write][data-tr-state=pending]{opacity:1;clip-path:inset(-30% 100% -30% -4%);filter:blur(2px)}
+.tr-master[data-animation=on] [data-tr-reveal=write][data-tr-state=shown]{clip-path:inset(-30% -4% -30% -4%);filter:none}
+
+/* ——— Ambient ——— */
+@keyframes tr-goyang{from{rotate:-2.4deg}to{rotate:2.4deg}}
+@keyframes tr-flicker{0%,100%{transform:scale(1);opacity:1}30%{transform:scale(.88);opacity:.78}55%{transform:scale(1.06);opacity:.95}80%{transform:scale(.95);opacity:.82}}
+@keyframes tr-smoke{0%{opacity:0;transform:translate(0) scale(.4)}8%{opacity:.55}25%{opacity:.45;transform:translate(-6px,-50px) scale(1.5)}55%{opacity:.22;transform:translate(-20px,-120px) scale(2.4)}80%{opacity:.08}to{opacity:0;transform:translate(-26px,-210px) scale(3.4)}}
+.tr-master[data-animation=on] .tr-flame{animation:tr-flicker 1.9s ease-in-out infinite;animation-play-state:var(--tr-play)}
+.tr-master[data-animation=on] .tr-flame-2{animation-duration:2.3s;animation-delay:-.6s}.tr-master[data-animation=on] .tr-flame-3{animation-duration:1.7s;animation-delay:-.3s}
+.tr-master[data-ambient=on] .tr-sway-top>img{animation:tr-goyang 4s ease-in-out infinite alternate;animation-play-state:var(--tr-play)}
+.tr-master[data-ambient=on] .tr-smoke i{animation:tr-smoke 7s ease-out infinite;animation-play-state:var(--tr-play)}
+.tr-master[data-ambient=on] .tr-smoke i:nth-child(2){animation-delay:2.3s}.tr-master[data-ambient=on] .tr-smoke i:nth-child(3){animation-delay:4.6s}
+.tr-master [data-tr-visible=true]{--tr-play:running}
+.tr-master:has(dialog[open]) [data-tr-visible=true]{--tr-play:paused}
+
+/* ——— Tablets and desktops keep the phone's composition in one column; cloth still reaches both edges ——— */
+@media (min-width:600px){
+  .tr-greeting,.tr-couple,.tr-shipping{padding-inline:calc(50% - 215px)}
+  .tr-greeting-lake{right:calc(50% - 275px)}.tr-greeting-floral{right:calc(50% - 205px)}
+  .tr-thanks-lake{left:calc(50% - 300px)}.tr-thanks-floral{right:calc(50% - 300px)}
+  .tr-story-stage{justify-content:center}.tr-sheaf{flex:0 1 600px}
+}
+@media (min-height:760px){.tr-sheet-photo{aspect-ratio:1/1.12}}
+@media (max-height:700px){.tr-sheet-seal{width:50px}.tr-sheet-copy{inset:8% 12% 11%}.tr-story-stage{padding-top:14px}}
+
+@media (prefers-reduced-motion:reduce){
+  .tr-master *,.tr-master *::before,.tr-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .tr-master [data-tr-state]{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important}
+  .tr-dust{display:none}
+}
+.tr-master[data-animation=off] [data-tr-state]{opacity:1!important;transform:none!important;clip-path:none!important;filter:none!important;transition:none!important}
+.tr-master[data-animation=off] :is(.tr-sheet,.tr-sheet *,.tr-cartouche *){transition:none!important}

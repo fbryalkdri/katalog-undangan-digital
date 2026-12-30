@@ -1,0 +1,2 @@
+import PaintedBotanical from "./PaintedBotanical";
+export default function TallBlooms({sides=["left","right"],width="clamp(76px,21vw,112px)",opacity=.8,zIndex=1}:{sides?:("left"|"right")[];width?:string;opacity?:number;zIndex?:number}) {return <>{sides.map((s,i)=><div key={s} aria-hidden="true" data-enter="bottom" className="pavilion-tall-bloom" style={{[s]:-18,width,opacity,zIndex,transform:s==="right"?"scaleX(-1)":undefined}}><PaintedBotanical file={i?"TallSwayBloom2.webp":"TallSwayBloom1.webp"} sway={i+2}/></div>)}</>;}

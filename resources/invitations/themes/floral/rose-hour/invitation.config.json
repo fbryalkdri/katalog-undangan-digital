@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "templateId": "rose-hour",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Selamat Datang",
+    "text": "Dengan penuh syukur, kami mengundang Bapak/Ibu/Saudara/i untuk singgah di taman kami dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Terima kasih telah meluangkan waktu untuk kami. Kehadiran dan doa Anda membuat hari ini lebih indah.",
+    "source": "#KiranaDanBagas"
+  },
+  "couple": {
+    "bride": {
+      "name": "Kirana",
+      "fullName": "Kirana Ayudia",
+      "parents": "Putri dari Bapak Surya dan Ibu Lestari",
+      "photo": "/assets/renderers/rose-hour/images/rh-demo-bride.webp",
+      "instagram": "@kirana.contoh"
+    },
+    "groom": {
+      "name": "Bagas",
+      "fullName": "Bagas Pradipta",
+      "parents": "Putra dari Bapak Wibowo dan Ibu Ratih",
+      "photo": "/assets/renderers/rose-hour/images/rh-demo-groom.webp",
+      "instagram": "@bagas.contoh"
+    },
+    "hashtag": "#KiranaDanBagas",
+    "quote": "Dari sekian banyak pintu, kita memilih pintu yang sama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "09:00 WIB",
+      "venue": "Gedung Serbaguna Taman Contoh",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-06-20T09:00:00+07:00",
+      "endISO": "2027-06-20T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "20 Juni 2027",
+      "time": "17:00 WIB",
+      "venue": "Gedung Serbaguna Taman Contoh",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-06-20T17:00:00+07:00",
+      "endISO": "2027-06-20T20:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-06-20T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-1.webp",
+      "alt": "Foto ilustratif pasangan berjalan di antara pagar mawar"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-2.webp",
+      "alt": "Foto ilustratif pasangan duduk di bangku taman"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-3.webp",
+      "alt": "Foto ilustratif pasangan di depan rumah kaca tua"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-4.webp",
+      "alt": "Foto ilustratif pasangan bergandengan tangan dengan cincin emas"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-5.webp",
+      "alt": "Foto ilustratif pasangan tertawa sambil memegang buket peony"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-6.webp",
+      "alt": "Foto ilustratif pasangan di teras taman bercemara"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-7.webp",
+      "alt": "Foto ilustratif pasangan di bawah untaian wisteria"
+    },
+    {
+      "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-8.webp",
+      "alt": "Foto ilustratif pasangan bersandar dengan bahagia"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/rose-hour/audio/rh-garden-waltz.wav",
+    "file": "",
+    "title": "Garden Waltz",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Secangkir Teh",
+      "year": "2021",
+      "description": "Janji minum teh sepuluh menit yang berakhir saat kafe tutup.",
+      "image": "/assets/renderers/rose-hour/images/rh-demo-story-1.webp"
+    },
+    {
+      "chapter": "Berjalan Bersama",
+      "year": "2024",
+      "description": "Kami belajar merayakan hal kecil dan saling menunggu di setiap langkah.",
+      "image": "/assets/renderers/rose-hour/images/rh-demo-story-2.webp"
+    },
+    {
+      "chapter": "Sebuah Janji",
+      "year": "2027",
+      "description": "Di taman yang sama, kami sepakat untuk tidak lagi berjalan sendiri.",
+      "image": "/assets/renderers/rose-hour/images/rh-demo-gallery-4.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Taman Musim Semi",
+    "description": "Kami akan senang melihat Anda hadir dalam warna-warna taman berikut.",
+    "colors": [
+      {
+        "hex": "#B9CBA4",
+        "name": "Hijau sage"
+      },
+      {
+        "hex": "#F1C3C4",
+        "name": "Merah muda"
+      },
+      {
+        "hex": "#F0E2C4",
+        "name": "Gading"
+      },
+      {
+        "hex": "#9DBCDC",
+        "name": "Biru langit"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "17.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "18.00",
+        "title": "Santap malam"
+      },
+      {
+        "time": "19.30",
+        "title": "Dansa pertama dan potong kue"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hartono",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Wiradi",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "lovestory",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#BBDEF8",
+      "surface": "#FFFBF0",
+      "surface2": "#E9F1DC",
+      "text": "#3B2A12",
+      "textMuted": "#5B4726",
+      "textDim": "#7A6640",
+      "accent": "#6A1F33",
+      "gold": "#B98A35",
+      "goldLight": "#F0D48C",
+      "goldDim": "#8A6420"
+    },
+    "typography": {
+      "displayFont": "IM Fell English",
+      "bodyFont": "Halant",
+      "scriptFont": "Pinyon Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/rose-hour/video/rh-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Clara dan Adrian.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/rose-hour/images/rh-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman mawar"
+      },
+      {
+        "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-5.webp",
+        "alt": "Foto ilustratif pasangan tertawa"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/rose-hour/images/rh-demo-poster.webp",
+        "alt": "Foto ilustratif pasangan berjalan di taman"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/rose-hour/images/rh-demo-gallery-7.webp",
+        "alt": "Foto ilustratif pasangan di bawah wisteria"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-06-13"
+}

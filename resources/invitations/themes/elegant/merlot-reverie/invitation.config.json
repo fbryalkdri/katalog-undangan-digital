@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "templateId": "merlot-reverie",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Dengan Bahagia",
+    "text": "Dengan penuh syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Terima kasih atas doa dan kehadiran Anda. Hari ini menjadi lebih hangat karena Anda ada di dalamnya.",
+    "source": "#NadiaDanArga"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadia",
+      "fullName": "Nadia Prameswari",
+      "parents": "Putri dari Bapak Hendra dan Ibu Wulan",
+      "photo": "/assets/renderers/merlot-reverie/images/mr-demo-bride.webp",
+      "instagram": "@nadia.contoh"
+    },
+    "groom": {
+      "name": "Arga",
+      "fullName": "Arga Mahendra",
+      "parents": "Putra dari Bapak Bimo dan Ibu Sekar",
+      "photo": "/assets/renderers/merlot-reverie/images/mr-demo-groom.webp",
+      "instagram": "@arga.contoh"
+    },
+    "hashtag": "#NadiaDanArga",
+    "quote": "Rumah bukan lagi sebuah tempat, sejak kami saling menemukan."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "14 Agustus 2027",
+      "time": "09:00 WIB",
+      "venue": "Balai Anggur Contoh",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-08-14T09:00:00+07:00",
+      "endISO": "2027-08-14T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "14 Agustus 2027",
+      "time": "18:00 WIB",
+      "venue": "Aula Contoh Utama",
+      "address": "Jakarta. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jakarta",
+      "startISO": "2027-08-14T18:00:00+07:00",
+      "endISO": "2027-08-14T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-08-14T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-1.webp",
+      "alt": "Foto ilustratif pasangan berjalan di antara pagar mawar"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-2.webp",
+      "alt": "Foto ilustratif pasangan duduk di bangku taman"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-3.webp",
+      "alt": "Foto ilustratif pasangan di depan rumah kaca tua"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-4.webp",
+      "alt": "Foto ilustratif pasangan bergandengan tangan dengan cincin emas"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-5.webp",
+      "alt": "Foto ilustratif pasangan tertawa sambil memegang buket peony"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-6.webp",
+      "alt": "Foto ilustratif pasangan di teras taman bercemara"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-7.webp",
+      "alt": "Foto ilustratif pasangan di bawah untaian wisteria"
+    },
+    {
+      "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-8.webp",
+      "alt": "Foto ilustratif pasangan bersandar dengan bahagia"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/merlot-reverie/audio/mr-merlot-waltz.wav",
+    "file": "",
+    "title": "Merlot Waltz",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertama Bertemu",
+      "year": "2020",
+      "description": "Meja kafe yang penuh membuat kami berbagi kursi, lalu berbagi cerita sampai sore.",
+      "image": "/assets/renderers/merlot-reverie/images/mr-demo-story-1.webp"
+    },
+    {
+      "chapter": "Menjadi Dekat",
+      "year": "2023",
+      "description": "Dua kota, satu panggilan setiap malam, dan banyak tiket kereta yang masih kami simpan.",
+      "image": "/assets/renderers/merlot-reverie/images/mr-demo-story-2.webp"
+    },
+    {
+      "chapter": "Sebuah Janji",
+      "year": "2026",
+      "description": "Di teras rumah, tanpa rencana besar, kami sepakat untuk melangkah bersama.",
+      "image": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-4.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Anggur dan Emas",
+    "description": "Kami akan senang melihat Anda hadir dalam warna-warna berikut.",
+    "colors": [
+      {
+        "hex": "#7A1E3A",
+        "name": "Merah anggur"
+      },
+      {
+        "hex": "#B98A9B",
+        "name": "Mawar kering"
+      },
+      {
+        "hex": "#D9B98C",
+        "name": "Emas pucat"
+      },
+      {
+        "hex": "#F0E6D8",
+        "name": "Gading"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "19.00",
+        "title": "Santap malam"
+      },
+      {
+        "time": "20.15",
+        "title": "Dansa pertama dan potong kue"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Darmawan",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Santosa",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "rundown",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F7F2EA",
+      "surface": "#FFFDF9",
+      "surface2": "#EFE2DF",
+      "text": "#4B2633",
+      "textMuted": "#6B4A55",
+      "textDim": "#7D5D67",
+      "accent": "#6E1230",
+      "gold": "#B98A4A",
+      "goldLight": "#E9CF9A",
+      "goldDim": "#8A6630"
+    },
+    "typography": {
+      "displayFont": "Noto Serif Display",
+      "bodyFont": "Jost",
+      "scriptFont": "Imperial Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/merlot-reverie/video/mr-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Nadia dan Arga.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/merlot-reverie/images/mr-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman mawar"
+      },
+      {
+        "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-5.webp",
+        "alt": "Foto ilustratif pasangan tertawa"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/merlot-reverie/images/mr-demo-poster.webp",
+        "alt": "Foto ilustratif pasangan berjalan di taman"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/merlot-reverie/images/mr-demo-gallery-7.webp",
+        "alt": "Foto ilustratif pasangan di bawah wisteria"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-08-01"
+}

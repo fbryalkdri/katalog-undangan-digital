@@ -1,0 +1,53 @@
+/* Coeur Griffonné opening: the couple dances inside a big blush heart, "Hooray!" is written over its
+   corner and the names settle beneath. The heart drops in with a wobble, the sparkles stick on and
+   tremble like hand-drawn ink, and the heart breathes gently while the guest reads. Opening pulls
+   the whole sheet up and away with a slight twist, like peeling a page off a pad (1.1s). */
+@font-face{font-family:"Prata";font-style:normal;font-weight:400;font-display:swap;src:url('/assets/renderers/coeur-griffonne-scroll/type/Prata-latin.woff2') format('woff2')}
+@font-face{font-family:"Caveat";font-style:normal;font-weight:400 700;font-display:swap;src:url('/assets/renderers/coeur-griffonne-scroll/type/Caveat-latin.woff2') format('woff2')}
+.contoh-opening[data-cover=coeur-griffonne-scroll]{--cgo-wine:#700909;--cgo-poppy:#CB1B1B;--cgo-blush:#F5D0C7;--cgo-cream:#FDF5EC;--cgo-pull:cubic-bezier(.6,-.15,.3,1);background:var(--cgo-cream)!important;color:#3A1414;overflow:hidden;opacity:1;transform-origin:50% 0;transition:transform 1.1s var(--cgo-pull),visibility 0s linear 1.1s}
+.contoh-opening[data-cover=coeur-griffonne-scroll]::before,.contoh-opening[data-cover=coeur-griffonne-scroll]::after{display:none!important}
+.contoh-opening[data-cover=coeur-griffonne-scroll][data-state=leaving]{transform:translate3d(0,-115%,0) rotate(-5deg);opacity:1!important;pointer-events:none}
+.cgo-scene{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6dvh,14px);width:100%;height:100%;min-height:100dvh;margin:0 auto;padding:24px 20px;box-sizing:border-box;text-align:center;overflow:hidden;isolation:isolate}
+.cgo-scene::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 15% 12%,#CB1B1B 0 3px,transparent 4px),radial-gradient(circle at 86% 20%,#700909 0 3px,transparent 4px),radial-gradient(circle at 10% 78%,#F5D0C7 0 5px,transparent 6px),radial-gradient(circle at 90% 70%,#CB1B1B 0 3px,transparent 4px),radial-gradient(circle at 70% 90%,#700909 0 2px,transparent 3px)}
+.cgo-caps{margin:0;font:500 .74rem/1.4 Jost,'Helvetica Neue',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--cgo-wine)}
+.cgo-stage{position:relative;width:min(76vw,320px);aspect-ratio:1100/1011;margin-top:clamp(8px,3dvh,28px)}
+.cgo-stage span{position:absolute;display:block}.cgo-stage img{display:block;width:100%;height:auto}
+.cgo-heart{inset:0}
+.cgo-sparkles{right:-10%;top:-12%;width:30%}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-hooray{position:absolute;left:-14%;top:-8%;margin:0;font:400 clamp(3.4rem,17vw,4.8rem)/1 'Mrs Saint Delafield',cursive;color:var(--cgo-poppy);rotate:-14deg}
+.cgo-copy{display:grid;justify-items:center;gap:clamp(6px,1.4dvh,12px);width:min(88%,420px)}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-copy h1{display:block;margin:0;max-width:none;font:400 clamp(1.5rem,7.4vw,2rem)/1.25 Prata,Georgia,serif!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:var(--cgo-wine)!important}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-copy h1 span{display:inline!important}
+.cgo-amp{font-family:'Mrs Saint Delafield',cursive;font-size:1.35em;letter-spacing:0;text-transform:none;color:var(--cgo-poppy)}
+.cgo-date{font:500 .78rem/1.4 Jost,'Helvetica Neue',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#6E4A44}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-guest{display:grid;gap:0;margin:4px 0 0;padding:4px 18px 6px;border-radius:999px;background:#F5D0C780;font:500 .7rem/1.4 Jost,'Helvetica Neue',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6E4A44}
+.cgo-guest strong{font:600 1.5rem/1.2 Caveat,cursive;letter-spacing:0;text-transform:none;color:var(--cgo-wine);overflow-wrap:anywhere}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button{position:relative;min-height:50px;margin-top:clamp(6px,2.4dvh,22px);padding:12px 34px;border:1.5px solid var(--cgo-wine);border-radius:50% / 60%;background:var(--cgo-wine);color:#fff;font:600 .82rem/1 Jost,'Helvetica Neue',sans-serif;letter-spacing:.16em;text-transform:uppercase;rotate:-1.5deg;box-shadow:0 12px 24px -12px #700909b3;cursor:pointer;transition:rotate .3s cubic-bezier(.34,1.56,.64,1)}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button::after{content:"";position:absolute;inset:-6px -4px -4px -7px;border:1px solid var(--cgo-wine);border-radius:48% / 62%;rotate:2.5deg;pointer-events:none}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button:hover{rotate:1deg}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button:disabled{opacity:.6;cursor:progress}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button:focus-visible{outline:2px solid var(--cgo-wine);outline-offset:6px}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-demo{margin:0;font:400 .76rem/1.4 Jost,'Helvetica Neue',sans-serif;color:#6E4A44}
+
+@keyframes cgo-drop{0%{opacity:0;translate:0 -40px;scale:.6;rotate:-10deg}60%{opacity:1;scale:1.06;rotate:3deg}100%{opacity:1;translate:0 0;scale:1;rotate:0deg}}
+@keyframes cgo-stick{0%{opacity:0;scale:.3;rotate:-20deg}70%{opacity:1;scale:1.12}100%{opacity:1;scale:1;rotate:0deg}}
+@keyframes cgo-write{from{clip-path:inset(-40% 108% -40% -8%);filter:blur(1.5px)}to{clip-path:inset(-40% -8% -40% -8%);filter:none}}
+@keyframes cgo-rise{from{opacity:0;translate:0 30px}to{opacity:1;translate:0 0}}
+@keyframes cgo-breathe{from{scale:1;rotate:-1.5deg}to{scale:1.035;rotate:1deg}}
+@keyframes cgo-boil{0%{rotate:-.8deg}33%{rotate:.7deg;translate:.6px -.6px}66%{rotate:0deg;translate:-.6px .4px}}
+.cgo-heart{animation:cgo-drop .9s cubic-bezier(.34,1.56,.64,1) .1s both,cgo-breathe 2.6s ease-in-out 1.2s infinite alternate}
+.cgo-sparkles{animation:cgo-stick .7s cubic-bezier(.34,1.56,.64,1) 1.2s both}
+.cgo-sparkles img{animation:cgo-boil .75s steps(1,end) 2s infinite}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-hooray{animation:cgo-write 1.4s cubic-bezier(.65,.05,.36,1) .9s both}
+.cgo-caps{animation:cgo-rise .9s ease both}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-copy h1{animation:cgo-rise 1s ease 1.3s both}
+.cgo-date,.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-guest{animation:cgo-rise 1s ease 1.45s both}
+.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-button,.contoh-opening[data-cover=coeur-griffonne-scroll] .cgo-demo{animation:cgo-rise 1s ease 1.65s both}
+.contoh-opening[data-cover=coeur-griffonne-scroll][data-state=leaving] .cgo-heart{animation:none;scale:1.1;transition:scale .4s cubic-bezier(.34,1.56,.64,1)}
+
+@media (max-height:660px){.cgo-stage{width:min(56vw,230px);margin-top:4px}.cgo-scene{gap:6px}}
+@media (min-width:700px){.cgo-stage{width:300px}}
+@media (prefers-reduced-motion:reduce){
+  .cgo-scene,.cgo-scene *{animation:none!important}
+  .contoh-opening[data-cover=coeur-griffonne-scroll]{transition:none}
+}

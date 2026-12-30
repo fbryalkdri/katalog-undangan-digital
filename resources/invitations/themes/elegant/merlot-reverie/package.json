@@ -1,0 +1,9 @@
+{
+  "name": "contoh-merlot-reverie",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs merlot-reverie",
+    "typecheck": "node typecheck.mjs"
+  }
+}

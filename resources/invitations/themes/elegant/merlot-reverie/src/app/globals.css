@@ -1,0 +1,165 @@
+@import "tailwindcss" source(none);
+@import "../../public/opening.css";
+@source "../";
+
+/*
+ * Merlot Reverie — an invitation laid out on one large sheet of handmade paper. A camera flies over it from the names to
+ * the couple, the date and the two events; then the page itself slides over the table and is read the usual way.
+ * Merlot watercolour, blossoms and leaves with gilded veins (Codex renders); instant prints held by brass clips.
+ */
+:root{--u:min(1vmin,7.2px);--bg:#F7F2EA;--surface:#FFFDF9;--surface2:#EFE2DF;--text:#4B2633;--textMuted:#6B4A55;--accent:#6E1230;--gold:#B98A4A;--goldLight:#E9CF9A;--font-display:'Noto Serif Display',Georgia,serif;--font-body:Jost,sans-serif;--font-script:'Imperial Script','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.6}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,ol,dl,dd{margin:0}ol{list-style:none;padding:0}h1,h2,h3,h4{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.mr-master{--mr-out:cubic-bezier(.22,1,.36,1);position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--font-body)}
+/* Invisible, but it must run: the frame was inert while closed, and without a fresh frame the browser keeps ignoring wheel and touch. */
+html[data-contoh-opening=open] body{animation:mr-wake 700ms linear both!important}
+@keyframes mr-wake{from{opacity:.999}}
+.mr-master .contoh-slideshow{height:100%;width:100%}
+.mr-master [data-scroll-reader]{scrollbar-width:none;background:var(--bg)}.mr-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.mr-master [data-continuous-sections] .master-slide{min-height:0}
+.mr-master .master-stage{overflow-x:clip!important;scroll-behavior:auto!important}
+.mr-script{font-size:clamp(50px,14.6vw,68px);line-height:1.08;overflow-wrap:anywhere;text-wrap:balance;padding:.06em .1em}
+.mr-names{display:block;font-size:min(clamp(66px,21vw,116px),17vh,max(50px,206vw/var(--long,1)),206vw/var(--word,1));line-height:.98}
+.mr-names span{display:block}.mr-names i{display:block;font-size:.46em;line-height:1.1;font-style:normal}
+
+/* ——— The journey: a standing stage and a sheet larger than any screen ——— */
+.mr-leg{height:calc(var(--n)*120dvh)}
+.mr-track{position:absolute;z-index:1;inset:0 0 auto;height:calc((var(--n)*120 + 100)*1dvh)}
+.mr-stage{position:sticky;top:0;height:100dvh;overflow:clip;background:var(--bg);contain:layout paint}
+.mr-stage[data-covered=true]{visibility:hidden}
+.mr-world-paper{position:absolute;left:0;top:0;background-size:640px 426px;will-change:transform;transform-origin:0 0}
+.mr-stage .mr-world-paper{transform-origin:0 0}
+.mr-veil{position:absolute;z-index:4;left:-35%;top:12%;width:170%;opacity:0;mix-blend-mode:multiply}
+.mr-near{position:absolute;z-index:6;left:50%;top:50%;width:calc(74*var(--u));opacity:0;visibility:hidden;will-change:transform,opacity}
+.mr-station{position:relative;display:flex;align-items:center;justify-content:center;min-height:100dvh;padding:24px;text-align:center}
+.mr-stage .mr-station{position:absolute;z-index:2;inset:0;padding:0;transform-origin:0 0;pointer-events:none;will-change:transform}
+.mr-stage .mr-station[data-near=false]{visibility:hidden}
+.mr-stage .mr-station[data-here=true] .mr-station-body{pointer-events:auto}
+.mr-still{position:relative;overflow-x:clip}
+.mr-station-body{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;width:min(100%,92vw,620px);transform:scale(var(--fit,1))}
+.mr-stage .mr-leaf{will-change:transform}
+.mr-card{position:relative;width:min(100%,430px);padding:34px 26px 30px;border-radius:3px;background:var(--surface);box-shadow:var(--mr-shade)}
+.mr-stage .mr-card{width:min(84vw,430px)}
+.mr-card>.mr-clip{width:20px;translate:-50% -66%}.mr-clip-side{left:17%;rotate:-8deg}
+.mr-cover-title,.mr-cover-date{font:400 20px/1.4 var(--font-display)}
+.mr-station-greeting .mr-script{margin-bottom:46px}
+.mr-letter p{white-space:pre-line;overflow-wrap:anywhere;text-wrap:pretty}
+.mr-quote{max-width:min(80vw,440px);font:italic 400 clamp(25px,7.2vw,34px)/1.38 var(--font-display);color:var(--accent);text-wrap:balance;overflow-wrap:anywhere}
+.mr-person{display:flex;flex-direction:column;align-items:center;gap:20px}
+.mr-person figure{width:min(60vw,36dvh,300px)}
+.mr-station:not(.mr-stage *) figure[data-tilt="-3"]{rotate:-3deg}.mr-station:not(.mr-stage *) figure[data-tilt="2.5"]{rotate:2.5deg}
+.mr-person-words{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:86vw}
+.mr-person-words>p{max-width:310px;text-wrap:balance;overflow-wrap:anywhere}
+.mr-person .mr-script{font-size:min(clamp(46px,13.4vw,64px),max(38px,186vw/var(--long,1)),190vw/var(--word,1));line-height:1.04}
+.mr-ig{display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:none}.mr-ig svg{width:20px;height:20px}
+.mr-medallion{position:relative;display:grid;place-items:center;width:min(66vw,36dvh,320px);filter:drop-shadow(0 14px 18px #3c101f47)}
+.mr-medallion>*{grid-area:1/1}.mr-medallion>.mr-art{width:100%}
+.mr-medallion p{position:relative;display:grid;gap:2px;color:#FFF6EC;font:400 min(18px,5vw)/1.3 var(--font-body);max-width:72%}.mr-medallion b{font:400 min(84px,21vw,11dvh)/1 var(--font-display);font-variant-numeric:lining-nums}
+.mr-countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:min(82vw,350px);margin-top:4px}
+.mr-countdown dd{font:400 36px/1.1 var(--font-display);color:var(--accent);font-variant-numeric:lining-nums tabular-nums}.mr-countdown dt{font-size:15px}
+.mr-event{padding-top:40px}.mr-event .mr-script{font-size:clamp(46px,13vw,60px)}
+.mr-event-date{margin-top:8px;font:400 21px/1.35 var(--font-display);color:var(--accent)}
+.mr-event-place{margin:18px 0 20px;overflow-wrap:anywhere;text-wrap:balance}.mr-venue{font-weight:500}
+.mr-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.mr-button-line{background:none;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.mr-stage[data-target] .mr-near{pointer-events:none}
+@media (min-width:760px){.mr-sec .mr-soaked{opacity:.8}.mr-person{flex-direction:row;gap:56px;text-align:left}.mr-person-words{align-items:flex-start;max-width:min(40vw,400px)}.mr-station-body{width:min(92vw,880px)}.mr-person figure{width:min(26vw,46dvh,330px)}.mr-person .mr-script{font-size:min(74px,560px/var(--word,1))}}
+
+/* ——— The page that slides over the table ——— */
+/* Paper, then leaves, then words: three layers shared by all sections, so a leaf may lie across the seam between two of them. */
+.mr-sec{position:relative;padding:80px 26px 92px;overflow-x:clip;text-align:center}
+.master-slide:has(>.mr-sec)::before,.master-slide:has(>.mr-still)::before{content:"";position:absolute;z-index:2;inset:0;background:var(--bg) url(/assets/renderers/merlot-reverie/images/mr-paper.webp) 50% 0/640px 426px}
+.mr-master[data-camera=on] .master-slide:has(.mr-leg)+.master-slide:not(:has(.mr-leg))::before{box-shadow:0 -26px 60px #3c101f3d}
+.mr-sec>*{position:relative}.mr-sec>.mr-leaves{position:absolute;z-index:3;max-width:760px;margin-inline:auto}
+.mr-sec>:not(.mr-leaves){z-index:4}.mr-still .mr-leaves{z-index:3}.mr-still .mr-station-body{position:relative;z-index:4}
+.mr-lede{max-width:330px;margin:12px auto 0;text-wrap:pretty}.mr-lede h3{font:400 24px/1.3 var(--font-display);color:var(--accent)}.mr-prose{white-space:pre-line;overflow-wrap:anywhere}
+.mr-note{font-size:15px;line-height:1.45;color:var(--textMuted)}
+.mr-text-button{display:inline-flex;align-items:center;min-height:44px;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:6px}
+.mr-feedback{display:block;font-size:15px;line-height:1.45;margin-top:6px;overflow-wrap:anywhere}
+.mr-photo-fallback{position:absolute;inset:0;display:grid;place-items:center;font:400 72px var(--font-script);color:var(--accent)}
+
+/* Kept as a plain column of prints until the script lays them on one pile. */
+.mr-pile ol{width:min(100%,330px);margin:26px auto 0;padding:0;list-style:none;display:grid;gap:40px}
+.mr-pile li{rotate:-2.4deg}.mr-pile li:nth-child(3n+2){rotate:2.8deg}.mr-pile li:nth-child(3n){rotate:-.6deg}
+.mr-snap{height:100%;padding:12px 12px 24px;background:#FFFEFB;box-shadow:var(--mr-shade)}
+.mr-snap-photo{position:relative;height:min(306px,42dvh);margin-bottom:18px;overflow:hidden;background:var(--bg)}.mr-snap-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.mr-snap h3{margin:6px 0 4px;font-weight:500;font-size:18px;line-height:1.35;overflow-wrap:anywhere}.mr-snap>p{padding-inline:8px;overflow-wrap:anywhere;text-wrap:pretty}
+.mr-pile[data-print-pile=on] .mr-pile-hold{position:sticky}.mr-pile[data-print-pile=on] li{grid-area:1/1;will-change:transform}
+.mr-master .mr-pile[data-print-pile=on] li+li>[data-mr-reveal]{opacity:1;transform:none;transition:none}
+.mr-year{font:400 34px/1 var(--font-display);color:var(--accent);font-variant-numeric:lining-nums}
+
+.mr-gallery{padding-inline:0}
+.mr-line{position:relative}
+.mr-cord-run{position:absolute;inset:50px 0 auto;height:36px;overflow:hidden;pointer-events:none}.mr-cord{position:absolute;left:0;top:8px;width:calc(100% + 720px);height:20px;background:0 0/720px 20px repeat-x}
+.mr-line-track{display:flex;gap:4vw;padding:62px max(26px,50vw - 330px) 40px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-inline:max(26px,50vw - 330px);overscroll-behavior-x:contain}.mr-line-track::-webkit-scrollbar{display:none}
+.mr-line-print{flex:none;width:min(60vw,260px);padding:0;border:0;background:none;scroll-snap-align:start}
+/* The print leans and swings inside its place on the cord, so the place itself, where the cord stops, stays exact. */
+.mr-line-print>.mr-print{transform-origin:50% 0;rotate:calc(var(--swing,0deg) + var(--lean,-2deg))}
+.mr-line-print[data-drop="1"]{--lean:1.6deg;margin-top:9px}.mr-line-print[data-drop="2"]{--lean:-1deg;margin-top:4px}
+.mr-line-hands{display:flex;justify-content:center;gap:14px}
+.mr-arrow{display:grid;place-items:center;width:50px;height:50px;padding:0;border:0;border-radius:50%;background:none;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.mr-arrow svg{width:22px;height:22px}
+.mr-lightbox{margin:auto;width:min(96vw,760px);max-width:none;max-height:94dvh;padding:12px 12px 14px;border:0;background:#FFFEFB;color:var(--text);text-align:center}.mr-lightbox::backdrop{background:#2a0a16d9}
+.mr-lightbox [data-gallery-close]{display:block;width:48px;height:48px;margin-left:auto;border:0;background:none;color:var(--accent);font-size:32px;line-height:1}
+.mr-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.mr-lightbox-image img{width:100%;height:72dvh;object-fit:contain}
+
+.mr-silks{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 14px;max-width:430px;margin:32px auto 0}
+.mr-silk{width:min(38vw,170px)}.mr-silk:nth-child(even) .mr-silk-cloth{rotate:4deg}.mr-silk:nth-child(odd) .mr-silk-cloth{rotate:-3deg}
+.mr-silk-cloth{position:relative;display:block;isolation:isolate;filter:drop-shadow(0 8px 10px #3c101f33)}.mr-silk-cloth i{position:absolute;inset:0;background:var(--dye);mix-blend-mode:multiply;-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.mr-silk small{display:block;margin-top:8px;font-size:16px}
+.mr-avoid{max-width:330px;margin:34px auto 0}.mr-avoid h4{font:400 20px/1.4 var(--font-display);color:var(--accent)}
+
+.mr-thread{max-width:420px;margin:38px auto 0;padding:4px 0 26px 54px;text-align:left}
+.mr-thread-line{position:absolute;left:19px;top:0;bottom:0;width:2px;background:linear-gradient(90deg,#B98A4A,#E9CF9A 45%,#9C6F33);transform:scaleY(var(--p,1));transform-origin:50% 0}
+.mr-thread-petal{position:absolute;z-index:2;left:0;top:calc(var(--p,1)*100%);width:42px;translate:0 -50%;rotate:calc(var(--p,1)*320deg - 30deg);filter:drop-shadow(0 4px 4px #3c101f40)}
+.mr-thread section+section{margin-top:44px}.mr-thread h3{font:400 clamp(42px,12vw,54px)/1.1 var(--font-script);color:var(--accent)}
+.mr-thread li{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:baseline;padding:13px 0;transition:opacity .9s ease,translate .9s var(--mr-out)}
+.mr-thread li[data-moment=ahead]{opacity:.38;translate:10px 0}
+.mr-thread time{font:400 25px/1.2 var(--font-display);color:var(--accent);font-variant-numeric:lining-nums}
+.mr-thread li span{overflow-wrap:anywhere}
+
+.mr-footage{width:min(100%,520px);margin:74px auto 0;padding:12px 12px 48px;background:#FFFEFB;box-shadow:var(--mr-shade);rotate:-1.5deg}.mr-footage>.mr-clip{width:22px}
+.mr-film{aspect-ratio:16/11;background:#2a0f1a}.mr-film,.mr-film>div{position:relative}.mr-film>div{height:100%}.mr-film video{display:block;width:100%;height:100%!important;object-fit:cover}.mr-film video:fullscreen{object-fit:contain}.mr-film [role=alert]{position:absolute;inset:0;display:grid;place-content:center;padding:14px;background:var(--surface);font-size:15px}
+
+.mr-reply{max-width:440px;margin:26px auto 0}
+.mr-envelope{position:relative;width:min(72vw,330px);margin:0 auto -34px}
+.mr-reply-card{z-index:1;width:100%;padding:28px 22px 26px;text-align:left}
+.mr-reply form fieldset{min-width:0;margin:0;padding:0;border:0}.mr-reply label,.mr-reply legend{display:block;margin:18px 0 6px;padding:0;font-weight:500}
+.mr-reply input:not([type=radio]),.mr-reply textarea{display:block;width:100%;min-height:50px;padding:11px 14px;border:1px solid #B79BA3;border-radius:6px;background:#fff;color:var(--text);font-size:17px}.mr-reply textarea{resize:vertical}
+.mr-reply .mr-attendance{margin-top:18px}.mr-attendance label{display:flex;align-items:center;gap:10px;min-height:44px;margin:0;font-weight:400}.mr-attendance input{width:20px;height:20px;accent-color:var(--accent)}
+.mr-reply .mr-button{width:100%;margin-top:20px}
+
+.mr-parcel{width:min(56vw,260px);margin:14px auto 0}
+.mr-presents{display:grid;gap:20px;max-width:400px;margin:28px auto 0}.mr-present h3{font:400 22px/1.3 var(--font-display);color:var(--accent)}.mr-account-number{font-size:22px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.mr-present .mr-button{margin-top:14px}.mr-gift-note{margin-top:20px}
+.mr-family{margin-top:28px}.mr-family h3{font:400 23px/1.35 var(--font-display);color:var(--accent);overflow-wrap:anywhere}
+.mr-closing{padding-bottom:calc(min(34vw,320px) + 70px)}
+.mr-closing-print{width:min(64vw,300px);margin:86px auto 0;rotate:2.5deg}
+.mr-signoff{margin-top:40px}.mr-closing .mr-names{font-size:min(clamp(58px,17vw,92px),206vw/var(--word,1))}
+.mr-hashtag{margin-top:12px;overflow-wrap:anywhere}
+.mr-bed{position:absolute!important;left:50%;bottom:0;width:max(106vw,460px);max-width:1200px;translate:-50% 0}
+.mr-brand{position:absolute!important;z-index:3!important;left:50%;bottom:18px;display:grid;place-items:center;width:72px;height:72px;translate:-50% 0;border-radius:50%;background:#FFFDF9;color:#4B2633}.mr-brand svg,.mr-brand img{height:33px;width:auto}
+.mr-loading{display:grid;place-content:center;gap:12px;height:100%;padding:24px;text-align:center}
+
+/* ——— Entrances below the journey ——— */
+.mr-master[data-animation=on] [data-mr-reveal]{transition-property:opacity,transform;transition-duration:var(--mr-dur,1200ms);transition-timing-function:var(--mr-out);transition-delay:var(--mr-delay,0ms)}
+.mr-master[data-animation=on] [data-mr-state=pending]{opacity:0;transition-duration:0s;transition-delay:0s}
+.mr-master[data-animation=on] [data-mr-reveal=fade][data-mr-state=pending]{transform:none}
+.mr-master[data-animation=on] [data-mr-reveal=rise][data-mr-state=pending]{transform:translate3d(0,30px,0)}
+.mr-master[data-animation=on] [data-mr-reveal=photo][data-mr-state=pending]{transform:translate3d(0,-66px,0) rotate(9deg) scale(1.1)}
+.mr-master[data-animation=on] [data-mr-reveal=card][data-mr-state=pending]{transform:translate3d(0,72px,0) rotate(-4deg) scale(.97)}
+.mr-master[data-animation=on] [data-mr-reveal=left][data-mr-state=pending]{transform:translate3d(-60px,0,0)}
+.mr-master[data-animation=on] [data-mr-reveal=right][data-mr-state=pending]{transform:translate3d(60px,0,0)}
+.mr-master[data-animation=on] [data-mr-reveal=write]{transition-property:clip-path;transition-timing-function:cubic-bezier(.6,.05,.36,1)}
+.mr-master[data-animation=on] [data-mr-reveal=write][data-mr-state=pending]{clip-path:inset(-30% 97% -30% -6%)}
+.mr-master[data-animation=on] [data-mr-reveal=write][data-mr-state=shown]{clip-path:inset(-30% -6% -30% -6%)}
+
+/* A breath of air, only where the reader is and only while the leaves are at rest on the paper. */
+@keyframes mr-breathe{from{rotate:-1.3deg}to{rotate:1.5deg}}
+.mr-master[data-ambient=on] .mr-stage .mr-station[data-here=true] .mr-leaf:not(.mr-soaked)>.mr-art>img{transform-origin:50% 0;animation:mr-breathe 6.5s ease-in-out infinite alternate}
+.mr-master[data-ambient=on] .mr-stage .mr-station .mr-leaf:nth-child(even)>.mr-art>img{animation-duration:8.2s!important;animation-delay:-3s!important}
+.mr-master:has(dialog[open]) .mr-stage *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.mr-master *{animation:none!important;transition:none!important}}
+.mr-master[data-animation=off] :is([data-mr-state],[data-mr-reveal]){opacity:1!important;transform:none!important;clip-path:none!important}
+.mr-master[data-animation=off] *{transition:none!important;animation:none!important}

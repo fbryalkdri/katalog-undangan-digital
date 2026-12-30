@@ -1,0 +1,134 @@
+/* Peony Manor opening: the cover assembles itself piece by piece, then the words are written.
+   Layout is the shared stage geometry below (the same block as in globals.css), so on "Buka Undangan" the scene
+   dissolves onto the renderer's identical stage, whose gate swings open for the camera to push through. */
+.contoh-opening[data-cover=peony-manor]{--pmo-blush:#C46F8A;background:#EEF8FA!important;overflow:hidden;opacity:1;transition:opacity .45s cubic-bezier(.45,0,.25,1) .15s,visibility 0s linear .6s}
+.contoh-opening[data-cover=peony-manor]::before,.contoh-opening[data-cover=peony-manor]::after{display:none!important}
+.contoh-opening[data-cover=peony-manor][data-state=leaving]{transform:none!important;opacity:0!important;pointer-events:none}
+.contoh-opening[data-cover=peony-manor][data-state=leaving] .pmo-card{opacity:0;transition:opacity .3s ease-in}
+.pmo-scene{position:absolute;inset:0;overflow:hidden;container-type:size}
+.contoh-opening .pmo-scene img{max-width:none}
+.contoh-opening .pmo-sky{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pmo-in>img{display:block;width:100%;height:auto}
+.pmo-in{pointer-events:none}
+/* stage geometry (identical in globals.css and opening.css; only the class prefix differs)
+   A 702 × 1300 picture standing on the foot of the screen, measured in cqw (100 wide, 185 tall). */
+.pmo-composition{position:absolute;left:50%;bottom:0;z-index:3;width:min(100%,calc(100cqh*702/1300),760px);aspect-ratio:702/1300;translate:-50% 0;container-type:inline-size}
+.pmo-composition>*{position:absolute}
+.pmo-stage-cloud-left{left:-30%;bottom:116cqw;width:88%}
+.pmo-stage-cloud-right{right:-34%;bottom:108cqw;width:84%;scale:-1 1}
+.pmo-stage-cloud-small{left:56%;bottom:184cqw;width:58%}
+.pmo-stage-manor{left:19%;width:62%;bottom:46cqw;transform-origin:50% 100%}
+.pmo-stage-garden{left:-25%;width:150%;bottom:-6cqw;transform-origin:50% 40%}
+.pmo-stage-tree{bottom:42cqw;width:47%;transform-origin:50% 100%}
+.pmo-stage-tree-left{left:-20%}
+.pmo-stage-tree-right{right:-20%;scale:-1 1}
+.pmo-stage-fountain{left:32%;width:36%;bottom:27cqw;z-index:2;transform-origin:50% 100%}
+.pmo-gate{left:0;right:0;bottom:23cqw;height:50cqw;z-index:3;perspective:160cqw;transform-origin:50% 55%}
+.pmo-gate>*{position:absolute;bottom:0}
+.pmo-gate-fence{width:38%}
+.pmo-gate-fence-left{left:-25%}
+.pmo-gate-fence-right{right:-25%;scale:-1 1}
+.pmo-gate-pillar{width:18%;z-index:2}
+.pmo-gate-pillar-left{left:9%}
+.pmo-gate-pillar-right{right:9%;scale:-1 1}
+.pmo-gate-leaf{width:26%;z-index:1;bottom:1cqw}
+.pmo-gate-leaf-left{left:24%;transform-origin:0 50%}
+.pmo-gate-leaf-right{left:76%;scale:-1 1;transform-origin:0 50%}
+.pmo-stage-border{left:-14%;width:128%;bottom:-15cqw;z-index:4;transform-origin:50% 100%}
+.pmo-stage-cluster{width:36%;bottom:-3cqw;z-index:5}
+.pmo-stage-cluster-left{left:-14%}
+.pmo-stage-cluster-right{right:-14%;scale:-1 1}
+.pmo-stage-dove{z-index:6}
+.pmo-stage-dove-1{left:4%;bottom:121cqw;width:25%}
+.pmo-stage-dove-2{right:3%;bottom:123cqw;width:21%}
+.pmo-stage-dove-3{right:25%;bottom:124cqw;width:14%}
+.pmo-stage-copy{top:calc(5cqw - .62*(100cqh - 185.2cqw));left:0;right:0;z-index:7;display:flex;flex-direction:column;align-items:center;text-align:center;color:#46585D}
+.pmo-stage-copy::before{content:"";position:absolute;inset:-14cqw -14cqw;z-index:-1;background:radial-gradient(closest-side,#FFFFFFA6,#FFFFFF73 50%,#FFFFFF00);pointer-events:none}
+.pmo-stage-invite{margin:0;font:600 4.1cqw/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.03em}
+.pmo-stage-title{margin:0;font:600 5.6cqw/1.25 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+.pmo-stage-copy .pmo-stage-names{width:100%;margin:0;font:inherit;letter-spacing:normal;text-transform:none}
+.pmo-names{display:block;width:100%;height:2.4em;overflow:visible;font:400 var(--size,16cqw)/1 'Great Vibes','Snell Roundhand',cursive;fill:#46585D;text-anchor:middle}
+.pmo-names .pmo-names-amp{font-size:.55em;fill:#C46F8A}
+.pmo-stage-date{margin:0;font:700 4.2cqw/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em}
+/* end stage geometry */
+/* dove rig */
+.pmo-dove{display:block;aspect-ratio:4/5;pointer-events:none}
+.pmo-dove>i,.pmo-dove>i>b{position:absolute;inset:0;display:block}
+.pmo-dove>i{transform-origin:60% 50%;filter:drop-shadow(0 .3px .7px #3F6470B3) drop-shadow(0 3px 4px #3F647040)}
+.pmo-dove>i>b{overflow:hidden}
+.pmo-dove[data-flip]>i{scale:-1 1}
+.pmo-dove img{position:absolute;left:0;top:0;display:block;width:800%;max-width:none;height:auto;transform:translateX(-12.5%)}
+.pmo-stage-dove-1{--from:-34cqw;--to:104cqw;--low:9cqw;--high:1cqw;--soar:17s;--soar-at:6.5s;--flap:4.10s;--flap-at:0s}
+.pmo-stage-dove-2{--from:-104cqw;--to:30cqw;--low:12cqw;--high:0cqw;--soar:17s;--soar-at:9.2s;--flap:3.81s;--flap-at:-1.7s}
+.pmo-stage-dove-3{--from:-84cqw;--to:46cqw;--low:7cqw;--high:-4cqw;--soar:17s;--soar-at:10.6s;--flap:3.53s;--flap-at:-3.1s}
+/* end dove rig */
+
+/* The guest and the button, on a slip of paper in front of the gate. */
+.pmo-card{left:50%;bottom:calc(5cqw + env(safe-area-inset-bottom));translate:-50% 0;z-index:8;display:grid;justify-items:center;gap:2cqw;min-width:56cqw;max-width:78cqw;padding:3.2cqw 5cqw 3.4cqw;border-radius:3.4cqw;background:#FFFDF9F0;box-shadow:0 0 0 1px #FFFFFF,inset 0 0 0 1.2cqw #FFFDF9,inset 0 0 0 1.45cqw #EBCAD3,0 5cqw 8cqw -5cqw #3F5A62B3;text-align:center}
+.pmo-guest{display:grid;margin:0;font:700 5cqw/1.2 'Cormorant Garamond',Georgia,serif;color:#46585D;overflow-wrap:anywhere}
+.pmo-guest small{font:600 3.5cqw/1.35 'Cormorant Garamond',Georgia,serif;color:#5F6E71}
+.pmo-button{min-height:44px;padding:2cqw 7cqw;border:0;border-radius:999px;background:#B55C78;color:#FFFFFF;font:700 max(16px,4.1cqw)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.03em;cursor:pointer;transition:background .25s}
+.pmo-button:hover{background:#A34D69}
+.pmo-button:disabled{opacity:.6;cursor:default}
+.pmo-button:focus-visible{outline:2px solid #46585D;outline-offset:3px}
+.pmo-demo{margin:0;font:600 max(11px,2.9cqw)/1.3 'Cormorant Garamond',Georgia,serif;color:#5F6E71}
+
+/* The pen: a thick stroke travels along each letter's outline inside a mask and uncovers the ink beneath it. */
+.pmo-names .pmo-pen{fill:#FFFFFF;stroke:none}
+.pmo-word{display:inline-block}
+
+/* ——— Assembly. Without motion (reduced, "no animation", or completed by a tap) everything simply is in place. ——— */
+@media (prefers-reduced-motion:no-preference){
+.contoh-opening[data-cover=peony-manor]:not([data-assembled],[data-opening-motion=reduced]) .pmo-in{animation:var(--in) var(--for,1.3s) var(--by,cubic-bezier(.2,.7,.2,1)) var(--at,0s) both}
+}
+@keyframes pmo-slide{from{transform:translateX(-70%);opacity:0}45%{opacity:1}to{transform:none;opacity:1}}
+@keyframes pmo-raise{from{transform:translateY(22%);opacity:0}to{transform:none;opacity:1}}
+@keyframes pmo-plant{0%{transform:scale(.6,.48) rotate(-4deg);opacity:0}28%{opacity:1}74%{transform:scale(1.012,1.018) rotate(.7deg)}100%{transform:none;opacity:1}}
+@keyframes pmo-zoom{from{transform:scale(.66);opacity:0}40%{opacity:1}to{transform:none;opacity:1}}
+/* Fence and pillars glide in along the ground, slowing to a stop; the leaves are hung open and swing shut. */
+@keyframes pmo-roll{from{transform:translateX(-58%);opacity:0}35%{opacity:1}to{transform:none;opacity:1}}
+@keyframes pmo-hang{0%{transform:rotateY(-78deg);opacity:0}16%{opacity:1}84%{transform:rotateY(3deg)}100%{transform:none;opacity:1}}
+@keyframes pmo-bloom{from{transform:translateY(38%) scale(.86);opacity:0}45%{opacity:1}to{transform:none;opacity:1}}
+@keyframes pmo-word{from{transform:translateY(.5em);opacity:0;filter:blur(3px)}to{transform:none;opacity:1;filter:none}}
+@keyframes pmo-draw{0%{stroke-dashoffset:var(--length);stroke-opacity:1}100%{stroke-dashoffset:0;stroke-opacity:1}}
+@keyframes pmo-ink{to{fill-opacity:1}}
+@keyframes pmo-card{from{translate:-50% 5cqw;opacity:0}to{translate:-50% 0;opacity:1}}
+@keyframes pmo-sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}
+@keyframes pmo-drift{from{transform:translateX(-3%)}to{transform:translateX(4%)}}
+@keyframes pmo-wingbeat{0%{transform:translateX(-37.5%)}1.71%{transform:translateX(-50%)}2.93%{transform:translateX(-62.5%)}4.63%{transform:translateX(-75%)}6.34%{transform:translateX(-87.5%)}7.8%{transform:translateX(-0%)}9.76%{transform:translateX(-12.5%)}11.22%{transform:translateX(-25%)}12.93%{transform:translateX(-37.5%)}14.63%{transform:translateX(-50%)}15.85%{transform:translateX(-62.5%)}17.56%{transform:translateX(-75%)}19.27%{transform:translateX(-87.5%)}20.73%{transform:translateX(-0%)}22.68%{transform:translateX(-12.5%)}24.15%{transform:translateX(-25%)}25.85%{transform:translateX(-37.5%)}27.56%{transform:translateX(-50%)}28.78%{transform:translateX(-62.5%)}30.49%{transform:translateX(-75%)}32.2%{transform:translateX(-87.5%)}33.66%{transform:translateX(-0%)}35.61%{transform:translateX(-12.5%)}37.07%{transform:translateX(-25%)}38.78%{transform:translateX(-37.5%)}40.49%{transform:translateX(-50%)}41.71%{transform:translateX(-62.5%)}43.41%{transform:translateX(-75%)}45.12%{transform:translateX(-87.5%)}46.59%{transform:translateX(-0%)}48.54%{transform:translateX(-12.5%)}50%{transform:translateX(-25%)}51.71%{transform:translateX(-37.5%)}53.41%{transform:translateX(-50%)}54.63%{transform:translateX(-62.5%)}56.34%{transform:translateX(-75%)}58.05%{transform:translateX(-87.5%)}59.51%{transform:translateX(-0%)}61.46%{transform:translateX(-12.5%)}62.93%{transform:translateX(-25%)}100%{transform:translateX(-25%)}}
+@keyframes pmo-lift{0%{transform:translateY(10.5%) rotate(-1.0deg)}6.34%{transform:translateY(5.5%) rotate(-2.0deg)}12.93%{transform:translateY(6.9%) rotate(-1.8deg)}19.27%{transform:translateY(1.9%) rotate(-2.8deg)}25.85%{transform:translateY(3.3%) rotate(-2.6deg)}32.2%{transform:translateY(-1.7%) rotate(-3.6deg)}38.78%{transform:translateY(-0.3%) rotate(-3.4deg)}45.12%{transform:translateY(-5.3%) rotate(-4.4deg)}51.71%{transform:translateY(-3.9%) rotate(-4.2deg)}58.05%{transform:translateY(-8.9%) rotate(-5.2deg)}64.63%{transform:translateY(-10.0%) rotate(-4.0deg)}78.05%{transform:translateY(-7.0%) rotate(1.5deg)}95.12%{transform:translateY(7.0%) rotate(3.0deg)}100%{transform:translateY(10.5%) rotate(-1deg)}}
+@keyframes pmo-soar{0%{translate:var(--from) 0}74%,100%{translate:var(--to) 0}}
+@keyframes pmo-climb{from{transform:translateY(var(--low))}to{transform:translateY(var(--high))}}
+.pmo-stage-cloud-left{--in:pmo-slide;--for:3.4s;--at:.1s}
+.pmo-stage-cloud-right{--in:pmo-slide;--for:3.4s;--at:.4s}
+.pmo-stage-cloud-small{--in:pmo-slide;--for:3.6s;--at:.75s}
+.pmo-stage-garden{--in:pmo-raise;--for:2.3s;--at:.8s}
+.pmo-stage-tree-left{--in:pmo-plant;--for:2.6s;--at:1.4s}
+.pmo-stage-tree-right{--in:pmo-plant;--for:2.6s;--at:1.8s}
+.pmo-stage-manor{--in:pmo-zoom;--for:2.8s;--at:2.3s}
+.pmo-stage-fountain{--in:pmo-bloom;--for:2s;--at:3.3s}
+.pmo-gate-fence-left{--in:pmo-roll;--for:2.3s;--at:3.7s}
+.pmo-gate-fence-right{--in:pmo-roll;--for:2.3s;--at:4s}
+.pmo-gate-pillar-left{--in:pmo-roll;--for:2.1s;--at:4.4s}
+.pmo-gate-pillar-right{--in:pmo-roll;--for:2.1s;--at:4.7s}
+.pmo-gate-leaf-left{--in:pmo-hang;--for:2.8s;--by:cubic-bezier(.4,.05,.3,1);--at:5.2s}
+.pmo-gate-leaf-right{--in:pmo-hang;--for:2.8s;--by:cubic-bezier(.4,.05,.3,1);--at:5.45s}
+.pmo-stage-border{--in:pmo-bloom;--for:2.2s;--at:5.9s}
+.pmo-stage-cluster-left{--in:pmo-bloom;--for:2.2s;--at:6.2s}
+.pmo-stage-cluster-right{--in:pmo-bloom;--for:2.2s;--at:6.45s}
+@media (prefers-reduced-motion:no-preference){
+.contoh-opening[data-cover=peony-manor]:not([data-assembled],[data-opening-motion=reduced]) .pmo-word{animation:pmo-word .9s cubic-bezier(.22,1,.36,1) var(--at) both}
+.contoh-opening[data-cover=peony-manor]:not([data-assembled],[data-opening-motion=reduced]) .pmo-stage-copy::before{animation:pmo-solid 1.8s ease-out 6.6s both}
+.contoh-opening[data-cover=peony-manor]:not([data-assembled],[data-opening-motion=reduced]) .pmo-pen tspan{fill-opacity:0;stroke:#FFFFFF;stroke-width:.13em;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:var(--length) 40em;animation:pmo-draw var(--time) cubic-bezier(.35,.1,.45,1) var(--at) both,pmo-ink .25s linear calc(var(--at) + var(--time)) forwards}
+.contoh-opening[data-cover=peony-manor]:not([data-assembled],[data-opening-motion=reduced]) .pmo-card{animation:pmo-card .8s cubic-bezier(.22,1,.36,1) var(--at) both}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-sway{transform-origin:50% 100%;animation:pmo-sway 6s ease-in-out infinite alternate}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-stage-tree-right .pmo-sway,.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-stage-cluster-left .pmo-sway{animation-duration:7.4s;animation-delay:-2s}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-drift{animation:pmo-drift 17s ease-in-out infinite alternate}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-stage-dove{animation:pmo-soar var(--soar) linear var(--soar-at) infinite both,pmo-climb var(--soar) ease-in-out var(--soar-at) infinite alternate both}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-dove>i{animation:pmo-lift var(--flap) ease-in-out var(--flap-at) infinite}
+.contoh-opening[data-cover=peony-manor]:not([data-opening-motion=reduced]) .pmo-dove img{animation:pmo-wingbeat var(--flap) step-end var(--flap-at) infinite}
+}
+/* Nothing starts before the renderer is ready; the pieces wait, unseen, in their first pose. */
+.contoh-opening[data-cover=peony-manor][data-arrival=pending] :is(.pmo-in,.pmo-dove,.pmo-dove>i,.pmo-dove img,.pmo-word,.pmo-card,.pmo-pen tspan,.pmo-stage-copy::before){animation-play-state:paused!important}
+@keyframes pmo-solid{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.contoh-opening[data-cover=peony-manor],.contoh-opening[data-cover=peony-manor] .pmo-card{transition:none}}

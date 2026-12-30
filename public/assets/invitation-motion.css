@@ -1,0 +1,11 @@
+.contoh-falling{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none;z-index:30;contain:paint}
+.contoh-particle{position:absolute;top:-12%;width:var(--fall-size,24px);height:var(--fall-size,24px);background:center/contain no-repeat;animation:contoh-petal-fall var(--fall-duration,17s) linear var(--fall-delay,0s) infinite;pointer-events:none}
+.contoh-particle-petal{background-image:url('/assets/renderers/roseraie-scroll/images/petal-blush.webp')}
+.contoh-particle-leaf{background-image:url('/assets/renderers/roseraie-scroll/images/leaf-sage.webp')}
+@keyframes contoh-petal-fall{0%{transform:translate3d(0,-6vh,0) rotate(0);opacity:0}10%{opacity:.85}50%{transform:translate3d(calc(var(--fall-drift,60px) * -.35),55vh,0) rotate(155deg);opacity:.7}90%{opacity:.8}100%{transform:translate3d(var(--fall-drift,60px),118vh,0) rotate(330deg);opacity:0}}
+html[data-contoh-opening=closed] body *{animation-play-state:paused!important}
+html[data-contoh-opening=open]:not([data-contoh-opening-motion=off]) body{animation:contoh-reader-open 650ms cubic-bezier(.23,1,.32,1) both}
+@keyframes contoh-reader-open{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:767px){.contoh-particle:nth-child(n+13){display:none}}
+@media(prefers-reduced-motion:reduce){.contoh-falling{display:none}html[data-contoh-opening=open]:not([data-contoh-opening-motion=off]) body{animation:none}.rs-master[data-motion=full] .contoh-falling,html[data-contoh-motion=full] .contoh-falling,.contoh-opening[data-motion=full]>.contoh-falling{display:block}}
+html[data-contoh-ambient=off] .contoh-falling,html[data-contoh-hidden=true] .contoh-falling,[data-ambient=off]>.contoh-falling,[data-ambient-hidden=true]>.contoh-falling{display:none!important}

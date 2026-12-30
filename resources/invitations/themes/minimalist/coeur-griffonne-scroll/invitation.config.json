@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "templateId": "coeur-griffonne-scroll",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Teman & keluarga tersayang!",
+    "text": "Kalau kamu sedang membaca ini, artinya kamu punya tempat khusus di hati kami. Dengan memohon rahmat dan ridha Tuhan, kami ingin berbagi hari paling bahagia kami bersamamu."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Terima kasih sudah menjadi bagian dari cerita kami. Kehadiran dan doamu adalah hadiah terindah. Sampai jumpa di hari bahagia, siapkan sepatu dansa terbaikmu!",
+    "source": "#AlikaRendraAkhirnya"
+  },
+  "couple": {
+    "bride": {
+      "name": "Alika",
+      "fullName": "Alika Maharani",
+      "parents": "Putri dari Bapak Surya Pratama dan Ibu Wulan Sari",
+      "photo": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-bride.webp",
+      "instagram": "@alika.contoh"
+    },
+    "groom": {
+      "name": "Rendra",
+      "fullName": "Rendra Aditya",
+      "parents": "Putra dari Bapak Bayu Aditya dan Ibu Ratna Dewi",
+      "photo": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-groom.webp",
+      "instagram": "@rendra.contoh"
+    },
+    "hashtag": "#AlikaRendraAkhirnya",
+    "quote": ""
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Minggu",
+      "date": "15 Agustus 2027",
+      "time": "09:00 WIB",
+      "venue": "Rumah Kebun Ilalang",
+      "address": "Jl. Contoh Padang Rumput No. 15, Bandung. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-15T09:00:00+07:00",
+      "endISO": "2027-08-15T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Minggu",
+      "date": "15 Agustus 2027",
+      "time": "16:00 – 21:00 WIB",
+      "venue": "Rumah Kebun Ilalang",
+      "address": "Jl. Contoh Padang Rumput No. 15, Bandung. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-08-15T16:00:00+07:00",
+      "endISO": "2027-08-15T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-08-15T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: digendong melintasi padang bunga"
+    },
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: kecupan di kening saat senja"
+    },
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: genggaman tangan dan cincin"
+    },
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: piknik bersulang di padang rumput"
+    },
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: berlari bergandengan di ilalang"
+    },
+    {
+      "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: berdansa di tengah padang bunga"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/coeur-griffonne-scroll/audio/cg-music-box.wav",
+    "file": "",
+    "title": "Kotak Musik Kita",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Kopi Pertama",
+      "year": "2021",
+      "description": "Satu meja tersisa di kafe yang penuh, dua orang asing yang terpaksa berbagi. Satu cangkir kopi berubah jadi tiga jam obrolan yang tidak ingin kami akhiri.",
+      "image": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-story-1.webp"
+    },
+    {
+      "chapter": "Akhirnya, Ya!",
+      "year": "2026",
+      "description": "Di padang rumput favorit kami, dengan lutut gemetar dan cincin di saku, satu pertanyaan dijawab dengan tawa dan satu kata yang paling kami tunggu.",
+      "image": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-story-2.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Taman Musim Panas",
+    "description": "Kami akan senang sekali bila kamu hadir dalam warna-warna hangat berikut. Geser kartunya untuk melihat semua warna.",
+    "colors": [
+      {
+        "hex": "#F5D0C7",
+        "name": "Merah muda blush"
+      },
+      {
+        "hex": "#F1DE9B",
+        "name": "Kuning mentega"
+      },
+      {
+        "hex": "#8A8B5C",
+        "name": "Hijau zaitun"
+      },
+      {
+        "hex": "#5B3A2E",
+        "name": "Cokelat kopi"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin",
+      "Merah menyala"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "16.00",
+        "title": "Sambutan tamu"
+      },
+      {
+        "time": "17.00",
+        "title": "Makan malam"
+      },
+      {
+        "time": "19.00",
+        "title": "Potong kue"
+      },
+      {
+        "time": "20.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Surya Pratama",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Bayu Aditya",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#FDF5EC",
+      "surface": "#FFFCF6",
+      "surface2": "#F5D0C7",
+      "text": "#3A1414",
+      "textMuted": "#6E4A44",
+      "textDim": "#9C807A",
+      "accent": "#700909",
+      "gold": "#CB1B1B",
+      "goldLight": "#F5D0C7",
+      "goldDim": "#4A0606"
+    },
+    "typography": {
+      "displayFont": "Prata",
+      "bodyFont": "Jost",
+      "scriptFont": "Mrs Saint Delafield"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/coeur-griffonne-scroll/video/cg-film.webm",
+  "shareMessage": "Akhirnya! Alika dan Rendra menikah. Kami mengundangmu merayakannya di padang bunga.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-cover.webp",
+        "alt": "Foto ilustratif pasangan berpelukan di padang bunga"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/coeur-griffonne-scroll/images/cg-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-08-01"
+}

@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "templateId": "peony-manor",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Para Tamu Terkasih",
+    "text": "Di hari yang istimewa ini, sungguh berarti bagi kami untuk dikelilingi oleh orang-orang terdekat dan tersayang di hati kami. Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Sampai jumpa di taman kami.",
+    "source": "#NadiraArgaDiTaman"
+  },
+  "couple": {
+    "bride": {
+      "name": "Nadira",
+      "fullName": "Nadira Salsabila",
+      "parents": "Putri dari Bapak Haryo Wibisono dan Ibu Ratna Kemuning",
+      "photo": "/assets/renderers/peony-manor/images/pm-demo-bride.webp",
+      "instagram": "@nadira.contoh"
+    },
+    "groom": {
+      "name": "Arga",
+      "fullName": "Arga Mahendra",
+      "parents": "Putra dari Bapak Surya Mahendra dan Ibu Dewi Anggraini",
+      "photo": "/assets/renderers/peony-manor/images/pm-demo-groom.webp",
+      "instagram": "@arga.contoh"
+    },
+    "hashtag": "#NadiraArgaDiTaman",
+    "quote": "Di antara langit yang lapang dan taman yang bermekaran, kami menemukan rumah dalam diri satu sama lain."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "15 Mei 2027",
+      "time": "09:00 WIB",
+      "venue": "Wisma Peony",
+      "address": "Jl. Contoh Taman Langit No. 12, Bandung. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-05-15T09:00:00+07:00",
+      "endISO": "2027-05-15T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "15 Mei 2027",
+      "time": "16:00 – 19:00 WIB",
+      "venue": "Wisma Peony",
+      "address": "Jl. Contoh Taman Langit No. 12, Bandung. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandung",
+      "startISO": "2027-05-15T16:00:00+07:00",
+      "endISO": "2027-05-15T19:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-05-15T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: di depan manor"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: detail genggaman tangan"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: di tepi pagar batu"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-7.webp",
+      "alt": "Foto ilustratif: menari di taman"
+    },
+    {
+      "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-8.webp",
+      "alt": "Foto ilustratif: bersandar di bahu"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/peony-manor/audio/pm-garden-waltz.wav",
+    "file": "",
+    "title": "Spring Path",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Sebuah Pertemuan",
+      "year": "2021",
+      "description": "Kami pertama kali bertemu di sebuah taman kota, berteduh di bawah pohon yang sama saat hujan sore.",
+      "image": "/assets/renderers/peony-manor/images/pm-demo-story-1.webp"
+    },
+    {
+      "chapter": "Berjalan Bersama",
+      "year": "2024",
+      "description": "Musim berganti, dan kami belajar merayakan hal-hal kecil serta saling menemani di setiap langkah.",
+      "image": "/assets/renderers/peony-manor/images/pm-demo-story-2.webp"
+    },
+    {
+      "chapter": "Sebuah Janji",
+      "year": "2026",
+      "description": "Di depan air mancur yang berkilau, sebuah pertanyaan sederhana dijawab dengan sepenuh hati.",
+      "image": "/assets/renderers/peony-manor/images/pm-demo-gallery-7.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Langit & Peony",
+    "description": "Kami akan berbahagia bila Anda hadir mengenakan warna-warna pernikahan kami.",
+    "colors": [
+      {
+        "hex": "#A9D9E6",
+        "name": "Biru langit"
+      },
+      {
+        "hex": "#EBB3C2",
+        "name": "Merah muda peony"
+      },
+      {
+        "hex": "#EFE8DA",
+        "name": "Gading"
+      },
+      {
+        "hex": "#A6BE88",
+        "name": "Hijau daun"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "09.45",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "16.00",
+        "title": "Penyambutan tamu di taman"
+      },
+      {
+        "time": "16.45",
+        "title": "Sambutan dan potong kue"
+      },
+      {
+        "time": "17.30",
+        "title": "Santap sore"
+      },
+      {
+        "time": "18.30",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Haryo Wibisono",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Surya Mahendra",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#EEF8FA",
+      "surface": "#FFFDF9",
+      "surface2": "#E3F2F5",
+      "text": "#4C5254",
+      "textMuted": "#6E7577",
+      "textDim": "#9AA2A3",
+      "accent": "#C46F8A",
+      "gold": "#B7A27A",
+      "goldLight": "#EADFCB",
+      "goldDim": "#8C7B58"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Cormorant Garamond",
+      "scriptFont": "Great Vibes"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/peony-manor/video/pm-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda merayakan hari bahagia Nadira dan Arga di taman Wisma Peony.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/peony-manor/images/pm-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/peony-manor/images/pm-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/peony-manor/images/pm-demo-gallery-7.webp",
+        "alt": "Foto ilustratif menari di taman"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-05-01"
+}

@@ -1,0 +1,619 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Peony Manor — a watercolour manor under a clear turquoise sky, reached through a wrought-iron gate, its garden
+ * edged with blush peonies. Built as a film: the page never scrolls. One sky, a garland in each upper corner and a bed
+ * of flowers stay in place; every section is a shot fixed to the screen. At a change a bank of mist drifts across, the
+ * old garden dissolves and the next one comes in plane by plane. Leaves, petals and water move by lib/breeze.
+ * Ink is a soft slate (#4F6166); names are a flowing script (Great Vibes); captions are typed letter by letter and
+ * script lines are drawn on from left to right.
+ */
+:root{--bg:#EEF8FA;--surface:#FFFDF9;--surface2:#E3F2F5;--text:#4C5254;--textMuted:#6E7577;--textDim:#9AA2A3;--accent:#C46F8A;--gold:#B7A27A;--goldLight:#EADFCB;--goldDim:#8C7B58;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Cormorant Garamond',Georgia,serif;--font-script:'Great Vibes','Snell Roundhand',cursive}
+*{box-sizing:border-box}
+html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}
+button,a,input,textarea,select{touch-action:manipulation}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.5}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}
+h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.pm-master{--ink:#4F6166;--slate:#5D7378;--blush:var(--accent);--petal:#EBB3C2;--leaf:#7E9E5E;--sky:#A9D9E6;--paper:#FFFDF9;--pm-ease:cubic-bezier(.45,0,.25,1);position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:500 18px/1.6 var(--font-body)}
+.pm-master .contoh-slideshow{position:relative;z-index:1;height:100%;width:100%}
+.pm-master [data-scroll-reader]{scrollbar-width:none;background:transparent}
+.pm-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.pm-master [data-continuous-sections] .master-slide{min-height:0}
+.pm-master .master-slide{overflow:clip;background:transparent}
+@media (min-width:700px){.pm-master .pm-hold>.pm-body{max-width:552px;margin-inline:auto}}
+
+/* ═════════ The film: one ground, changing gardens, shots fixed to the screen ═════════ */
+.pm-paintings{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--bg);container-type:size}
+.pm-painting-sky{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.pm-wash{position:absolute;inset:0;z-index:4;background:linear-gradient(#FFFFFF40,#FFFFFF59 34%,#FFFFFF1F 52%,#FFFFFF00 66%);transition:opacity 1.2s}
+.pm-master:is([data-pm-shot=manor],:not([data-pm-shot])) .pm-wash{opacity:0}
+.pm-painting{position:absolute;inset:0;z-index:5;overflow:hidden;container-type:size}
+.pm-painting[data-show=out]{z-index:4}
+.pm-painting[data-show=off]{visibility:hidden}
+.pm-view{position:absolute;inset:0;translate:0 var(--sink,0px);transition:translate 1.2s cubic-bezier(.37,0,.63,1)}
+.pm-view>*{position:absolute}
+.pm-living{position:relative;display:block}
+.pm-living>img{display:block;width:100%;height:auto}
+.pm-living>canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.pm-living>canvas[data-live]{opacity:1}
+.pm-living:has(>canvas[data-live=all])>img{opacity:0}
+
+/* Shots. Each is a layer over the pictures; one taller than the screen scrolls inside itself. */
+.pm-hold{position:relative;min-height:100dvh}
+.pm-master[data-film=on]{--vh:var(--pm-vh,100dvh)}
+.pm-master[data-film=on] [data-scroll-reader]{overflow:hidden!important;scroll-behavior:auto}
+.pm-master[data-film=on] .pm-scene{height:var(--vh)}
+.pm-master[data-film=on] .pm-hold{position:fixed;inset:0 0 auto;height:var(--vh);min-height:0;overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y pinch-zoom;opacity:0;pointer-events:none}
+.pm-master[data-film=on] .pm-hold::-webkit-scrollbar{display:none}
+.pm-master[data-film=on] .pm-scene:is([data-pm-live=on],[data-pm-live=out])>.pm-hold{opacity:1}
+.pm-master[data-film=on] .pm-scene[data-pm-live=on]>.pm-hold{pointer-events:auto}
+.pm-master[data-film=on] .pm-scene[data-pm-live=off] *{animation-play-state:paused!important}
+
+/* The change: words leave and arrive in the direction of the swipe, mist passes, gardens dissolve. Only opacity and
+   transforms move, so it stays smooth on a phone. */
+@keyframes pm-leave{to{opacity:0;transform:translateY(calc(var(--way,1)*-26px))}}
+@keyframes pm-arrive{from{opacity:0;transform:translateY(calc(var(--way,1)*22px))}to{opacity:1;transform:none}}
+@keyframes pm-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes pm-fade-out{to{opacity:0}}
+.pm-master[data-pm-way=back]{--way:-1}
+.pm-master[data-animation=on][data-pm-way] .pm-scene[data-pm-live=out]>.pm-hold{animation:pm-leave .6s cubic-bezier(.4,0,.7,.4) both}
+.pm-master[data-animation=on][data-pm-way] .pm-scene[data-pm-live=on]>.pm-hold{animation:pm-arrive 1.1s cubic-bezier(.2,.7,.2,1) .42s both}
+.pm-master[data-animation=on] .pm-painting[data-show=out] .pm-view{animation:pm-fade-out 1.15s cubic-bezier(.45,0,.55,1) both}
+.pm-passing{position:absolute;inset:0;z-index:6;opacity:0}
+.pm-passing img{position:absolute;left:0;width:min(170cqw,1300px);max-width:none;height:auto;opacity:.92;transform:translateX(110cqw)}
+.pm-passing img:nth-child(1){bottom:26%}
+.pm-passing img:nth-child(2){bottom:2%;width:min(210cqw,1500px)}
+.pm-passing img:nth-child(3){bottom:-14%;width:min(190cqw,1400px)}
+@keyframes pm-pass{from{transform:translateX(105cqw)}to{transform:translateX(-215cqw)}}
+@keyframes pm-pass-back{from{transform:translateX(-215cqw)}to{transform:translateX(105cqw)}}
+@keyframes pm-pass-again{from{transform:translateX(105cqw)}to{transform:translateX(-215cqw)}}
+@keyframes pm-pass-back-again{from{transform:translateX(-215cqw)}to{transform:translateX(105cqw)}}
+.pm-master[data-animation=on][data-pm-mist] .pm-passing{opacity:1}
+.pm-master[data-animation=on][data-pm-mist=a] .pm-passing img{animation:pm-pass 2.5s cubic-bezier(.35,.1,.55,.9) both}
+.pm-master[data-animation=on][data-pm-mist=b] .pm-passing img{animation:pm-pass-again 2.5s cubic-bezier(.35,.1,.55,.9) both}
+.pm-master[data-animation=on][data-pm-mist=a][data-pm-way=back] .pm-passing img{animation-name:pm-pass-back}
+.pm-master[data-animation=on][data-pm-mist=b][data-pm-way=back] .pm-passing img{animation-name:pm-pass-back-again}
+.pm-master[data-animation=on][data-pm-mist] .pm-passing img:nth-child(2){animation-delay:.12s;animation-duration:2.8s}
+.pm-master[data-animation=on][data-pm-mist] .pm-passing img:nth-child(3){animation-duration:2.2s}
+
+/* ——— The ground that stays: clouds, garlands, living flowers ——— */
+.pm-heavens{z-index:1!important}
+.pm-composition.pm-foot{z-index:7}
+.pm-foot>*{transform-origin:50% 100%;transition:transform 2.4s cubic-bezier(.2,.75,.2,1),opacity .9s}
+.pm-foot-border{left:-14%;width:128%;bottom:-13cqw;z-index:3}
+.pm-foot-cluster{width:34%;bottom:-4cqw;z-index:4}
+.pm-foot-cluster-left{left:-13%}
+.pm-foot-cluster-right{right:-13%}
+.pm-foot-stem{width:30%;bottom:-1cqw;z-index:2}
+.pm-foot-stem-left{left:-9%;transition-delay:.15s}
+.pm-foot-stem-right{right:-9%;width:26%;transition-delay:.35s}
+.pm-foot-spire{width:20%;bottom:3cqw;z-index:1}
+.pm-foot-spire-left{left:7%;transition-delay:.45s}
+.pm-foot-spire-right{right:4%;width:17%;transition-delay:.6s}
+/* They come up out of the ground once the cover has been left; the fountain's scenes keep the middle clear. */
+.pm-master:not([data-pm-moved]) .pm-foot>*{transform:translateY(105%) scale(.7);opacity:0}
+.pm-master[data-pm-shot=manor] .pm-foot-border{transform:translateY(70%);opacity:0}
+.pm-master[data-pm-shot=manor] .pm-foot-spire{transform:translateY(105%) scale(.7);opacity:0}
+.pm-crown{position:absolute;top:0;left:50%;translate:-50% 0;width:min(100%,760px);height:0;z-index:8;container-type:inline-size}
+.pm-garland{top:-1cqw;width:46cqw;transition:transform 2.6s cubic-bezier(.2,.75,.2,1) .3s,opacity 1.4s ease .3s}
+.pm-garland-left{left:-3cqw}
+.pm-garland-right{right:-3cqw;width:38cqw;transition-delay:.55s}
+.pm-master:not([data-pm-moved]) .pm-garland{transform:translateY(-70%);opacity:0}
+
+/* ——— Type ——— */
+.pm-sec{padding:0 24px;text-align:center}
+.pm-hold.pm-sec{display:flex;flex-direction:column}
+.pm-body{position:relative;width:100%}
+.pm-over-sky{padding-top:clamp(40px,8.5dvh,84px);padding-bottom:16dvh}
+.pm-over-garden{justify-content:safe center;padding-top:clamp(28px,5dvh,48px);padding-bottom:clamp(76px,13dvh,120px)}
+.pm-script{font:400 clamp(46px,13cqw,58px)/1.15 var(--font-script);color:var(--ink);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.14em;text-shadow:0 0 18px #FFFFFF,0 0 6px #FFFFFFB3}
+.pm-caps{font:600 13px/1.6 var(--font-display);letter-spacing:.24em;text-transform:uppercase;color:var(--slate);text-shadow:0 0 10px #FFFFFF}
+.pm-lede{max-width:320px;margin:8px auto 24px;color:var(--text);text-shadow:0 0 12px #FFFFFF}
+.pm-prose{max-width:330px;margin-inline:auto;color:var(--text);text-wrap:pretty;text-shadow:0 0 12px #FFFFFF,0 0 4px #FFFFFF}
+.pm-note{font-size:16px;line-height:1.55;color:var(--textMuted);margin-bottom:12px}
+.pm-art{position:absolute;display:block;pointer-events:none}
+.pm-art>img,.pm-art>i>img{display:block;width:100%;height:auto}
+.pm-sway>:is(img,.pm-living){transform-origin:var(--pm-origin,50% 100%)}
+.pm-art[data-mirror]>:is(img,.pm-living){scale:-1 1;translate:var(--pm-flip,0) 0}
+.pm-amp{display:block;font-size:.6em;line-height:.95;color:var(--blush)}
+.pm-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 26px;border:1px solid var(--blush);border-radius:999px;background:var(--blush);color:var(--accent-ink,#FFFFFF);font:600 16px/1 var(--font-body);letter-spacing:.08em;text-decoration:none;box-shadow:0 10px 20px -12px #6E3A4A;transition:filter .3s,translate .3s}
+.pm-button:not(:disabled):hover{filter:brightness(1.08);translate:0 -1px}
+.pm-button-quiet{background:#FFFFFFD9;color:var(--ink);border-color:#C9D7DA}
+.pm-button-wide{width:100%}
+.pm-text-button{background:none;border:0;color:var(--ink);text-decoration:underline;min-height:44px}
+.pm-copy{min-height:44px;padding:8px 4px;border:0;border-bottom:1px solid currentColor;background:none;color:var(--ink);font-weight:600;letter-spacing:.06em}
+.pm-feedback{display:block;min-height:1.4em;margin-top:6px;font-size:16px;color:var(--ink)}
+.pm-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.pm-hashtag{font:500 17px/1.5 var(--font-body);letter-spacing:.06em;color:var(--textMuted)}
+.pm-icon{width:44px;height:44px}
+.pm-typed{text-wrap:balance}
+.pm-typed .pm-word{display:inline-block;white-space:nowrap}
+
+/* ——— Paper: watercolour paper with a fine sky-blue wash line inside its edge ——— */
+.pm-paper{position:relative;max-width:350px;margin:0 auto;padding:34px 24px 30px;border-radius:14px;background:linear-gradient(170deg,#FFFFFFE6,#FBF8F2E6),var(--pm-paper-tile,none) 0 0/256px,#FFFDF9;box-shadow:0 1px 0 #FFFFFF inset,0 24px 40px -28px #3F5A62,0 2px 8px -4px #3F5A6240}
+.pm-paper::before{content:"";position:absolute;inset:9px;border:1px solid #BFDDE5;border-radius:9px;pointer-events:none;box-shadow:inset 0 0 0 3px #FFFDF9,inset 0 0 0 4px #F3D9E0}
+
+.pm-paper-sprig{width:88px;z-index:3}
+.pm-paper-sprig-top{right:-28px;top:-50px}
+.pm-paper-sprig-foot{left:-28px;bottom:-48px}
+
+/* ——— Photo in an arched window wound with peonies: the picture clipped to the arch, the frame over it ——— */
+.pm-frame{position:relative;width:min(74%,280px);margin:0 auto;aspect-ratio:800/1194}
+.pm-frame::before{content:"";position:absolute;inset:4% 19% 71% 17.5%;border-radius:50% 50% 0 0/100% 100% 0 0;background:linear-gradient(160deg,#FFFFFFD9,#BFE3EDB3 45%,#E9F6F9D9)}
+.pm-frame-window{position:absolute;inset:var(--pm-window,27.4% 17.4% 9.6% 15.8%);overflow:hidden;background:var(--surface2)}
+.pm-frame-window img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.pm-frame-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 14px 16px #3F5A6233)}
+.pm-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 72px/1 var(--font-script);color:var(--ink);background:radial-gradient(#FFFFFF,#D9EEF3)}
+
+/* ——— A distant flock crossing from right to left ——— */
+.pm-birds{position:absolute;right:0;bottom:128cqw;width:46cqw;height:30cqw;z-index:3;translate:60cqw 0;opacity:0}
+.pm-birds .pm-dove{position:absolute;width:9cqw}
+.pm-birds .pm-dove:nth-child(1){left:0;top:46%}
+.pm-birds .pm-dove:nth-child(2){left:20%;top:18%;width:7.4cqw}
+.pm-birds .pm-dove:nth-child(3){left:27%;top:60%;width:6.6cqw}
+.pm-birds .pm-dove:nth-child(4){left:44%;top:36%;width:8cqw}
+.pm-birds .pm-dove:nth-child(5){left:56%;top:2%;width:5.6cqw}
+.pm-birds .pm-dove:nth-child(6){left:67%;top:58%;width:6cqw}
+.pm-birds .pm-dove:nth-child(7){left:84%;top:26%;width:5cqw}
+.pm-butterfly>i{display:block;position:relative;aspect-ratio:400/231;filter:drop-shadow(0 0 5px #FF9DB8) drop-shadow(0 0 12px #FFD3DF)}
+.pm-butterfly>i::after{content:"";position:absolute;left:50%;top:34%;height:48%;width:3%;translate:-50% 0;border-radius:99px;background:#8E4A5C}
+.pm-butterfly img{position:absolute!important;top:0;width:50%!important;height:auto;filter:brightness(1.12)}
+.pm-butterfly .pm-wing-right{left:50%;transform-origin:0 57%}
+.pm-butterfly .pm-wing-left{left:0;scale:-1 1;transform-origin:0 57%;left:50%}
+
+/* ═════════ Cover: through the gate, up the garden, toward the house ═════════
+   Every piece is its own plane; the camera is each plane's own scale, so the near ones travel further. */
+.pm-cover{--pm-sine:cubic-bezier(.37,0,.63,1);--pm-swing:cubic-bezier(.5,.02,.25,1);position:relative;height:var(--vh,100dvh);overflow:hidden;background:transparent;color:var(--text)}
+.pm-stage{position:absolute;inset:0;overflow:hidden;container-type:size}
+.pm-layer{position:absolute!important;inset:0}
+.pm-layer>img{width:100%!important;height:100%!important;object-fit:cover}
+/* stage geometry (identical in globals.css and opening.css; only the class prefix differs)
+   A 702 × 1300 picture standing on the foot of the screen, measured in cqw (100 wide, 185 tall). */
+.pm-composition{position:absolute;left:50%;bottom:0;z-index:3;width:min(100%,calc(100cqh*702/1300),760px);aspect-ratio:702/1300;translate:-50% 0;container-type:inline-size}
+.pm-composition>*{position:absolute}
+.pm-stage-cloud-left{left:-30%;bottom:116cqw;width:88%}
+.pm-stage-cloud-right{right:-34%;bottom:108cqw;width:84%;scale:-1 1}
+.pm-stage-cloud-small{left:56%;bottom:184cqw;width:58%}
+.pm-stage-manor{left:19%;width:62%;bottom:46cqw;transform-origin:50% 100%}
+.pm-stage-garden{left:-25%;width:150%;bottom:-6cqw;transform-origin:50% 40%}
+.pm-stage-tree{bottom:42cqw;width:47%;transform-origin:50% 100%}
+.pm-stage-tree-left{left:-20%}
+.pm-stage-tree-right{right:-20%;scale:-1 1}
+.pm-stage-fountain{left:32%;width:36%;bottom:27cqw;z-index:2;transform-origin:50% 100%}
+.pm-gate{left:0;right:0;bottom:23cqw;height:50cqw;z-index:3;perspective:160cqw;transform-origin:50% 55%}
+.pm-gate>*{position:absolute;bottom:0}
+.pm-gate-fence{width:38%}
+.pm-gate-fence-left{left:-25%}
+.pm-gate-fence-right{right:-25%;scale:-1 1}
+.pm-gate-pillar{width:18%;z-index:2}
+.pm-gate-pillar-left{left:9%}
+.pm-gate-pillar-right{right:9%;scale:-1 1}
+.pm-gate-leaf{width:26%;z-index:1;bottom:1cqw}
+.pm-gate-leaf-left{left:24%;transform-origin:0 50%}
+.pm-gate-leaf-right{left:76%;scale:-1 1;transform-origin:0 50%}
+.pm-stage-border{left:-14%;width:128%;bottom:-15cqw;z-index:4;transform-origin:50% 100%}
+.pm-stage-cluster{width:36%;bottom:-3cqw;z-index:5}
+.pm-stage-cluster-left{left:-14%}
+.pm-stage-cluster-right{right:-14%;scale:-1 1}
+.pm-stage-dove{z-index:6}
+.pm-stage-dove-1{left:4%;bottom:121cqw;width:25%}
+.pm-stage-dove-2{right:3%;bottom:123cqw;width:21%}
+.pm-stage-dove-3{right:25%;bottom:124cqw;width:14%}
+.pm-stage-copy{top:calc(5cqw - .62*(100cqh - 185.2cqw));left:0;right:0;z-index:7;display:flex;flex-direction:column;align-items:center;text-align:center;color:#46585D}
+.pm-stage-copy::before{content:"";position:absolute;inset:-14cqw -14cqw;z-index:-1;background:radial-gradient(closest-side,#FFFFFFA6,#FFFFFF73 50%,#FFFFFF00);pointer-events:none}
+.pm-stage-invite{margin:0;font:600 4.1cqw/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.03em}
+.pm-stage-title{margin:0;font:600 5.6cqw/1.25 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+.pm-stage-copy .pm-stage-names{width:100%;margin:0;font:inherit;letter-spacing:normal;text-transform:none}
+.pm-names{display:block;width:100%;height:2.4em;overflow:visible;font:400 var(--size,16cqw)/1 'Great Vibes','Snell Roundhand',cursive;fill:#46585D;text-anchor:middle}
+.pm-names .pm-names-amp{font-size:.55em;fill:#C46F8A}
+.pm-stage-date{margin:0;font:700 4.2cqw/1.3 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em}
+/* end stage geometry */
+/* dove rig */
+.pm-dove{display:block;aspect-ratio:4/5;pointer-events:none}
+.pm-dove>i,.pm-dove>i>b{position:absolute;inset:0;display:block}
+.pm-dove>i{transform-origin:60% 50%;filter:drop-shadow(0 .3px .7px #3F6470B3) drop-shadow(0 3px 4px #3F647040)}
+.pm-dove>i>b{overflow:hidden}
+.pm-dove[data-flip]>i{scale:-1 1}
+.pm-dove img{position:absolute;left:0;top:0;display:block;width:800%;max-width:none;height:auto;transform:translateX(-12.5%)}
+.pm-stage-dove-1{--from:-34cqw;--to:104cqw;--low:9cqw;--high:1cqw;--soar:17s;--soar-at:6.5s;--flap:4.10s;--flap-at:0s}
+.pm-stage-dove-2{--from:-104cqw;--to:30cqw;--low:12cqw;--high:0cqw;--soar:17s;--soar-at:9.2s;--flap:3.81s;--flap-at:-1.7s}
+.pm-stage-dove-3{--from:-84cqw;--to:46cqw;--low:7cqw;--high:-4cqw;--soar:17s;--soar-at:10.6s;--flap:3.53s;--flap-at:-3.1s}
+/* end dove rig */
+
+.pm-gate-leaf .pm-art{position:relative;width:100%}
+.pm-scroll-cue{position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));z-index:20;margin:0;padding:7px 18px;border-radius:999px;background:#FFFDF9E6;translate:-50% 0;min-height:44px;border:0;font:700 16px/1.2 var(--font-body);color:var(--ink);opacity:0;transition:opacity .8s}
+/* Final frame: the gate has been passed. The house keeps coming nearer in the greeting's painting (pm-*-on). */
+.pm-cover[data-pm-play=done] .pm-gate{opacity:0;visibility:hidden}
+.pm-cover[data-pm-play=done] :is(.pm-stage-border,.pm-stage-cluster){opacity:0;visibility:hidden}
+.pm-cover[data-pm-play=done] .pm-stage-tree-left,.pm-painting-manor .pm-stage-tree-left{translate:-12% 6cqw;scale:1.12}
+.pm-cover[data-pm-play=done] .pm-stage-tree-right,.pm-painting-manor .pm-stage-tree-right{translate:12% 6cqw;scale:-1.12 1.12}
+.pm-cover[data-pm-play=done] .pm-stage-manor,.pm-painting-manor .pm-stage-manor{translate:0 8cqw;scale:1.08}
+.pm-cover[data-pm-play=done] .pm-stage-garden,.pm-painting-manor .pm-stage-garden{translate:0 6cqw;scale:1.18}
+.pm-cover[data-pm-play=done] .pm-stage-fountain,.pm-painting-manor .pm-stage-fountain{translate:0 11cqw;scale:1.3}
+.pm-cover[data-pm-play=done] .pm-scroll-cue{opacity:1}
+/* At rest the stage dissolves onto the living picture behind it; the words and the doves stay. */
+.pm-master[data-film=on] .pm-cover[data-pm-play=done] :is(.pm-layer-sky,.pm-stage-cloud,.pm-stage-manor,.pm-stage-garden,.pm-stage-tree,.pm-stage-fountain){opacity:0;transition:opacity 1.1s ease}
+/* The film. Delays mirror STAGE_TIMELINE in CoverSection. */
+.pm-cover[data-pm-play=play] .pm-gate-leaf-left{animation:pm-swing 3.4s var(--pm-swing) .2s both}
+.pm-cover[data-pm-play=play] .pm-gate-leaf-right{animation:pm-swing 3.4s var(--pm-swing) .2s both}
+.pm-cover[data-pm-play=play] .pm-gate{animation:pm-pass-gate 4.4s cubic-bezier(.5,.02,.72,.55) 1.3s both}
+.pm-cover[data-pm-play=play] :is(.pm-stage-border,.pm-stage-cluster){animation:pm-pass-flowers 4s cubic-bezier(.5,.02,.72,.55) 1.4s both}
+.pm-cover[data-pm-play=play] .pm-stage-tree-left{animation:pm-part-left 5.2s var(--pm-sine) 1.3s both}
+.pm-cover[data-pm-play=play] .pm-stage-tree-right{animation:pm-part-right 5.2s var(--pm-sine) 1.3s both}
+.pm-cover[data-pm-play=play] .pm-stage-manor{animation:pm-approach 5.2s var(--pm-sine) 1.3s both}
+.pm-cover[data-pm-play=play] .pm-stage-garden{animation:pm-ground 5.2s var(--pm-sine) 1.3s both}
+.pm-cover[data-pm-play=play] .pm-stage-fountain{animation:pm-near 5.2s var(--pm-sine) 1.3s both}
+@keyframes pm-swing{from{transform:rotateY(0)}to{transform:rotateY(-74deg)}}
+@keyframes pm-pass-gate{0%{scale:1;opacity:1}58%{opacity:1}100%{scale:2.9;opacity:0;visibility:hidden}}
+@keyframes pm-pass-flowers{to{translate:0 46cqw;opacity:1;visibility:hidden}}
+@keyframes pm-part-left{from{translate:0 0;scale:1}to{translate:-12% 6cqw;scale:1.12}}
+@keyframes pm-part-right{from{translate:0 0;scale:-1 1}to{translate:12% 6cqw;scale:-1.12 1.12}}
+@keyframes pm-approach{from{translate:0 0;scale:1}to{translate:0 8cqw;scale:1.08}}
+@keyframes pm-ground{from{translate:0 0;scale:1}to{translate:0 6cqw;scale:1.18}}
+@keyframes pm-near{from{translate:0 0;scale:1}to{translate:0 11cqw;scale:1.3}}
+/* The same move goes on under the greeting, slowing to rest. */
+.pm-painting-manor{--horizon:112}
+.pm-master[data-animation=on][data-pm-moved] .pm-painting-manor :is(.pm-stage-manor,.pm-stage-garden,.pm-stage-fountain,.pm-stage-tree){transition:translate 7s cubic-bezier(.2,.6,.3,1),scale 7s cubic-bezier(.2,.6,.3,1)}
+.pm-master[data-pm-moved] .pm-painting-manor .pm-stage-tree-left{translate:-20% 14cqw;scale:1.22}
+.pm-master[data-pm-moved] .pm-painting-manor .pm-stage-tree-right{translate:20% 14cqw;scale:-1.22 1.22}
+.pm-master[data-pm-moved] .pm-painting-manor .pm-stage-manor{translate:0 20cqw;scale:1.14}
+.pm-master[data-pm-moved] .pm-painting-manor .pm-stage-garden{translate:0 13cqw;scale:1.34}
+.pm-master[data-pm-moved] .pm-painting-manor .pm-stage-fountain{translate:0 23cqw;scale:1.62}
+@keyframes pm-wingbeat{0%{transform:translateX(-37.5%)}1.71%{transform:translateX(-50%)}2.93%{transform:translateX(-62.5%)}4.63%{transform:translateX(-75%)}6.34%{transform:translateX(-87.5%)}7.8%{transform:translateX(-0%)}9.76%{transform:translateX(-12.5%)}11.22%{transform:translateX(-25%)}12.93%{transform:translateX(-37.5%)}14.63%{transform:translateX(-50%)}15.85%{transform:translateX(-62.5%)}17.56%{transform:translateX(-75%)}19.27%{transform:translateX(-87.5%)}20.73%{transform:translateX(-0%)}22.68%{transform:translateX(-12.5%)}24.15%{transform:translateX(-25%)}25.85%{transform:translateX(-37.5%)}27.56%{transform:translateX(-50%)}28.78%{transform:translateX(-62.5%)}30.49%{transform:translateX(-75%)}32.2%{transform:translateX(-87.5%)}33.66%{transform:translateX(-0%)}35.61%{transform:translateX(-12.5%)}37.07%{transform:translateX(-25%)}38.78%{transform:translateX(-37.5%)}40.49%{transform:translateX(-50%)}41.71%{transform:translateX(-62.5%)}43.41%{transform:translateX(-75%)}45.12%{transform:translateX(-87.5%)}46.59%{transform:translateX(-0%)}48.54%{transform:translateX(-12.5%)}50%{transform:translateX(-25%)}51.71%{transform:translateX(-37.5%)}53.41%{transform:translateX(-50%)}54.63%{transform:translateX(-62.5%)}56.34%{transform:translateX(-75%)}58.05%{transform:translateX(-87.5%)}59.51%{transform:translateX(-0%)}61.46%{transform:translateX(-12.5%)}62.93%{transform:translateX(-25%)}100%{transform:translateX(-25%)}}
+@keyframes pm-lift{0%{transform:translateY(10.5%) rotate(-1.0deg)}6.34%{transform:translateY(5.5%) rotate(-2.0deg)}12.93%{transform:translateY(6.9%) rotate(-1.8deg)}19.27%{transform:translateY(1.9%) rotate(-2.8deg)}25.85%{transform:translateY(3.3%) rotate(-2.6deg)}32.2%{transform:translateY(-1.7%) rotate(-3.6deg)}38.78%{transform:translateY(-0.3%) rotate(-3.4deg)}45.12%{transform:translateY(-5.3%) rotate(-4.4deg)}51.71%{transform:translateY(-3.9%) rotate(-4.2deg)}58.05%{transform:translateY(-8.9%) rotate(-5.2deg)}64.63%{transform:translateY(-10.0%) rotate(-4.0deg)}78.05%{transform:translateY(-7.0%) rotate(1.5deg)}95.12%{transform:translateY(7.0%) rotate(3.0deg)}100%{transform:translateY(10.5%) rotate(-1deg)}}
+@keyframes pm-soar{0%{translate:var(--from) 0}74%,100%{translate:var(--to) 0}}
+@keyframes pm-climb{from{transform:translateY(var(--low))}to{transform:translateY(var(--high))}}
+
+/* ═════════ The other paintings (sizes in cqw of the picture, --horizon = height of the garden's skyline) ═════════ */
+.pm-view-tree{width:50%;bottom:16cqw}
+.pm-painting:is(.pm-painting-grove,.pm-painting-dell) .pm-view-tree{width:54%;bottom:4cqw}
+.pm-view-tree-left{left:-24%}
+.pm-view-tree-right{right:-22%}
+.pm-painting-grove,.pm-painting-dell{--horizon:78}
+.pm-painting-grove .pm-view .pm-view-tree-left,.pm-painting-dell .pm-view .pm-view-tree-right{bottom:15cqw;width:44%}
+.pm-painting-grove .pm-view-tree-left>*,.pm-painting-dell .pm-view-tree-right>*{opacity:.55;filter:saturate(.7) brightness(1.12)}
+.pm-painting-park{--horizon:104}
+.pm-painting-park .pm-view::before{content:"";position:absolute;left:-60%;right:-60%;bottom:-40cqw;height:84cqw;background:linear-gradient(#DDE9C900,#D3E3B8 45%)}
+.pm-view-treeline{left:-48%;width:196%;bottom:27cqw;-webkit-mask-image:linear-gradient(#000B,#000 45%);mask-image:linear-gradient(#000B,#000 45%)}
+.pm-view-fountain{left:9%;width:82%;bottom:13cqw}
+.pm-painting-arbour{--horizon:108}
+.pm-view-park{left:-8%;width:116%;bottom:-4cqw}
+.pm-view-park-art{position:relative;width:100%}
+.pm-painting-gate{--horizon:112}
+.pm-view-manor{left:16%;width:68%;bottom:26cqw}
+.pm-view-manor>img{opacity:.68;filter:saturate(.7) brightness(1.08)}
+.pm-view-garden{left:-25%;width:150%;bottom:-20cqw}
+.pm-view-gate{left:0;right:0;bottom:10cqw;height:62cqw;z-index:3;perspective:170cqw}
+.pm-view-gate>*{position:absolute;bottom:0}
+.pm-view-gate .pm-gate-pillar{width:20%}
+.pm-view-gate .pm-gate-pillar-left{left:-1%}
+.pm-view-gate .pm-gate-pillar-right{right:-1%}
+.pm-view-gate .pm-gate-leaf{width:34%}
+.pm-view-gate .pm-gate-leaf-left{left:16%}
+.pm-view-gate .pm-gate-leaf-right{left:84%}
+/* The gate stays shut until the guest has replied; then it swings open, slowly. */
+.pm-view-gate .pm-gate-leaf{transition:transform 4.2s cubic-bezier(.45,.02,.2,1) .5s}
+.pm-master[data-pm-gate=open] .pm-view-gate .pm-gate-leaf{transform:rotateY(-64deg)}
+
+/* Swans on the pond: one long glide each, a ripple of a bob, a pale reflection beneath. */
+.pm-swan{position:absolute;left:0;top:0;width:12.5%;opacity:0}
+.pm-swan>i{display:block;position:relative}
+.pm-swan .pm-art{position:relative;width:100%}
+.pm-swan .pm-swan-shade{position:absolute;left:0;top:97%;scale:1 -.5;transform-origin:50% 0;opacity:.32;filter:blur(1px)}
+.pm-swan-1{top:53.5%}
+.pm-swan-2{top:52.4%;width:9%}
+@keyframes pm-glide{0%{left:93%;opacity:0}7%{opacity:1}90%{opacity:1}100%{left:45%;opacity:0}}
+@keyframes pm-bob{0%,100%{transform:translateY(0) rotate(-.7deg)}50%{transform:translateY(3%) rotate(.8deg)}}
+.pm-swan-1{left:62%;opacity:1}.pm-swan-2{left:76%;opacity:1}
+.pm-master[data-ambient=on] .pm-swan-1{animation:pm-glide 46s linear -14s infinite}
+.pm-master[data-ambient=on] .pm-swan-2{animation:pm-glide 58s linear -9s infinite}
+.pm-master[data-ambient=on] .pm-swan>i{animation:pm-bob 5.2s ease-in-out infinite}
+.pm-master[data-ambient=on] .pm-swan-2>i{animation-duration:6.1s;animation-delay:-2s}
+
+/* ——— Every garden comes in plane by plane: far things first, plants grow from their roots, the rest settles ——— */
+@keyframes pm-in-far{from{opacity:0;transform:translateY(5cqw)}to{opacity:1;transform:none}}
+@keyframes pm-in-rise{from{opacity:0;transform:translateY(16cqw) scale(.94)}to{opacity:1;transform:none}}
+@keyframes pm-in-grow{0%{opacity:0;transform:scale(.62,.5) rotate(-4deg)}30%{opacity:1}72%{transform:scale(1.015,1.02) rotate(.8deg)}100%{opacity:1;transform:none}}
+@keyframes pm-in-camera{0%{opacity:0;transform:scale(1.16)}28%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes pm-in-left{from{opacity:0;transform:translateX(-14cqw)}to{opacity:1;transform:none}}
+@keyframes pm-in-close{0%{opacity:0;transform:rotateY(-70deg)}18%{opacity:1}100%{opacity:1;transform:rotateY(0)}}
+.pm-master[data-animation=on]{--settle:cubic-bezier(.2,.72,.2,1)}
+.pm-master[data-animation=on] .pm-painting-manor:is([data-show=on],[data-show=out]) .pm-composition{animation:pm-fade-in 1.6s ease .25s both}
+.pm-master[data-animation=on] .pm-painting:is([data-show=on],[data-show=out]) .pm-view-tree{transform-origin:50% 100%;animation:pm-in-grow 2.7s var(--settle) .45s both}
+.pm-master[data-animation=on] .pm-painting:is([data-show=on],[data-show=out]) .pm-view-tree-right{animation-delay:.75s}
+.pm-master[data-animation=on] .pm-painting-park:is([data-show=on],[data-show=out]) .pm-view::before{animation:pm-fade-in 1.6s ease .25s both}
+.pm-master[data-animation=on] .pm-painting-park:is([data-show=on],[data-show=out]) .pm-view-treeline{animation:pm-in-far 2.6s var(--settle) .3s both}
+.pm-master[data-animation=on] .pm-painting-park:is([data-show=on],[data-show=out]) .pm-view-fountain{animation:pm-in-rise 2.6s var(--settle) .85s both}
+.pm-master[data-animation=on] .pm-painting-arbour:is([data-show=on],[data-show=out]) .pm-view-park{transform-origin:55% 60%;animation:pm-in-camera 6.5s cubic-bezier(.16,.6,.3,1) .25s both}
+.pm-master[data-animation=on] .pm-painting-gate:is([data-show=on],[data-show=out]) .pm-view-manor{animation:pm-in-far 2.6s var(--settle) .3s both}
+.pm-master[data-animation=on] .pm-painting-gate:is([data-show=on],[data-show=out]) .pm-view-garden{animation:pm-in-far 2.2s var(--settle) .2s both}
+.pm-master[data-animation=on] .pm-painting-gate:is([data-show=on],[data-show=out]) .pm-gate-pillar-left{animation:pm-in-left 2.2s var(--settle) .7s both}
+.pm-master[data-animation=on] .pm-painting-gate:is([data-show=on],[data-show=out]) .pm-gate-pillar-right{animation:pm-in-from-right 2.2s var(--settle) .85s both}
+@keyframes pm-in-from-right{from{opacity:0;translate:14cqw 0}to{opacity:1;translate:0 0}}
+.pm-master[data-animation=on]:not([data-pm-gate=open]) .pm-painting-gate:is([data-show=on],[data-show=out]) .pm-gate-leaf{animation:pm-in-close 3.2s cubic-bezier(.4,.05,.2,1) 1s both}
+
+/* ——— Greeting ——— */
+.pm-greeting .pm-prose{margin-top:8px;font-size:18px;line-height:1.55}
+.pm-greeting-quote{max-width:290px;margin:4px auto 0;font-style:italic;font-size:17px;line-height:1.5;color:var(--ink);text-wrap:balance;text-shadow:0 0 12px #FFFFFF}
+.pm-couple-intro .pm-lede{margin-bottom:12px}
+
+/* ——— Couple ——— */
+.pm-person .pm-frame{width:min(66%,270px,calc(.29*var(--vh,100dvh)));margin-bottom:10px}
+.pm-person-name{font-size:clamp(40px,11.5cqw,50px)}
+.pm-parents{display:grid;justify-items:center;gap:2px;max-width:300px;margin:4px auto 0;text-shadow:0 0 10px #FFFFFF,0 0 4px #FFFFFF}
+.pm-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ink);text-decoration:none}
+.pm-ig svg{width:18px}
+
+/* ——— Save the date: typed lines, the month with a heart on the day, the names in ink ——— */
+.pm-savedate{padding-top:clamp(28px,6dvh,60px)}
+.pm-savedate-line{font:500 19px/1.45 var(--font-display);letter-spacing:.04em;color:var(--ink);text-shadow:0 0 12px #FFFFFF}
+.pm-savedate-date{font:700 17px/1.45 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--slate);text-shadow:0 0 12px #FFFFFF}
+.pm-calendar{position:relative;z-index:2;width:min(100%,316px);margin:8px auto 6px;text-shadow:0 0 8px #FFFFFF,0 0 3px #FFFFFF}
+.pm-calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin:0;padding:0;list-style:none;font:600 17px/1.75 var(--font-display);text-align:center;color:var(--text);font-variant-numeric:lining-nums tabular-nums}
+.pm-calendar-weekday{font:700 13px/2 var(--font-display);letter-spacing:.1em;color:var(--blush)}
+.pm-calendar-grid li{position:relative}
+.pm-calendar-grid li>span:not(.pm-art){position:relative;z-index:1}
+.pm-calendar-grid li[data-selected]{color:#8E3553;font-weight:700}
+.pm-calendar-heart{left:50%;top:50%;width:46px;translate:-50% -50%;z-index:0}
+.pm-savedate-names{display:grid;margin:0;font-size:clamp(44px,13.5cqw,58px);line-height:1}
+.pm-savedate-names span:first-child{translate:-10% 0}
+.pm-savedate-names span:last-child{translate:10% 0}
+.pm-countdown{display:flex;justify-content:center;align-items:flex-start;margin:10px auto 12px;font-family:var(--font-display);position:relative}
+.pm-countdown div{position:relative;display:grid;justify-items:center;min-width:64px}
+.pm-countdown div+div::before{content:":";position:absolute;translate:-34px 2px;font:300 32px/1 var(--font-display);color:var(--textDim)}
+.pm-countdown dd{font:300 36px/1 var(--font-display);color:var(--ink);font-variant-numeric:lining-nums tabular-nums;text-shadow:0 0 12px #FFFFFF}
+.pm-countdown div[data-unit="3"] dd,.pm-countdown div[data-unit="3"] dt{color:var(--blush)}
+.pm-countdown dt{margin-top:6px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--textMuted)}
+
+/* ——— Agenda: the venue over a misty park ——— */
+.pm-event{position:relative;z-index:2;display:grid;justify-items:center;gap:4px;width:min(100%,360px);margin:6px auto 0}
+.pm-event .pm-script{font-size:clamp(46px,13cqw,56px)}
+.pm-event-date{font:700 16px/1.5 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--slate);text-shadow:0 0 10px #FFFFFF}
+.pm-event-time{font:500 19px/1.5 var(--font-display);color:var(--ink);text-shadow:0 0 10px #FFFFFF}
+.pm-address{max-width:300px;font-size:17px;line-height:1.5;color:var(--text);text-wrap:balance;text-shadow:0 0 10px #FFFFFF}
+.pm-event .pm-venue{margin-top:4px;font-size:clamp(34px,10cqw,42px)}
+.pm-event .pm-actions{margin-top:12px}
+
+/* ——— Dress code ——— */
+.pm-dress-card .pm-script{font-size:clamp(42px,12cqw,50px)}
+.pm-dress-theme{margin:2px 0 10px}
+.pm-dress-note{max-width:300px;margin:0 auto 16px;color:var(--text)}
+.pm-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.pm-swatch-item{display:grid;justify-items:center;gap:4px}
+.pm-swatch-item small{font-size:12px;color:var(--textMuted);max-width:64px;line-height:1.25}
+.pm-swatch{display:block;width:42px;height:42px;border-radius:50%;background:var(--pm-swatch);box-shadow:0 0 0 1px #FFFFFF inset,0 0 0 1px #C9D7DA,0 6px 10px -6px #3F5A62}
+.pm-attire{display:flex;justify-content:center;gap:34px;margin-top:20px;color:var(--ink)}
+.pm-attire span{display:grid;justify-items:center;gap:4px}
+.pm-attire small{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--textMuted)}
+.pm-attire-avoid{max-width:300px;margin:18px auto 0;padding:12px 16px;border-top:1px solid #D6E4E7}
+.pm-attire-avoid h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--textMuted)}
+
+/* ——— Rundown ——— */
+.pm-rundown-card{margin-top:12px;text-align:left}
+.pm-itinerary+.pm-itinerary{margin-top:14px}
+.pm-itinerary h3{text-align:center;font-size:38px}
+.pm-itinerary ol{list-style:none;padding:0;margin:8px 0 10px}
+.pm-itinerary li{position:relative;display:grid;grid-template-columns:72px 1fr;gap:26px;padding:10px 0}
+.pm-itinerary li::before{content:"";position:absolute;left:84px;top:0;bottom:0;border-left:1px solid #BFDDE5}
+.pm-itinerary li::after{content:"";position:absolute;left:79.5px;top:17px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFFFFF,var(--petal));box-shadow:0 0 0 1px #E3A7B8}
+.pm-itinerary time{font-size:16px;font-weight:700;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+
+/* ——— Gallery: a hand of paper prints fanned over the garden ——— */
+.pm-gallery-stage{margin-inline:-24px}
+/* Prints and other pieces lean past a phone's edge; the page itself must not scroll sideways. */
+@media (max-width:699px){.pm-hold{overflow-x:clip}}
+.pm-gallery .pm-lede{margin:2px auto 0}
+.pm-fan{--pull:0px;position:relative;--print:min(66cqw,300px,calc(.34*var(--vh,100dvh)));height:calc(var(--print)*1.5 + 24px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pm-fan:focus-visible{outline-offset:-6px;border-radius:18px}
+.pm-print{position:absolute;left:50%;top:26px;width:var(--print);margin-left:calc(var(--print)/-2);padding:0;border:0;background:none;z-index:calc(10 - var(--d));transform-origin:50% 115%;transform:translateX(calc(var(--o)*17% + var(--pull)*(1 - var(--d)*.3))) rotate(calc(var(--o)*8.5deg - 1.5deg)) scale(calc(1 - var(--d)*.06));transition:transform .75s cubic-bezier(.22,1,.36,1),opacity .5s}
+.pm-print[data-far]{opacity:0;visibility:hidden;transition:transform .75s cubic-bezier(.22,1,.36,1),opacity .4s,visibility 0s .4s}
+.pm-fan[data-pulling] .pm-print{transition:none}
+.pm-print-paper{display:block;padding:10px 10px 0;border-radius:5px;background:linear-gradient(165deg,#FFFFFF,#FBF7EF);box-shadow:0 0 0 1px #E9E1D2,0 22px 30px -18px #2F4A52A6,0 4px 10px -4px #2F4A5259}
+.pm-print-photo{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:var(--surface2)}
+.pm-print-photo img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.pm-print:not([data-active=true]) .pm-print-photo{filter:saturate(.75) brightness(1.06)}
+.pm-print-name{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 6px;font:400 26px/46px var(--font-script);color:var(--ink)}
+.pm-fan-flowers{left:calc(50% - var(--print)*.5 - 40px);bottom:-6px;width:calc(var(--print)*.44);z-index:12}
+.pm-fan-nav{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:14px}
+.pm-fan-nav .pm-count{min-width:56px;text-shadow:0 0 10px #FFFFFF}
+/* The prints are dealt onto the pile when the shot begins, the outer ones first. */
+@keyframes pm-deal{0%{translate:0 70%;rotate:14deg;opacity:0}22%{opacity:1}100%{translate:0 0;rotate:0deg;opacity:1}}
+@keyframes pm-after-deal{from{opacity:0}to{opacity:1}}
+.pm-master[data-animation=on] .pm-fan[data-pm-state=pending] .pm-print-paper{opacity:0}
+.pm-master[data-animation=on] .pm-fan[data-pm-state=shown] .pm-print-paper{animation:pm-deal .95s cubic-bezier(.22,1,.36,1) calc(var(--pm-delay,0ms) + (2 - var(--deal))*260ms) both}
+.pm-master[data-animation=on] .pm-fan[data-pm-state=pending] .pm-fan-flowers,.pm-master[data-animation=on] .pm-fan[data-pm-state=pending]+.pm-fan-nav{opacity:0}
+.pm-master[data-animation=on] .pm-fan[data-pm-state=shown] .pm-fan-flowers{animation:pm-after-deal .7s ease-out calc(var(--pm-delay,0ms) + 1150ms) both}
+.pm-master[data-animation=on] .pm-fan[data-pm-state=shown]+.pm-fan-nav{animation:pm-after-deal .7s ease-out calc(var(--pm-delay,0ms) + 1000ms) both}
+.pm-master [data-gallery-dialog]{background:#25343AF2!important;color:#fff!important}
+.pm-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}
+.pm-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Video: the film in a carved frame wound with peonies ——— */
+.pm-footage{position:relative;width:min(100cqw + 8px,calc(100% + 40px),520px);left:50%;translate:-50% 0;margin-top:26px;aspect-ratio:1100/800}
+.pm-master[data-animation=on] .pm-footage[data-pm-state=pending]{translate:-50% 18px}
+.pm-footage-frame{inset:0;z-index:2}
+.pm-film{position:absolute;inset:19.9% 15.6% 24.9% 13.5%;overflow:hidden;background:#25343A}
+.pm-film video{display:block;width:100%;height:100%;object-fit:cover;background:#25343A}
+.pm-film>div[role=alert]{position:absolute;inset:0;display:grid;place-content:center;padding:12px;background:#FFFDF9;font-size:16px}
+.pm-film-play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;width:100%;border:0;background:radial-gradient(circle,#25343A00 20%,#25343A40);color:#FFFFFF}
+.pm-film-play svg{width:68px;height:68px;padding:17px 14px 17px 18px;border-radius:50%;background:var(--blush);box-shadow:0 0 0 6px #FFFFFF66,0 10px 24px -8px #25343A;transition:transform .35s}
+.pm-film-play:hover svg{transform:scale(1.06)}
+.pm-caption{margin-top:16px;font-size:19px;font-style:italic;color:var(--ink);text-shadow:0 0 10px #FFFFFF}
+
+/* ——— Love story: an album of prints, the years as tabs, the words on a paper caption ——— */
+.pm-story-stage{position:relative;margin-top:6px}
+.pm-album{max-width:350px;margin:0 auto}
+.pm-album-prints{position:relative;height:calc(min(62cqw,270px,.31*var(--vh,100dvh))*1.24 + 20px);--w:min(62cqw,270px,calc(.31*var(--vh,100dvh)))}
+.pm-album-print{position:absolute;left:50%;top:8px;width:var(--w);margin-left:calc(var(--w)/-2);padding:9px 9px 9px;border-radius:5px;background:linear-gradient(165deg,#FFFFFF,#FBF7EF);box-shadow:0 0 0 1px #E9E1D2,0 20px 28px -18px #2F4A52A6,0 4px 10px -4px #2F4A5259;transform-origin:50% 100%;transition:transform 1.1s cubic-bezier(.3,.05,.15,1),opacity .7s}
+.pm-album-print[data-place=front]{z-index:3;transform:rotate(-2.2deg)}
+.pm-album-print[data-place=next]{z-index:2;transform:translate(13%,2%) rotate(6.5deg) scale(.96)}
+.pm-album-print[data-place=far]{z-index:4;opacity:0;transform:translate(-62%,4%) rotate(-16deg)}
+.pm-album-photo{display:block;aspect-ratio:4/4.6;overflow:hidden;border-radius:2px;background:var(--surface2)}
+.pm-album-photo img{display:block;width:100%;height:100%;object-fit:cover}
+@keyframes pm-breathe{from{transform:scale(1)}to{transform:scale(1.09) translateY(-1.5%)}}
+.pm-master[data-ambient=on] .pm-album-print[data-place=front] img{animation:pm-breathe 14s ease-in-out infinite alternate}
+.pm-album-flowers{left:calc(50% - var(--w)*.5 - 42px);bottom:-22px;width:118px;z-index:5}
+.pm-album-caption{position:relative;z-index:4;margin-top:4px;padding:14px 18px 14px;border-radius:14px;background:linear-gradient(170deg,#FFFFFFF2,#FBF8F2F2),#FFFDF9;box-shadow:0 0 0 1px #E6EEEF,0 24px 40px -28px #3F5A62}
+.pm-album-years{display:flex;justify-content:center;gap:4px;margin-bottom:2px}
+.pm-album-years button{min-width:58px;min-height:44px;padding:0 8px;border:0;border-bottom:2px solid transparent;background:none;font:700 16px/1 var(--font-display);letter-spacing:.06em;color:var(--textMuted);font-variant-numeric:lining-nums;transition:color .4s,border-color .4s}
+.pm-album-years button[aria-current]{color:var(--blush);border-color:var(--blush)}
+.pm-album-pages{display:grid}
+.pm-page{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .45s,transform .45s,visibility 0s .45s}
+.pm-page[data-active=true]{opacity:1;visibility:visible;transform:none;transition:opacity .8s .35s,transform .9s cubic-bezier(.2,.7,.2,1) .35s,visibility 0s}
+.pm-page .pm-script{font-size:38px;text-shadow:none}
+.pm-page-year{font-size:15px;font-weight:700;letter-spacing:.12em;color:var(--blush)}
+.pm-page>p:last-of-type{margin-top:4px;text-wrap:pretty}
+.pm-book-nav{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.pm-arrow{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--blush);color:#FFFFFF;font:400 26px/1 var(--font-body)}
+.pm-count{font-weight:700;letter-spacing:.1em}
+
+/* ——— RSVP ——— */
+.pm-rsvp-ask{max-width:310px;margin:6px auto 22px;font:500 19px/1.5 var(--font-display);color:var(--ink);text-shadow:0 0 12px #FFFFFF}
+.pm-rsvp-card{padding:28px 24px 22px}
+.pm-rsvp-card .pm-lede{margin:0 auto 6px;font-size:19px;line-height:1.4;font-style:italic;color:var(--ink)}
+.pm-rsvp-card .pm-note{margin:0 0 4px;font-size:14px;line-height:1.35;text-align:center}
+.pm-stepper{display:grid;grid-template-columns:46px 1fr 46px;gap:8px}
+.pm-stepper button{border:1px solid #E3B7C5;border-radius:50%;background:#FFF6F8;color:#8E3553;font:500 24px/1 var(--font-body);height:46px;padding:0}
+.pm-stepper input{text-align:center;appearance:textfield;-moz-appearance:textfield}
+.pm-stepper input::-webkit-inner-spin-button,.pm-stepper input::-webkit-outer-spin-button{appearance:none;margin:0}
+/* A sent reply clears the card, so the gate can be seen opening behind it. */
+.pm-card[data-sent] form>fieldset,.pm-rsvp-card:has([data-sent])>.pm-lede,.pm-card[data-sent] .pm-note{display:none}
+.pm-card[data-sent] .pm-feedback{margin:0;font-size:20px;line-height:1.45;text-align:center}
+.pm-master[data-animation=on] .pm-card[data-sent] .pm-feedback{animation:pm-arrive 1.2s ease both}
+.pm-card{position:relative;margin-top:8px;text-align:left}
+.pm-rsvp label{display:block;margin:10px 0 4px;font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--text)}
+.pm-rsvp input:not([type=radio]),.pm-rsvp textarea{width:100%;min-height:46px;padding:10px 14px;border:1px solid #CFE0E4;border-radius:10px;background:#FFFFFF;color:var(--text);font-size:17px}
+.pm-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.pm-attendance{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px!important}
+.pm-attendance legend{padding:0}
+.pm-attendance legend{font-size:15px;font-weight:700;margin-bottom:6px}
+.pm-attendance label{display:flex!important;align-items:center;justify-content:center;gap:0;min-height:58px;margin:0!important;padding:8px 10px;border:1px solid #CFE0E4;border-radius:14px;text-align:center;line-height:1.2;transition:background .35s,color .35s,border-color .35s;background:#FFFFFF;font-weight:600!important}
+.pm-attendance label:has(input:checked){border-color:var(--blush);background:var(--blush);color:#FFFFFF}
+.pm-attendance input{position:absolute;opacity:0;width:1px;height:1px}
+.pm-attendance label:focus-within{outline:2px solid var(--ink);outline-offset:2px}
+.pm-rsvp .pm-button{margin-top:14px}
+
+.pm-hold:is(.pm-gift,.pm-rsvp,.pm-story){padding-top:clamp(20px,3.6dvh,40px);padding-bottom:clamp(44px,7dvh,64px)}
+/* ——— Gift: an open envelope, then one sheet with the account and the address ——— */
+.pm-gift-envelope{position:relative;width:min(44cqw,190px,calc(.165*var(--vh,100dvh)));aspect-ratio:800/780;margin:0 auto 2px}
+.pm-gift-art{position:relative;width:100%;filter:drop-shadow(0 14px 14px #3F5A6240)}
+@keyframes pm-float{from{transform:translateY(-3px) rotate(-1.2deg)}to{transform:translateY(5px) rotate(1.2deg)}}
+.pm-master[data-ambient=on] .pm-gift-art{animation:pm-float 5.5s ease-in-out infinite alternate}
+.pm-gift .pm-lede{margin:2px auto 14px;font-size:17px;line-height:1.42}
+.pm-gift-card{padding:22px 24px 18px}
+.pm-account+.pm-account,.pm-account+.pm-shipping{margin-top:14px;padding-top:14px;border-top:1px solid #E6D6DB}
+.pm-account h3{color:var(--ink);letter-spacing:.16em}
+.pm-account-number{font-size:26px;line-height:1.25;font-weight:700;letter-spacing:.06em;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.pm-account-name{font-size:16px;color:var(--text)}
+.pm-gift .pm-copy{margin-top:8px;padding:0 22px;border:1px solid #DDA3B5;border-radius:999px;background:#FFF6F8;color:#8E3553;transition:background .3s}
+.pm-gift .pm-copy:hover{background:#FBE6EC}
+.pm-gift .pm-feedback{min-height:0;margin-top:2px}
+.pm-shipping .pm-script{font-size:34px;text-shadow:none}
+.pm-shipping-name{font-weight:700;color:var(--ink)}
+.pm-shipping-address{font-size:17px;line-height:1.4}
+.pm-shipping .pm-note,.pm-gift-note{margin:2px 0 0;font-size:14px;line-height:1.35}
+.pm-gift-note{margin-top:10px}
+
+/* ——— Families, thanks, finale ——— */
+.pm-families{display:grid;gap:14px}
+.pm-family h3{font:700 18px/1.4 var(--font-body);color:var(--ink)}
+.pm-family p{color:var(--textMuted)}
+.pm-thanks .pm-prose{margin-top:18px}
+.pm-signoff{display:grid;margin-top:16px;color:var(--ink);font-weight:700;text-shadow:0 0 10px #FFFFFF}
+.pm-signoff span{font-style:italic;font-weight:500;color:var(--textMuted)}
+.pm-finale{padding-bottom:0}
+.pm-finale .pm-body{display:grid;justify-items:center;gap:2px}
+.pm-finale-names{display:grid;font-size:clamp(50px,14.5cqw,64px);line-height:1}
+.pm-finale-names span:first-child{translate:-10% 0}
+.pm-finale-names span:last-child{translate:10% 0}
+.pm-finale-date{font:700 16px/1.5 var(--font-display);letter-spacing:.18em;text-transform:uppercase;color:var(--slate);text-shadow:0 0 10px #FFFFFF}
+.pm-finale-line{margin-top:10px;font-style:italic;font-size:19px;color:var(--ink);text-shadow:0 0 10px #FFFFFF}
+.pm-brand{display:flex;justify-content:center;margin:auto auto 0;padding:8px 18px max(14px,env(safe-area-inset-bottom));color:var(--ink);filter:drop-shadow(0 0 6px #FFFFFF) drop-shadow(0 0 3px #FFFFFF) drop-shadow(0 0 2px #FFFFFF)}
+.pm-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.pm-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px}
+
+/* ——— Glowing petals drifting down (Warisan ambient) ——— */
+.pm-petals{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.pm-petals span{position:absolute;bottom:-20px;width:var(--size);opacity:0;animation:pm-petal-fall var(--fall) linear var(--delay) infinite}
+.pm-petals span img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 5px #FFC2D2) drop-shadow(0 0 2px #FFFFFF);animation:pm-petal-spin 5s ease-in-out infinite alternate}
+@keyframes pm-petal-fall{0%{opacity:0;translate:0 0}18%{opacity:.85}70%{opacity:.7}100%{opacity:0;translate:var(--drift) -34dvh}}
+@keyframes pm-petal-spin{from{rotate:-30deg;scale:1 1}to{rotate:40deg;scale:.7 1}}
+.pm-petals{transition:opacity 1.2s}
+.pm-master:not([data-pm-moved]) .pm-petals{opacity:0}
+.pm-wander{position:absolute;left:0;top:0;width:46px;animation:pm-wander-a 13s ease-in-out infinite}
+.pm-wander-2{width:30px;animation:pm-wander-b 17s ease-in-out -6s infinite}
+.pm-wander-3{width:22px;animation:pm-wander-a 21s ease-in-out -12s infinite}
+.pm-petals .pm-butterfly img{animation:pm-flap .5s ease-in-out infinite}
+@keyframes pm-wander-a{0%{translate:-60px 84dvh;rotate:24deg}16%{translate:4cqw 78dvh;rotate:44deg}32%{translate:26cqw 72dvh;rotate:8deg}48%{translate:46cqw 76dvh;rotate:38deg}64%{translate:66cqw 68dvh;rotate:-6deg}80%{translate:84cqw 64dvh;rotate:30deg}100%{translate:112cqw 60dvh;rotate:46deg}}
+@keyframes pm-wander-b{0%{translate:110cqw 66dvh;rotate:-30deg}20%{translate:80cqw 62dvh;rotate:-50deg}40%{translate:60cqw 70dvh;rotate:-4deg}60%{translate:42cqw 67dvh;rotate:-40deg}80%{translate:18cqw 76dvh;rotate:-12deg}100%{translate:-60px 72dvh;rotate:-34deg}}
+
+/* ——— Reveal: pending poses; shown = rest. Individual translate/scale so layout transforms survive ——— */
+.pm-master[data-animation=on] [data-pm-reveal]{transition:opacity 1.1s cubic-bezier(.33,0,.2,1) var(--pm-delay,0ms),translate 1.3s cubic-bezier(.22,1,.36,1) var(--pm-delay,0ms),scale 1.3s cubic-bezier(.22,1,.36,1) var(--pm-delay,0ms)}
+.pm-master[data-animation=on] [data-pm-role=ornament]{transition-duration:1.8s}
+.pm-master[data-animation=on] [data-pm-state=pending]:not([data-pm-reveal=type],[data-pm-reveal=write]){opacity:0}
+.pm-master[data-animation=on] [data-pm-reveal=rise][data-pm-state=pending]{translate:0 16px}
+.pm-master[data-animation=on] [data-pm-reveal=fall][data-pm-state=pending]{translate:0 -16px}
+.pm-master[data-animation=on] [data-pm-reveal=left][data-pm-state=pending]{translate:-16px 0}
+.pm-master[data-animation=on] [data-pm-reveal=right][data-pm-state=pending]{translate:16px 0}
+.pm-master[data-animation=on] [data-pm-reveal=zoom][data-pm-state=pending]{scale:.86}
+.pm-master[data-animation=on] [data-pm-reveal=settle][data-pm-state=pending]{scale:1.04}
+.pm-master[data-animation=on] [data-pm-reveal=sink][data-pm-state=pending]{translate:0 24px;scale:.97}
+.pm-master[data-animation=on] [data-pm-reveal=from-bottom-left][data-pm-state=pending]{translate:-18px 18px;scale:.97}
+.pm-master[data-animation=on] [data-pm-reveal=from-bottom-right][data-pm-state=pending]{translate:18px 18px;scale:.97}
+.pm-master[data-animation=on] [data-pm-reveal=from-left][data-pm-state=pending]{translate:-70% 0}
+.pm-master[data-animation=on] [data-pm-reveal=from-right][data-pm-state=pending]{translate:70% 0}
+.pm-master[data-animation=on] [data-pm-reveal=grow][data-pm-state=pending]{scale:.55}
+/* Typed: each letter appears in turn, --pm-step apart, after the line's own delay. */
+.pm-master[data-animation=on] [data-pm-reveal=type] .pm-ch{transition:opacity .2s linear calc(var(--pm-delay,0ms) + var(--i) * var(--pm-step,20ms))}
+.pm-master[data-animation=on] [data-pm-reveal=type][data-pm-state=pending] .pm-ch{opacity:0;transition:none}
+/* Written: the script line is uncovered from left to right while its ink sharpens. */
+.pm-master[data-animation=on] [data-pm-reveal=write]{clip-path:inset(-30% -14% -30% -14%);transition:clip-path 1.5s cubic-bezier(.45,0,.3,1) var(--pm-delay,0ms),filter 1.5s ease-out var(--pm-delay,0ms)}
+.pm-master[data-animation=on] [data-pm-reveal=write][data-pm-state=pending]{clip-path:inset(-30% 100% -30% -14%);filter:blur(2px);transition:none}
+/* The month: weekdays with the scene change, then each row uncovered from its top edge, .43s apart; the heart blushes in. */
+.pm-master[data-animation=on] .pm-calendar-grid li{clip-path:inset(-20% 0 -20% 0);transition:clip-path .45s linear calc(var(--pm-delay,0ms) + var(--row) * 430ms),opacity .6s linear var(--pm-delay,0ms)}
+.pm-master[data-animation=on] .pm-calendar[data-pm-state=pending] li{clip-path:inset(-20% 0 100% 0);transition:none}
+.pm-master[data-animation=on] .pm-calendar-grid li[data-selected]{clip-path:none;transition:none}
+.pm-master[data-animation=on] .pm-calendar-grid li[data-selected]>span:not(.pm-art){clip-path:inset(-20% 0);transition:clip-path .45s linear calc(var(--pm-delay,0ms) + var(--row) * 430ms)}
+.pm-master[data-animation=on] .pm-calendar[data-pm-state=pending] li[data-selected]>span:not(.pm-art){clip-path:inset(-20% 0 100% 0);transition:none}
+.pm-master[data-animation=on] .pm-calendar-heart{transition:opacity 1.9s ease-in-out calc(var(--pm-delay,0ms) + (var(--pm-rows) + 1) * 430ms),scale 1.9s ease-out calc(var(--pm-delay,0ms) + (var(--pm-rows) + 1) * 430ms)}
+.pm-master[data-animation=on] .pm-calendar[data-pm-state=pending] .pm-calendar-heart{scale:.8;opacity:0;transition:none}
+
+/* ——— Ambient (Warisan): plants sway, clouds and mist drift, swallows cross, butterflies hover ——— */
+@keyframes pm-sway{0%,100%{rotate:calc(var(--bend,1)*-1.5deg)}21%{rotate:calc(var(--bend,1)*.7deg)}38%{rotate:calc(var(--bend,1)*-.2deg)}61%{rotate:calc(var(--bend,1)*1.7deg)}80%{rotate:calc(var(--bend,1)*.1deg)}}
+.pm-foot-spire{--bend:2.1}.pm-foot-stem{--bend:1.5}.pm-foot-cluster,.pm-garland{--bend:1.15}.pm-view-tree,.pm-stage-tree{--bend:.6}
+@keyframes pm-drift{from{transform:none}to{transform:translateX(5%)}}
+.pm-master[data-ambient=on] .pm-heavens .pm-stage-cloud>img{animation:pm-drift 24s ease-in-out infinite alternate}
+.pm-master[data-ambient=on] .pm-heavens .pm-stage-cloud-small>img{animation-duration:17s}
+@keyframes pm-flap{0%,100%{transform:rotateY(8deg)}50%{transform:rotateY(68deg)}}
+@keyframes pm-hover{from{translate:0 0;rotate:-5deg}to{translate:8px -10px;rotate:5deg}}
+@keyframes pm-cross{0%{opacity:0;translate:60cqw -6cqw}4%{opacity:1}44%{opacity:1}48%,100%{opacity:0;translate:-120cqw 12cqw}}
+.pm-master[data-ambient=on] .pm-sway>:is(img,.pm-living){animation:pm-sway var(--pm-sway-time,8s) ease-in-out var(--pm-beat,0s) infinite}
+.pm-master[data-ambient=on][data-pm-moved] .pm-birds{animation:pm-cross 21s linear 1.6s infinite both}
+.pm-master[data-animation=on] .pm-stage-dove{animation:pm-soar var(--soar) linear var(--soar-at) infinite both,pm-climb var(--soar) ease-in-out var(--soar-at) infinite alternate both}
+.pm-master[data-animation=on] .pm-dove>i{animation:pm-lift var(--flap) ease-in-out var(--flap-at) infinite}
+.pm-master[data-animation=on] .pm-dove img{animation:pm-wingbeat var(--flap) step-end var(--flap-at) infinite}
+.pm-master[data-ambient=on] .pm-butterfly>i{display:block;animation:pm-hover 6s ease-in-out infinite alternate}
+.pm-master[data-ambient=on] .pm-butterfly img{animation:pm-flap .9s ease-in-out infinite}
+.pm-master .pm-painting[data-show=off] *,.pm-master [data-pm-visible=false] .pm-dove *,.pm-master:has(dialog[open]) :is(.pm-paintings *,.pm-petals *){animation-play-state:paused!important}
+
+@media (prefers-reduced-motion:reduce){
+  .pm-master *,.pm-master *::before,.pm-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .pm-master [data-pm-state]{opacity:1!important;translate:none!important;scale:none!important;clip-path:none!important;filter:none!important}
+  .pm-master [data-pm-state] .pm-ch,.pm-master .pm-calendar li{opacity:1!important;translate:none!important;scale:none!important}
+  .pm-petals,.pm-birds{display:none}
+  .pm-passing{display:none}
+}
+.pm-master[data-animation=off] [data-pm-state]{opacity:1!important;translate:none!important;scale:none!important;clip-path:none!important;filter:none!important;transition:none!important}
+.pm-master[data-animation=off] :is(.pm-ch,.pm-calendar li,.pm-calendar-heart){opacity:1!important}
+.pm-master[data-animation=off] .pm-calendar :is(li,li>span){clip-path:none!important}
+@media (min-width:700px){.pm-sec{padding-inline:40px}}

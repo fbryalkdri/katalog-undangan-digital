@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "templateId": "merlot-reverie",
+  "assets": {
+    "audio/mr-merlot-waltz.wav": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 6467412,
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332"
+    },
+    "icon.png": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 28576,
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f"
+    },
+    "images/mr-bed.webp": {
+      "width": 1500,
+      "height": 477,
+      "bytes": 240712,
+      "sha256": "56aca7dfddf054fbb7294cceb3a186503c290f49053b678614d64d7e17265e6e",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Hamparan bunga di tepi bawah penutup"
+    },
+    "images/mr-bouquet-two.webp": {
+      "width": 760,
+      "height": 752,
+      "bytes": 129556,
+      "sha256": "41f80bda8541e2095ad57b9661daa7057f2af6056d46ae4e36c895d47f086842",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian anemone berbentuk sabit"
+    },
+    "images/mr-bouquet.webp": {
+      "width": 760,
+      "height": 756,
+      "bytes": 168832,
+      "sha256": "b93d71fc6f2f1328d27b31e28c033095620423c5e18519927de5cb1cd2db1aba",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian ranunculus merah anggur"
+    },
+    "images/mr-clip.webp": {
+      "width": 130,
+      "height": 590,
+      "bytes": 25862,
+      "sha256": "13e9fa62a16a0eb2e93c6c77ced4c7fe948979d0fca13a26d2d4292713e46ada",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Penjepit kuningan untuk foto dan kartu"
+    },
+    "images/mr-cord.webp": {
+      "width": 1440,
+      "height": 40,
+      "bytes": 37346,
+      "sha256": "bfbb9e0232a8af90b2ee5a5fcc5cd9ebf689e25cdd863bcfba7d1df5dc6e8b4c",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tali sutra emas untuk foto galeri"
+    },
+    "images/mr-demo-bride.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4"
+    },
+    "images/mr-demo-couple.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0"
+    },
+    "images/mr-demo-gallery-1.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9"
+    },
+    "images/mr-demo-gallery-2.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff"
+    },
+    "images/mr-demo-gallery-3.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b"
+    },
+    "images/mr-demo-gallery-4.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e"
+    },
+    "images/mr-demo-gallery-5.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed"
+    },
+    "images/mr-demo-gallery-6.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070"
+    },
+    "images/mr-demo-gallery-7.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26"
+    },
+    "images/mr-demo-gallery-8.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597"
+    },
+    "images/mr-demo-groom.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8"
+    },
+    "images/mr-demo-poster.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8"
+    },
+    "images/mr-demo-story-1.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae"
+    },
+    "images/mr-demo-story-2.webp": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb"
+    },
+    "images/mr-envelope.webp": {
+      "width": 760,
+      "height": 796,
+      "bytes": 122838,
+      "sha256": "b40c59373bd5dfbb6b62bbc51e255ab9fc5f376081e161ecf3c835d82138c4f9",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Amplop terbuka untuk konfirmasi kehadiran"
+    },
+    "images/mr-flecks.webp": {
+      "width": 480,
+      "height": 465,
+      "bytes": 25868,
+      "sha256": "098bfd38ccf6e429d7c3dff5163e0147902be73208084bac62933297dbb2ad40",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Serpihan daun emas"
+    },
+    "images/mr-medallion.webp": {
+      "width": 820,
+      "height": 820,
+      "bytes": 104902,
+      "sha256": "7d4e5af8badbf6ec9acfbd458895b262eb2ed59a423a1d8622d3588ce3e97f3f",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Cakram cat air untuk tanggal"
+    },
+    "images/mr-near-gold.webp": {
+      "width": 620,
+      "height": 881,
+      "bytes": 62318,
+      "sha256": "7488a27939f5563357aafad27b8156d6b6f053b557f34828633c607ece7819ee",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Daun emas dekat lensa, di luar fokus"
+    },
+    "images/mr-near-merlot.webp": {
+      "width": 620,
+      "height": 880,
+      "bytes": 47502,
+      "sha256": "ed298b716e5b56f77acb1d17ea72d6612bcc54f440db32be5fd9912413e22709",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Daun merah anggur dekat lensa, di luar fokus"
+    },
+    "images/mr-paper.webp": {
+      "width": 1280,
+      "height": 852,
+      "bytes": 156048,
+      "sha256": "59f9e03f82cea4b106811a28ed418d82e61044e924e915431a25bb30b57258fc",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kertas katun gading, ubin tanpa sambungan"
+    },
+    "images/mr-parcel.webp": {
+      "width": 620,
+      "height": 704,
+      "bytes": 94362,
+      "sha256": "95f14d112473b678a73fe95fae1668f06b91f3c925778724436d3844179721bc",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkisan berpita untuk tanda kasih"
+    },
+    "images/mr-petal.webp": {
+      "width": 150,
+      "height": 150,
+      "bytes": 7880,
+      "sha256": "09fc19db4924799131fc5233103b2ca388e5a7f439914aa9b98f7b6ce7bcf83b",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelopak kering yang menyusuri susunan acara"
+    },
+    "images/mr-silk.webp": {
+      "width": 460,
+      "height": 585,
+      "bytes": 30630,
+      "sha256": "d20842c4a020619c51c73dfc15963799b6e53dc04e37d375a18b2b77cf5671b5",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kain satin putih, diwarnai sesuai palet busana"
+    },
+    "images/mr-spray-blush.webp": {
+      "width": 380,
+      "height": 1021,
+      "bytes": 99108,
+      "sha256": "45fa89d292e73a3bd032ae6266f868533972340e3fbd944c5924105fc7b88801",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Dahan menjuntai berdaun blush dan gading"
+    },
+    "images/mr-spray-bronze.webp": {
+      "width": 420,
+      "height": 710,
+      "bytes": 78710,
+      "sha256": "3b1c52e4b70197b97076183a25e69baf40b00cfbb25146d35bff704bc532a91a",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ranting berdaun perunggu"
+    },
+    "images/mr-spray-merlot.webp": {
+      "width": 380,
+      "height": 946,
+      "bytes": 97422,
+      "sha256": "269b1ac958c9113933571bc9fc605c2d2566db50bf9ea72a805cf07e2f233396",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Dahan menjuntai berdaun merah anggur"
+    },
+    "images/mr-sprig-gold.webp": {
+      "width": 420,
+      "height": 752,
+      "bytes": 66474,
+      "sha256": "58f01c1d56cbc60841665c7851572b469a38ffd505c9d6c7ed9a1a3c10cc939e",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ranting bergaris emas"
+    },
+    "images/mr-wash-corner.webp": {
+      "width": 1100,
+      "height": 1100,
+      "bytes": 321902,
+      "sha256": "acf93e0a6db9524df37ca1e4aaea2e8b910afa53e354837286889c8eb8dded0d",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sapuan cat air merah anggur di sudut"
+    },
+    "images/mr-wash-tall.webp": {
+      "width": 460,
+      "height": 1380,
+      "bytes": 213782,
+      "sha256": "f91f4502efe43297ee318e8f63498119abea462762cf65c94f91b5beea8ea343",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sapuan cat air mauve tegak"
+    },
+    "images/mr-wash-wide.webp": {
+      "width": 900,
+      "height": 300,
+      "bytes": 112190,
+      "sha256": "16bd8300a3c7fb5a9787bdfb28ae723e6babf70f001fae85c2dc8717e1020abd",
+      "source": "Original ImageGen illustration for Merlot Reverie (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sapuan cat air mauve mendatar"
+    },
+    "opening.css": {
+      "licenseStatus": "contoh-owned",
+      "status": "authored",
+      "purpose": "Gaya layar pembuka",
+      "bytes": 5840,
+      "sha256": "f29e23aa7bdf02d863d6091a07a42883fd84f45be7b90ee12aad0ed422d4480e"
+    },
+    "video/mr-pre-wedding.webm": {
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 6108450,
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9"
+    }
+  }
+}

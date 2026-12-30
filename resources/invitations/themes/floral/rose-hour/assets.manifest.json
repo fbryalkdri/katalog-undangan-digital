@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "templateId": "rose-hour",
+  "assets": {
+    "audio/rh-garden-waltz.wav": {
+      "bytes": 6467412,
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "icon.png": {
+      "bytes": 28576,
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-branch.webp": {
+      "width": 900,
+      "height": 394,
+      "bytes": 67650,
+      "sha256": "0dc96ca9dc7f6df972c7038af31bd30a5afa415eaf329bea9b6dbd5fa825897b",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Dahan mawar dari sisi kanan pada salam"
+    },
+    "images/rh-climber.webp": {
+      "width": 420,
+      "height": 2094,
+      "bytes": 152478,
+      "sha256": "d4d8b61ab6a3b1f59d9feac2248c6a3b71fbd52095b82b0229cfbaec76cb6e72",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Mawar rambat ramping di samping kisah"
+    },
+    "images/rh-corner.webp": {
+      "width": 560,
+      "height": 601,
+      "bytes": 72288,
+      "sha256": "3be58156b1b04481485c7d1cd8800f664ad02b788136ab5b6c2586aa680f16bc",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rumpun bunga sudut kiri bawah; dicerminkan untuk sisi kanan"
+    },
+    "images/rh-crown.webp": {
+      "width": 1200,
+      "height": 800,
+      "bytes": 189994,
+      "sha256": "f42b37855160933e5b88116d79dbaa30d75f78eeefcfcf3f9b06796085cbe4c6",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian mawar menggantung di tepi atas panggung sampul"
+    },
+    "images/rh-demo-bride.webp": {
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-couple.webp": {
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-1.webp": {
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-2.webp": {
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-3.webp": {
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-4.webp": {
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-5.webp": {
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-6.webp": {
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-7.webp": {
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-gallery-8.webp": {
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-groom.webp": {
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-poster.webp": {
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-story-1.webp": {
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-demo-story-2.webp": {
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    },
+    "images/rh-door-mask.webp": {
+      "width": 586,
+      "height": 1020,
+      "bytes": 2294,
+      "sha256": "d64b2d468abf39cb2e1310d0ac252c0856de82eb9373b188eaf7c96d10109f5b",
+      "source": "Measured by build-assets.mjs from the frame",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bentuk lubang pintu sebagai masker foto"
+    },
+    "images/rh-door.webp": {
+      "width": 820,
+      "height": 1233,
+      "bytes": 145152,
+      "sha256": "18cd02e9a34dd437080d7d11d87b4f712c88302c84f72db0f4e4edd70b8e30ed",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pintu taman kecil untuk foto mempelai"
+    },
+    "images/rh-doves.webp": {
+      "width": 700,
+      "height": 433,
+      "bytes": 69498,
+      "sha256": "e26e79bd1d5ca0917de3e12ef3aea498a5fbd7322a609b539e5ec8a3b51c8112",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sepasang merpati di atas turut mengundang"
+    },
+    "images/rh-garden-soft.webp": {
+      "width": 720,
+      "height": 1080,
+      "bytes": 9720,
+      "sha256": "d56af9b75066dd812a85336177295d206fdc3ff4a0b122890be0a4988c769411",
+      "source": "Blurred from the painting by build-assets.mjs",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Taman mawar dengan gerbang tanaman dan halaman rumput, dikaburkan untuk latar bacaan"
+    },
+    "images/rh-garden.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 124408,
+      "sha256": "fe13c6654da3d4efb39081a3851431ce3d6d987c37e2bf32b62aac08556726c9",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Taman mawar dengan gerbang tanaman dan halaman rumput"
+    },
+    "images/rh-garland.webp": {
+      "width": 1200,
+      "height": 261,
+      "bytes": 110578,
+      "sha256": "74dbe7e58f6b6cb189b94d60223a5921147cae22e3c82b9a81f9ac069926eb7b",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian mawar pada sambungan antarbagian"
+    },
+    "images/rh-gift.webp": {
+      "width": 480,
+      "height": 438,
+      "bytes": 37724,
+      "sha256": "df329de418827ca3f0f0018bcff1f5e5917baaef6069285a441caf9a24980a75",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kotak kado berpita sutra di atas tanda kasih"
+    },
+    "images/rh-gown.webp": {
+      "width": 420,
+      "height": 621,
+      "bytes": 22552,
+      "sha256": "fe009bea855be9267b5782a29fd66c95673ece666b82bb14f3bc52f821146738",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gaun putih, diwarnai sesuai palet busana"
+    },
+    "images/rh-hare.webp": {
+      "width": 520,
+      "height": 608,
+      "bytes": 46522,
+      "sha256": "51fde915f749ab40b56773c3071569acca17ab7c9a3328f63449b0f476a3982b",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelinci putih meniup trompet emas"
+    },
+    "images/rh-key.webp": {
+      "width": 200,
+      "height": 1093,
+      "bytes": 49888,
+      "sha256": "4cc3d6ecfd1d107823e2336d61320ef45ed9109bd29d4c595c3a3a9010bcfc1c",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kunci emas berpita biru"
+    },
+    "images/rh-letter.webp": {
+      "width": 560,
+      "height": 340,
+      "bytes": 43074,
+      "sha256": "2ff9680206d3cfd14c9f6500b3c21aa03f30f6b9e05eec3a236c1ca7d398a593",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Surat bersegel lilin di atas formulir kehadiran"
+    },
+    "images/rh-pavilion.webp": {
+      "width": 900,
+      "height": 1043,
+      "bytes": 159060,
+      "sha256": "7b0dfdbd4955e24b534c219e344afdf4a6236fcd2ea1ec656b12519a518405af",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Paviliun marmer di taman sesudah resepsi"
+    },
+    "images/rh-petal.webp": {
+      "width": 220,
+      "height": 208,
+      "bytes": 11324,
+      "sha256": "b3646799fbbc0a37707808082f8bc2df23424ba1fc1d44954073b136ce2bf319",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelopak mawar"
+    },
+    "images/rh-rosebed.webp": {
+      "width": 1200,
+      "height": 377,
+      "bytes": 140190,
+      "sha256": "b5249b03626a1ad33794d27c066b8c0be2c1a10fb95fd59c53cad143463846bb",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pagar mawar rendah di tepi bawah"
+    },
+    "images/rh-sky.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 14224,
+      "sha256": "8420cac1f7d42533fcc280af1fa3ebed2def654e50cf807a2099827c722d8143",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Langit cat air dengan awan"
+    },
+    "images/rh-suit.webp": {
+      "width": 360,
+      "height": 916,
+      "bytes": 37832,
+      "sha256": "ecf264e8405847a99d45d80409bf13de38647153519e539b7aefd2f4d1fd9d45",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Setelan putih, diwarnai sesuai palet busana"
+    },
+    "images/rh-teacup.webp": {
+      "width": 480,
+      "height": 422,
+      "bytes": 42708,
+      "sha256": "72bb8e7a41e901859756fa48aaada17256e1a0648cd74790c2c38d92b7182d78",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Cangkir teh porselen"
+    },
+    "images/rh-toast.webp": {
+      "width": 520,
+      "height": 413,
+      "bytes": 74836,
+      "sha256": "4b88b96225fecc565c99d1cf39e3b93e1a1d0d17d9eb6c217701f23fad31a58e",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Dua gelas kristal di akhir susunan acara"
+    },
+    "images/rh-watch-face.webp": {
+      "width": 520,
+      "height": 691,
+      "bytes": 52380,
+      "sha256": "f9edcc61a624063b6ecb684215156141507d4263f4e0b11d3607acbc031490d5",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Jam saku berangka Romawi tanpa jarum"
+    },
+    "images/rh-watch.webp": {
+      "width": 900,
+      "height": 1185,
+      "bytes": 103556,
+      "sha256": "d5e1ce4c3ebe6d6b712731fb680a03c997dd4f2bba1ed2f9c45fda26d314c52f",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai jam saku besar berisi surat pada sampul"
+    },
+    "images/rh-wreath.webp": {
+      "width": 900,
+      "height": 897,
+      "bytes": 100086,
+      "sha256": "fc8380d4115c290d865a9bda6260f60ea64caefa1f53ecd8a7454f6b9755e9eb",
+      "source": "Original ImageGen illustration for Rose Hour (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lingkar emas bermawar yang membingkai tanggal"
+    },
+    "opening.css": {
+      "licenseStatus": "contoh-owned",
+      "status": "authored",
+      "purpose": "Gaya layar pembuka",
+      "bytes": 6645,
+      "sha256": "cd4c2764d20a9845f11803d3f94448a628d848edf6e945f97372bc50ba2e315a"
+    },
+    "video/rh-pre-wedding.webm": {
+      "bytes": 6108450,
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9",
+      "source": "Contoh demo media, shared with Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif"
+    }
+  }
+}

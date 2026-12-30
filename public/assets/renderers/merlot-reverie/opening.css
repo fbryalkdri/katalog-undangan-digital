@@ -1,0 +1,47 @@
+/* Merlot Reverie — the sheet that covers the table. The first part is shared: src/app/globals.css imports this file, so the
+   opening and the invitation are made of the same paper, prints, clips and leaves. The second part (.mro-*) is the opening. */
+.mr-paper,.mr-master{--u:min(1vmin,7.2px);--mr-ink:#4B2633;--mr-merlot:#6E1230;--mr-shade:0 1px 2px #3c101f24,0 14px 28px -12px #3c101f5c}
+/* A short phone keeps the same margins between leaves and words as a tall one. */
+@media (max-width:759px){.mr-paper,.mr-master{--u:min(1vw,.462vh)}}
+.mr-art{display:block;pointer-events:none;user-select:none}.mr-art>img{display:block;width:100%;height:auto;max-width:none}
+/* the image, not the span: the span's transform belongs to the camera */
+.mr-mirror>img{scale:-1 1}
+.mr-soaked>.mr-art{opacity:.9}
+.mr-leaves{position:absolute;inset:0;pointer-events:none}
+.mr-leaf{position:absolute;display:block}
+.mr-leaf:not(.mr-soaked){filter:drop-shadow(0 5px 6px #3c101f2b)}
+.mr-print{position:relative;display:block;padding:4.2% 4.2% 15%;background:#FFFEFB;box-shadow:var(--mr-shade)}
+.mr-print-photo{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:#E9DDD8}
+.mr-print-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.mr-clip{position:absolute;z-index:2;left:50%;top:0;width:9%;translate:-50% -64%;rotate:4deg;filter:drop-shadow(0 3px 3px #3c101f4d)}
+.mr-script{margin:0;font-family:'Imperial Script','Snell Roundhand',cursive;font-weight:400;letter-spacing:0;text-transform:none;color:var(--accent,var(--mr-merlot))}
+.mr-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;padding:8px 26px;border:0;border-radius:999px;background:var(--accent,var(--mr-merlot));color:var(--accent-ink,#FFFBF6);font:500 16px/1.25 Jost,sans-serif;text-decoration:none;cursor:pointer;transition:filter .3s,scale .2s}
+.mr-button:hover{filter:brightness(1.18)}.mr-button:active{scale:.97}
+
+/* ——— Opening screen ——— */
+.contoh-opening[data-cover=merlot-reverie]{container-type:inline-size;padding:0!important;background:#F7F2EA!important;color:#4B2633;overflow:hidden;opacity:1;box-shadow:0 26px 60px #3c101f59;transition:transform 1.5s cubic-bezier(.72,0,.2,1),visibility 0s linear 1.6s}
+.contoh-opening[data-cover=merlot-reverie]::before,.contoh-opening[data-cover=merlot-reverie]::after{display:none!important}
+.contoh-opening[data-cover=merlot-reverie][data-state=leaving]{opacity:1!important;visibility:visible;transform:translateY(-106%);pointer-events:none}
+.mr-paper{position:relative;display:grid;height:100dvh;width:100%;overflow:hidden;isolation:isolate;background:#F7F2EA url(/assets/renderers/merlot-reverie/images/mr-paper.webp) 50% 50%/640px 426px;text-align:center;font:400 17px/1.5 Jost,sans-serif}
+.mro-copy{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;max-height:100dvh;padding:max(18px,env(safe-area-inset-top)) 22px max(18px,env(safe-area-inset-bottom))}
+.mro-copy p{margin:0}
+.mro-title{font:400 18px/1.4 'Noto Serif Display',Georgia,serif}
+.mro-copy .mro-names,.contoh-opening[data-cover=merlot-reverie] .mro-names{margin:.02em 0 0!important;max-width:92cqw!important;font:400 min(clamp(46px,14.4cqw,68px),7.6dvh,max(38px,206cqw/var(--long,1)),200cqw/var(--word,1))/1.06 'Imperial Script','Snell Roundhand',cursive!important;letter-spacing:0!important;text-transform:none!important;color:#6E1230!important;text-wrap:balance}
+.mro-print{width:min(54cqw,29.5dvh,260px);margin:clamp(30px,5dvh,44px) 0 clamp(14px,2.6dvh,26px);rotate:-2.5deg}.mro-print .mr-clip{translate:-50% -44%}
+.mro-guest{font-size:16px}.mro-guest strong{display:block;max-width:80cqw;font:400 23px/1.25 'Noto Serif Display',Georgia,serif;color:#6E1230;overflow-wrap:anywhere}
+.mro-copy .mr-button{min-width:190px;min-height:50px;margin-top:clamp(12px,2.4dvh,22px);background:#6E1230;color:#FFFBF6}.mro-copy .mr-button:disabled{cursor:progress;opacity:.65}.mro-copy .mr-button:focus-visible{outline:3px solid #6E1230;outline-offset:4px}
+.mro-copy .mro-demo{margin-top:10px;font-size:14px;color:#6B4A55}
+@keyframes mro-soak{from{opacity:0}}
+@keyframes mro-lay{from{opacity:0;translate:0 7dvh;scale:.92}}
+@keyframes mro-word{from{opacity:0;translate:0 16px;filter:blur(7px)}}
+@keyframes mro-print{from{opacity:0;translate:0 -54px;rotate:7deg;scale:1.09}}
+@keyframes mro-clip{from{opacity:0;translate:-50% -104%}}
+.contoh-opening[data-cover=merlot-reverie]:not([data-opening-motion=reduced]) .mr-leaf{animation:mro-lay 1.5s cubic-bezier(.22,1,.36,1) calc(.3s + var(--i)*.17s) backwards}
+.contoh-opening[data-cover=merlot-reverie]:not([data-opening-motion=reduced]) .mr-soaked{animation:mro-soak 2s ease-out calc(.1s + var(--i)*.12s) backwards}
+.contoh-opening[data-cover=merlot-reverie]:not([data-opening-motion=reduced]) .mro-copy>*{animation:mro-word 1.1s cubic-bezier(.22,1,.36,1) calc(.55s + var(--i,0)*.2s) backwards}
+.contoh-opening[data-cover=merlot-reverie]:not([data-opening-motion=reduced]) .mro-copy>.mro-print{animation:mro-print 1.3s cubic-bezier(.22,1,.36,1) 1.1s backwards}
+.contoh-opening[data-cover=merlot-reverie]:not([data-opening-motion=reduced]) .mro-print .mr-clip{animation:mro-clip .6s cubic-bezier(.22,1,.36,1) 2.1s backwards}
+.contoh-opening[data-cover=merlot-reverie][data-opening-motion=reduced]{transition:opacity .2s ease}.contoh-opening[data-cover=merlot-reverie][data-opening-motion=reduced][data-state=leaving]{opacity:0!important;transform:none}
+@media (min-width:760px) and (min-height:560px){.mro-print{width:min(31dvh,270px)}}
+@media (max-height:480px){.mro-print{display:none}}
+@media (prefers-reduced-motion:reduce){.contoh-opening[data-cover=merlot-reverie] *{animation:none!important}.contoh-opening[data-cover=merlot-reverie]{transition:opacity .2s}}

@@ -1,0 +1,517 @@
+{
+  "templateId": "timeless-romance",
+  "basePath": "/assets/renderers/timeless-romance",
+  "sourceSheet": "assets/timeless-romance/asset-sheet.png",
+  "imageTreatment": "December 2026: every painted slot re-rendered in detail as an original Codex ImageGen illustration (carved burnished gilding, crushed velvet, satin, layered roses), then cleaned, trimmed and exported to WebP by build-assets.mjs, which also measures each picture frame's transparent window for the CSS. Entries without a sha256 are earlier assets kept as they were.",
+  "imagePrompt": "See build-assets.mjs for each slot's role. Art direction: opulent candlelit opera-house romance, ultra-detailed photorealistic still life, antique gold, burgundy velvet and ivory; original designs, no text or people, transparent backgrounds except the damask tile.",
+  "assets": {
+    "audio/tr-waltz.wav": {
+      "source": "assets/timeless-romance/demo/tr-waltz.wav",
+      "title": "Timeless Waltz",
+      "durationSeconds": 31.4,
+      "sampleRateHz": 24000,
+      "channels": 1,
+      "provenance": "Original 16-bar 3/4 score at 96 bpm, synthesized locally for Timeless Romance."
+    },
+    "images/floral-left.webp": {
+      "width": 900,
+      "height": 603,
+      "bytes": 160436,
+      "sha256": "ef26e3186440cc23eee37cbef8dcc5efc0fdeec16896f2abae119cbb3111d239",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian mawar blush dan gading untuk sudut kiri bawah"
+    },
+    "images/floral-right.webp": {
+      "width": 480,
+      "height": 459,
+      "bytes": 46970,
+      "sha256": "fd2e4540da3802af4812d65a1285496500fa6929b179e9ae2d0414712ad12448",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gugus peony gading"
+    },
+    "images/gate-left-small.webp": {
+      "width": 288,
+      "height": 719,
+      "source": "assets/timeless-romance/gate-left.png"
+    },
+    "images/gate-left.webp": {
+      "width": 576,
+      "height": 1439,
+      "source": "assets/timeless-romance/gate-left.png"
+    },
+    "images/gate-right-small.webp": {
+      "width": 290,
+      "height": 719,
+      "source": "assets/timeless-romance/gate-right.png"
+    },
+    "images/gate-right.webp": {
+      "width": 580,
+      "height": 1438,
+      "source": "assets/timeless-romance/gate-right.png"
+    },
+    "images/gift-envelope.webp": {
+      "width": 700,
+      "height": 488,
+      "bytes": 68298,
+      "sha256": "99514ad5cc95fc331a868778777817a43248fc566547ff38cfa5ad580e572364",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Amplop kertas gading bersegel untuk Tanda Kasih"
+    },
+    "images/hero-arch-mask.webp": {
+      "width": 617,
+      "height": 893,
+      "bytes": 1864,
+      "sha256": "a7413d0d45a8955ba5c414cb386df541d08e93141f65c2eff62978e4d905e942",
+      "source": "Measured by build-assets.mjs from the frame",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bentuk lubang hero-arch sebagai masker foto"
+    },
+    "images/hero-arch.webp": {
+      "width": 900,
+      "height": 1386,
+      "bytes": 175570,
+      "sha256": "e19c4dfab35841707a647e1f8401b8a0ebd08dc16ae1d17a249ec7fe9064634d",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai kuningan tua berpuncak lengkung di atas alas berukir untuk foto sampul"
+    },
+    "images/orn-corner.webp": {
+      "width": 640,
+      "height": 803,
+      "bytes": 144514,
+      "sha256": "89bad5d2c7968c320d4489112907de69ed0e7ac20bbdba9f0449caa6674a44af",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ornamen sudut rococo emas dengan mawar marun"
+    },
+    "images/orn-divider.webp": {
+      "width": 1100,
+      "height": 307,
+      "bytes": 90634,
+      "sha256": "4d847f76bf761f7221eb549a2c98cca67cd1904a5f454b9956a8552fa6f564b2",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pemisah filigri emas dengan medali kerang di antara judul"
+    },
+    "images/ornaments/tr-candelabra.webp": {
+      "width": 572,
+      "height": 900,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-candelabra.png"
+    },
+    "images/ornaments/tr-chandelier.webp": {
+      "width": 801,
+      "height": 940,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-chandelier.png"
+    },
+    "images/ornaments/tr-classical-pillar.webp": {
+      "width": 355,
+      "height": 1500,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-classical-pillar.png"
+    },
+    "images/ornaments/tr-frame-landscape.webp": {
+      "width": 1200,
+      "height": 894,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-frame-landscape.png"
+    },
+    "images/ornaments/tr-frame-portrait.webp": {
+      "width": 900,
+      "height": 1119,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-frame-portrait.png"
+    },
+    "images/ornaments/tr-parchment.webp": {
+      "width": 810,
+      "height": 1200,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-parchment.png"
+    },
+    "images/ornaments/tr-roses-maroon.webp": {
+      "width": 889,
+      "height": 896,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-roses-maroon.png"
+    },
+    "images/ornaments/tr-satin.webp": {
+      "width": 1500,
+      "height": 150,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-satin.png"
+    },
+    "images/ornaments/tr-velvet-drape.webp": {
+      "width": 533,
+      "height": 1500,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-velvet-drape.png"
+    },
+    "images/ornaments/tr-wax-seal.webp": {
+      "width": 634,
+      "height": 640,
+      "alpha": true,
+      "source": "assets/timeless-romance/ornaments/tr-wax-seal.png"
+    },
+    "images/portrait-frame.webp": {
+      "width": 960,
+      "height": 1444,
+      "bytes": 337704,
+      "sha256": "736e0cb0692fafa190aea9ba0667e9c3b9b3b1fb509ca1d22151b659cb596e25",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai oval bersepuh dengan pita marun untuk foto kisah dan salam"
+    },
+    "images/tr-candelabra.webp": {
+      "width": 560,
+      "height": 761,
+      "bytes": 73936,
+      "sha256": "a8248df268c4530dd7513141e7c6a0ee88a55652b8b880ed4c7b91d31b3468f0",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tiga tempat lilin kuningan di samping buku tua"
+    },
+    "images/tr-cartouche.webp": {
+      "width": 800,
+      "height": 259,
+      "bytes": 32396,
+      "sha256": "6d615829c9d9db8cf71813d507adff07b3ad1124d442dbba9dcf8833466038a4",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai emas tipis untuk tanggal dan susunan acara"
+    },
+    "images/tr-chandelier.webp": {
+      "width": 700,
+      "height": 780,
+      "bytes": 94394,
+      "sha256": "b6cbbc8190675733d51a5447db5a55060b8bbaa1377dc1405d117257bbf4ce67",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lampu gantung kuningan ramping dengan lilin gading"
+    },
+    "images/tr-classical-pillar.webp": {
+      "width": 240,
+      "height": 1077,
+      "bytes": 46004,
+      "sha256": "dc1a876cbfe88391bb0d1ca149f1facbe406615c0254a642650dd26a437fcc71",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pilar marmer Ionia abu-abu"
+    },
+    "images/tr-clip.webp": {
+      "width": 260,
+      "height": 266,
+      "bytes": 19252,
+      "sha256": "88230ae816ef2cb61c2ac4871e69e31ecb661f93b42ed5c8132f445680602522",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Penjepit kertas kuningan untuk lembar kisah"
+    },
+    "images/tr-damask-woven.webp": {
+      "width": 600,
+      "height": 600,
+      "bytes": 26752,
+      "sha256": "f4cf7df70247a8f810189bdbed268725cbaaf9bc79e7c8e5505c0e4aa89fa265",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Damask sutra gading (tile) untuk panel hari pernikahan"
+    },
+    "images/tr-demo-bride.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-bride.webp"
+    },
+    "images/tr-demo-couple.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-couple.webp"
+    },
+    "images/tr-demo-groom.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-groom.webp"
+    },
+    "images/tr-demo-rings.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-rings.webp"
+    },
+    "images/tr-demo-walk.webp": {
+      "source": "assets/timeless-romance/demo/tr-demo-walk.webp"
+    },
+    "images/tr-frame-landscape.webp": {
+      "width": 1000,
+      "height": 713,
+      "bytes": 108596,
+      "sha256": "57e23cf565623c5cec29949e79fb189361ad0224a6725e0970e04d07381ddffe",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai galeri polos lanskap untuk galeri"
+    },
+    "images/tr-frame-portrait.webp": {
+      "width": 800,
+      "height": 1083,
+      "bytes": 115622,
+      "sha256": "c6a3cc392891e4263efa9dcd027c8f5eb38b63dcbe78c2e3f10397ade5476bec",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai galeri polos potret untuk mempelai dan galeri"
+    },
+    "images/tr-hourglass.webp": {
+      "width": 160,
+      "height": 320,
+      "bytes": 17510,
+      "sha256": "21e27fda49e61f67bbf2191755fe1f352a6cb88e833d6434384ebe082f60a02b",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Jam pasir kecil pada bingkai susunan acara"
+    },
+    "images/tr-jewel-box.webp": {
+      "width": 520,
+      "height": 529,
+      "bytes": 60806,
+      "sha256": "d08318ca3092ed55fac1f3c4ca658c271c68a5ac6244b4817513d8d710b00b3b",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kotak perhiasan hitam dengan untaian mutiara"
+    },
+    "images/tr-mirror-mask.webp": {
+      "width": 653,
+      "height": 1010,
+      "bytes": 3052,
+      "sha256": "fa87db46ff5473eb20ce687b975210a10fe38601da39021d698768cbea4bea46",
+      "source": "Measured by build-assets.mjs from the frame",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bentuk lubang tr-mirror sebagai masker foto"
+    },
+    "images/tr-mirror.webp": {
+      "width": 900,
+      "height": 1419,
+      "bytes": 283292,
+      "sha256": "19ec2a038378dc926fedc8c964fbc29326c9f4914c8fa181287339a776a6bd2f",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai cermin rococo untuk foto penutup"
+    },
+    "images/tr-painting-floral.webp": {
+      "width": 420,
+      "height": 534,
+      "bytes": 51554,
+      "sha256": "f023c4c9bfe2f89fbe0aa55b6220f581e1027ace134aba7c4f146047afc8cc3a",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lukisan bunga kecil dalam bingkai oval"
+    },
+    "images/tr-painting-lake.webp": {
+      "width": 420,
+      "height": 476,
+      "bytes": 51198,
+      "sha256": "5df68baf32c4b8a67a06a6f2cd253ece3a06118165494f542aed62b08dccfed7",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lukisan danau malam kecil dalam bingkai"
+    },
+    "images/tr-parchment.webp": {
+      "width": 900,
+      "height": 1259,
+      "bytes": 191082,
+      "sha256": "4bfd5177e305583eb24dacca1bea40c3f8fdd3b892b88d8ab75efdf9be112c3f",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lembar perkamen bertepi sobek untuk kisah dan alamat"
+    },
+    "images/tr-photo-print.webp": {
+      "width": 760,
+      "height": 955,
+      "bytes": 96846,
+      "sha256": "8b262fea0da1f60ca05123bb2e8323d875a044f2a40dec38dc5a37a14e4dbbf0",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kertas foto cetak antik bertepi bergerigi untuk tumpukan foto Kisah Kami"
+    },
+    "images/tr-red-carpet-stairs.webp": {
+      "width": 1300,
+      "height": 803,
+      "bytes": 257124,
+      "sha256": "0815ecf0374c5c8eb5f1c54e2075bf9d54df8c34c77a61912e7b04cdae1e0873",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tangga besar berkarpet marun untuk ucapan terima kasih"
+    },
+    "images/tr-ribbon.webp": {
+      "width": 220,
+      "height": 352,
+      "bytes": 21560,
+      "sha256": "49eafb6fbfeaa10bd54326f9315961bee70dbe5c4ee2516cdb509c5dfb9bfa31",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pita sampanye pada bingkai susunan acara"
+    },
+    "images/tr-ring-marker.webp": {
+      "width": 440,
+      "height": 323,
+      "bytes": 46410,
+      "sha256": "17152c993b3017d86c46ea7b6ae589a8de097a883f64cd02d2709f954c9271ab",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bantal cincin satin dengan sepasang cincin emas untuk penanda akad"
+    },
+    "images/tr-roses-maroon.webp": {
+      "width": 560,
+      "height": 639,
+      "bytes": 62192,
+      "sha256": "02b30aa2d2803b447be4b2cfe28f9a76e5fccc1511f4db38ab3478e564d4f892",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gugus mawar marun gelap"
+    },
+    "images/tr-satin-flow.webp": {
+      "width": 900,
+      "height": 291,
+      "bytes": 28382,
+      "sha256": "71d9c303c9fdda64ad77b17f6b6a40b5dfb6001673dbdb9e859853c45957be80",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kain satin marun yang melayang di belakang foto mempelai"
+    },
+    "images/tr-satin.webp": {
+      "width": 1200,
+      "height": 382,
+      "bytes": 46118,
+      "sha256": "d9d9fcf17855f9097c272aa1ba194822fcbbb203bc67c523cda6283472fff030",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tumpukan satin marun di lantai"
+    },
+    "images/tr-stage-curtain.webp": {
+      "width": 1000,
+      "height": 1486,
+      "bytes": 340922,
+      "sha256": "0ed6ed7585a65da18ce28029f9f86c6f29488b4d35677283a41b6a7311417146",
+      "source": "Original detailed ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tirai panggung proscenium: valance berukir emas dan dua tirai beludru marun untuk Simpan Tanggalnya"
+    },
+    "images/tr-tear.webp": {
+      "width": 1400,
+      "height": 190,
+      "bytes": 17486,
+      "sha256": "6987be934556d9844bf192d257157e11a703fc4ddad4e8e4521ff853be92495a",
+      "source": "Drawn by build-assets.mjs for Timeless Romance",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tepi kertas sobek antara ruang marun dan ruang gelap"
+    },
+    "images/tr-urn.webp": {
+      "width": 520,
+      "height": 936,
+      "bytes": 115912,
+      "sha256": "b956b0b718e5db1e3533fce88449a812f2ddbd93ffca2c383d23910fa86c5d0c",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Vas kuningan dengan mawar, peony dan satu lilin"
+    },
+    "images/tr-valance.webp": {
+      "width": 1300,
+      "height": 732,
+      "bytes": 141728,
+      "sha256": "4601d2879031adeea9fefe6c8804ae60978675a0a5ccdf691a1a3d85ec2f9a25",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lis berukir dan tirai atas sutra taupe untuk Simpan Tanggalnya"
+    },
+    "images/tr-velvet-drape.webp": {
+      "width": 620,
+      "height": 1240,
+      "bytes": 80782,
+      "sha256": "7c22e9a6b4bb212204063d5103dbf3983e47d79cba760777afc61ccf94190d01",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tirai beludru marun bertepi damask hitam-emas; dicerminkan untuk sisi kanan"
+    },
+    "images/tr-wax-seal.webp": {
+      "width": 260,
+      "height": 263,
+      "bytes": 17928,
+      "sha256": "1c33c6aa0a48cc4068acafbd3cebd688546f4bd2616b8106421a6b7080afa484",
+      "source": "Original ImageGen illustration for Timeless Romance (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Segel lilin marun bercap mawar"
+    },
+    "opening.css": {
+      "licenseStatus": "contoh-owned",
+      "status": "authored",
+      "purpose": "Gaya layar pembuka",
+      "bytes": 7952,
+      "sha256": "f2a27143fe23d1f656b97a2e9502ffceabe660e1bee76ecfbdaed380d7d84211"
+    },
+    "video/tr-film.webm": {
+      "source": "assets/timeless-romance/demo/tr-film.webm",
+      "width": 1280,
+      "height": 720,
+      "soundtrack": "audio/tr-waltz.wav",
+      "provenance": "Original editorial montage of the Timeless Romance demo photographs with its original waltz.",
+      "durationSeconds": 14.93,
+      "framesPerSecond": 24,
+      "bytes": 2971334
+    }
+  },
+  "sourceRoot": "resources/invitations/themes/elegant/timeless-romance/public",
+  "demoMedia": {
+    "note": "Demo photographs, music (audio/tr-waltz.wav) and film (video/tr-film.webm) are the template's own, supplied in assets/timeless-romance/demo."
+  },
+  "additionalRenderPreview": "assets/timeless-romance/pratinjau-aset.jpg",
+  "generatedArtwork": {
+    "tool": "ImageGen built-in",
+    "prompts": {
+      "images/ornaments/tr-velvet-drape.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Vertical left-side theatre curtain as a game-ready cutout. Rich deep oxblood-maroon velvet, perfectly believable long folds, narrow antique-gold embroidered fringe and a braided rope tying it to the left with two antique gold tassels near mid-height. Rectilinear top, left edge full height, the tied contour recedes on its right so open stage canvas sits to the right. Show one curtain only, full cloth including hem, narrow tall format. No rail or other props.",
+      "images/ornaments/tr-chandelier.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One antique French Rococo chandelier, warm patinated carved gold and cascading neutral clear-cut crystals. Symmetric straight-on view, 6 graceful arms and warm candle bulbs, short hanging chain fully inside frame, highlights physically internal to crystal. Show whole shape, including lowest finial; wide square silhouette. No reflected scenery, no white outline or illuminating halo.",
+      "images/ornaments/tr-candelabra.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One complete Rococo tabletop candelabrum, restrained finely cast antique gold with three lit slender ivory wax taper candles at subtly offset heights. Controlled small natural flames without atmosphere or halo. A central ornate pedestal and broad foot, straight-on frontal balanced silhouette, isolated from everything including the ground plane.",
+      "images/ornaments/tr-satin.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One long, very wide swathe of burgundy-maroon woven satin for the bottom edge of a wedding stage. Landscape crop, about 3:1 composition. Ripples, deep wine shadow, real silky highlights and careful natural folds, antique European wedding style. Fabric pools horizontally, mostly low with a few shallow crests, thin enough to lay across the bottom of a mobile page. Complete silhouette with natural untrimmed edge, no props, no tassel, no visible floor.",
+      "images/ornaments/tr-frame-portrait.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Create a PORTRAIT upright rectangular 4:5 Rococo picture frame, photographic antique gold similar to patinated gilt French 18th-century acanthus moulding, refined botanical scrolls in all four corners, fine double lip, detailed highlights and warm metallic shadows. Closed straight-sided rectangle, symmetrical, no arch or oval. Border only, with a large perfectly empty RECTANGULAR genuine transparent center aperture, occupying at least 75 percent of the area. Exact orthographic view; all four edges visible, no backing.",
+      "images/ornaments/tr-frame-landscape.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. Create a LANDSCAPE horizontal rectangular 4:3 Rococo picture frame, antique patinated gilt with finely cast acanthus ornaments mainly in the four corners and a fine gold double lip. Closed straight-sided rectangle, symmetrical, no arch or oval. Border only, with a large perfectly empty RECTANGULAR genuinely transparent center aperture occupying at least 75 percent of the area. Exact orthographic front view; all four edges and corners visible, no solid backing.",
+      "images/ornaments/tr-parchment.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One upright ivory parchment sheet with naturally deckled torn edges, subtle soft champagne stains near the border, fine paper grain, large clear pale neutral writing area. One small functional gilded vintage metal pen clip clamps at top center, attached to paper, visually legible gold. Aspect 3:4, front-facing flat lay, no printed text, no calligraphy, no wax seal; the separate seal can be layered later. No extra paper, table, objects or cast shadow outside cutout.",
+      "images/ornaments/tr-wax-seal.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One hand pressed vintage dark burgundy-red wax seal in top-down view. Uneven organic circular wax rim around an impressively real embossed miniature botanical rose and leaves. Rich ruby shading and wax highlights, great tactile detail. Show the complete seal alone. No text, letters, envelope, attachment or ground.",
+      "images/ornaments/tr-roses-maroon.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One isolated diagonal botanical wedding floral corner spray, like an antique French oil study rendered as a realistic layered asset. Tightly layered full blooms of deep wine-red garden roses (#621B2A), one quieter ivory rose and two ivory buds that connect to an existing ivory floral kit, muted olive leaves and a few fine brushed antique-gold ornamental stems. Slightly curved shape flowing upward and inwards from lower-left corner. Whole composition, every petal visible, no background, pot, lettering or cast shadow.",
+      "images/ornaments/tr-classical-pillar.webp": "Generate a single polished isolated raster asset for CONTOH Timeless Romance wedding artwork. The direction is antique European quiet luxury, detailed materials, ivory, vintage warm gold and burgundy velvet. Truly transparent background (real alpha), including holes, negative space and all empty pixels surrounding the object. No simulated checkerboard, no ground plane, no border, no watermark, no scene, no text. One centered fully visible item with safe clear space outside its bounds. Diffuse studio lighting, realistic high-resolution materials. One elegant classical stage pillar for a save-the-date card, a full isolated tall freestanding antique ivory fluted stone column in perfectly straight-on view, lightly sculpted warm antique-gold Corinthian capital and a stable small ivory pedestal base with thin gold edges. Architectural scale, upright, narrow without background or perspective vanishing lines. Whole capital, shaft and base fully in view. No wall, floor, people, shadows beyond the shape, flowers or text.",
+      "images/tr-demo-couple.webp": "Use case: photorealistic-natural. Make an editorial wedding photograph of one fictional Indonesian couple, to be used consistently throughout a demo invitation. Clara: round-oval face, expressive almond-shaped dark eyes, medium warm complexion, clean dark center-part low bun with a soft loose tendril at each temple, ivory off-shoulder silk mikado wedding dress with clean folds and long simple ivory veil. Adrian: warm medium complexion, side-part swept back dark hair, slightly squared clean-shaven jaw, charcoal black tuxedo with a black bow tie and small burgundy rose boutonniere. In an understated vintage ivory courtyard with antique stone arches and olive leaves, they stand close, looking gently at one another and holding a bouquet of ivory and dark burgundy roses low in frame. Calm candid expressions. Vertical 3:4 medium-full portrait, centered couple with clear headroom, shoulders and hands visible, realistic warm late-afternoon light and film grain. Real fabric details, restrained antique-gold color grade. Keep this a legitimate photographic composition. No lettering, no graphic frame, no watermark.",
+      "images/tr-demo-bride.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. The exact same fictional bride from the reference, alone in the same ivory stone courtyard. A vertical 4:5 medium-close portrait of Clara framed from waist to head, body angled slightly toward the light, looking gently toward camera, wearing the identical ivory silk off-shoulder dress, earrings, low chignon and veil. Headroom for ornamented oval frame crop. Same skin tone, face proportions, eyes and nose.",
+      "images/tr-demo-groom.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. The exact same fictional groom from the reference, alone in the same ivory stone courtyard. A vertical 4:5 medium-close portrait of Adrian framed from waist to head, leaning casually next to a stone pillar without blocking his face, looking quietly toward camera. Maintain same swept-back side part, facial structure, skin tone, black tuxedo and small burgundy rose boutonniere. Headroom for ornamented oval frame crop.",
+      "images/tr-demo-walk.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. Create a wide 16:9 landscape wedding photograph of exactly the same fictional Clara and Adrian, walking hand in hand across this same stepped ivory arched courtyard. Wide full-length composition with feet, flowing veil and clothing visible, couple near the middle 50 percent of the frame and visually large enough for a portrait crop. Late afternoon light softly falls across the stone floor. Slightly candid mid-step. Keep both identities, hair, gown, tuxedo and flowers consistent.",
+      "images/tr-demo-rings.webp": "Use the supplied original wedding photograph as the sole continuity reference for a fictitious Indonesian couple and their wedding florals. Cinematic realistic photos, muted warm champagne/olive colors, classic understated wedding photography and soft natural grain. No graphic borders, text, watermark, added people or props. Create a 4:3 landscape meeting of details from the same photo story, no people. Two plain fine yellow-gold wedding bands arranged near the deep wine-red and ivory roses of that bride's bouquet on a warm ivory limestone sill. Subject is clear in the center, with a little sage olive foliage, realistic depth of field and mellow textured film grain. Use gentle lateral natural light; quiet wedding detail, not a jewelry advertisement.",
+      "images/tr-red-carpet-stairs.webp": "Use case: product-mockup. Create ONE isolated freestanding grand staircase decorated for the closing section of the CONTOH Timeless Romance wedding invitation. The silhouette is wide at the foot, slightly narrower at the top, and wholly visible from straight ahead. Viewed at the foot from a gentle eye-level perspective, 8 to 10 wide ivory limestone treads climb up and away. A deep true burgundy-red velvet carpet runner with a narrow antique-gold woven bound edge follows the exact physical bend of each step, reading clearly as a staircase at small mobile scale. Two short elegant matching carved stone side rails and simple urn-like finials, discreet antique-gold carving. Warm natural chiaroscuro: illuminated edge detail with restrained shadows, realistic velvet pile and carved stone, low saturation outside the red carpet. Art direction antique European wedding, Rococo, quiet luxury. Centered square-ish composition, frame complete and generous safety margins. Real transparent background around the entire staircase, especially above the top landing and outside the balusters. No background, walls, doorway, other decor, floor beyond the bottom step, fog or text. It's a modular raster cutout.",
+      "images/tr-damask-woven.webp": "Use case: product-mockup. Generate an original production-quality seamless square texture tile of true-to-life traditional ivory jacquard damask fabric, as if photographed straight from above with neutral diffuse studio illumination. The near-monochrome tone-on-tone botanical motif uses a classic symmetric damask ogee with acanthus and petals, created visibly from alternating satin and matte woven threads, all-ivory with understated champagne relief. Set the base very pale warm ivory, the pattern muted and low contrast in the same hue so overlaid dark invitation text is easy to read. At least two complete repeat cells in each direction; the identical motif and the thread grain continue precisely on all four opposite edges for a 2D tiled website panel. Thread detail and weave structure are crisp but no high-contrast seams, creases, objects, watermark, text, lettering, perspective, framing, directional hotspots, artificial glow or vignette. Entire image is flat woven fabric cropped to one square periodic tile, no transparent background.",
+      "images/tr-ring-marker.webp": "Use case: product-mockup. Isolated miniature wedding ring bearer cushion icon for the CONTOH Timeless Romance ceremony card. Two unmistakable thick, polished antique-yellow-gold wedding bands sit lightly interlocked, tilted upright, on a small shallow square ivory velvet ring pillow trimmed with a single narrow burgundy silk cord and two miniature gold tassels. Front three-quarter view just enough to show pillow surface and round ring openings. Sculptural realistic craft, simple bold silhouette to read at 48–64 px, restrained antique gold and burgundy on ivory. One compact symmetrical grouping, square composition with safety margin, every edge fully visible. Soft studio lighting. Genuine transparent raster alpha all around the silhouette and within the exposed ring holes, no extra flowers, scene, external shadows, borders, text, or watermark."
+    }
+  }
+}

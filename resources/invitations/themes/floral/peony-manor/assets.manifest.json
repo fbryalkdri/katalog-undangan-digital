@@ -1,0 +1,474 @@
+{
+  "templateId": "peony-manor",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/peony-manor",
+  "reference": "workspace-references: Pinterest video pin 943222715727274557 (watercolour wedding film: wrought-iron gate opening onto a manor under a turquoise sky, typed greeting, month calendar with a heart on the day, venue over a misty park, closing at the gate), analysed frame by frame",
+  "referenceLimit": "Shot order, palette, typing rhythm and camera moves were studied from the reference film. No reference frame, ornament, name, venue, address or date is copied; every painted slot is an original ImageGen render made for Peony Manor.",
+  "replaceableSlots": "Every painted WebP keeps its role in its name. pm-sky-clear and pm-paper are opaque; all other slots are transparent cutouts trimmed to their object. pm-gate-leaf is the LEFT leaf (hinge on its left edge) and pm-cloud-left the LEFT cloud; both are mirrored for the right. pm-dove-flight is a strip of eight equal cells, one wingbeat, the bird's eye at the same point in every cell; pm-butterfly-glow is the right wing pair, root on its left edge. A new render with the same name and proportions replaces a slot without code changes. pm-veil-in and pm-veil-out are procedural masks (build-veil.mjs), complements of each other.",
+  "assets": {
+    "audio/pm-garden-waltz.wav": {
+      "bytes": 6467412,
+      "source": "resources/invitations/themes/floral/flower-garden/public/audio/fg-spring-path.wav",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media",
+      "sha256": "b9b8cbeb57a38c49e3bcbef0e2b50d845d825438adef56877d60fc9233619332"
+    },
+    "icon.png": {
+      "bytes": 28576,
+      "source": "resources/invitations/themes/floral/conte-fleuri-scroll/public/icon.png",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Renderer icon",
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f"
+    },
+    "images/pm-butterfly-glow.webp": {
+      "width": 200,
+      "height": 231,
+      "bytes": 14578,
+      "sha256": "7a375787872bee23c8ff63bb33fae74aa9fc2cf84699251a0ff3d6a7c558d584",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sayap kanan kupu-kupu merah muda, pangkal di tepi kiri; dicerminkan untuk sayap kiri dan dikepakkan CSS"
+    },
+    "images/pm-card.webp": {
+      "width": 820,
+      "height": 1234,
+      "bytes": 273564,
+      "sha256": "14c961b9e417e71fb935b10681827a0de3edb7582fb1c5954bd89552499c5a02",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kartu kertas berpuncak lengkung dengan vinyet manor dan peony; kartu penutup"
+    },
+    "images/pm-cloud-left.webp": {
+      "width": 900,
+      "height": 475,
+      "bytes": 67350,
+      "sha256": "4300552a133e02517bc7ff3e1e2546c2d4cbeda8b4880ac02811f9fc42a219a2",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gumpalan awan kumulus besar; masuk dari kiri, dicerminkan untuk sisi kanan"
+    },
+    "images/pm-cloud-small.webp": {
+      "width": 700,
+      "height": 125,
+      "bytes": 20672,
+      "sha256": "1ee3656ee05470c9a3c88c4460f59932f6304c623f47016e71eefbdb1c870b62",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Awan tipis kecil yang melayang di langit"
+    },
+    "images/pm-delphinium.webp": {
+      "width": 460,
+      "height": 927,
+      "bytes": 153394,
+      "sha256": "2e6af02b8248ea84701145d2594f3a456425e20ecef4c78c71994dd752daf1f6",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Delphinium biru dan foxglove bertangkai tinggi yang bergoyang di kaki adegan"
+    },
+    "images/pm-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-bride.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-couple.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-3.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-4.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-5.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-6.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-7.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-8.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-groom.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-poster.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/pm-dove-flight.webp": {
+      "width": 2112,
+      "height": 330,
+      "bytes": 122802,
+      "sha256": "818e20bc48cee5600fd90f49727350da75d6e19e91c314f253fefc1f3013648a",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Delapan pose satu kepakan sayap merpati berjajar dalam strip (sel 264x330, mata selalu di titik yang sama); dijalankan CSS"
+    },
+    "images/pm-envelope.webp": {
+      "width": 800,
+      "height": 780,
+      "bytes": 129868,
+      "sha256": "333d4e7c24b416a40bd3eee215312af2beef581de75901061a846edbe2891d4c",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Amplop gading terbuka berisi peony untuk Tanda Kasih"
+    },
+    "images/pm-fence.webp": {
+      "width": 800,
+      "height": 552,
+      "bytes": 217562,
+      "sha256": "6aec26c922837e0dbb37270d803e5f4bef1f34e53be05ec46a46d0b50472ff34",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Satu panel pagar besi tempa di atas alas batu; mengapit gerbang di kiri dan kanan"
+    },
+    "images/pm-fountain-dry.webp": {
+      "width": 900,
+      "height": 591,
+      "bytes": 124108,
+      "sha256": "2392800942623a24c172d4992e5f50d0a6e42f1b3d45cf9a5de806ac459131a3",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Air mancur yang sama tanpa air jatuh; aliran, riak dan kilau airnya digambar bergerak oleh lib/breeze"
+    },
+    "images/pm-fountain.webp": {
+      "width": 900,
+      "height": 591,
+      "bytes": 163624,
+      "sha256": "b7a9aa694861a6b7698ae5f57508a4090745aaad206b2714b50649cd22c1429b",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Air mancur batu dikelilingi boxwood dan peony; adegan salam dan resepsi"
+    },
+    "images/pm-garden.webp": {
+      "width": 1400,
+      "height": 617,
+      "bytes": 363408,
+      "sha256": "697b73958bd973baa53284d6e78a4efe5063373eb8967db44b932da2099beac9",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Taman depan manor dengan jalan setapak batu dan pagar boxwood; tanah tempat semua aset berdiri"
+    },
+    "images/pm-garland.webp": {
+      "width": 900,
+      "height": 672,
+      "bytes": 132046,
+      "sha256": "96f456b7c98b1425502d071cbb8106ba3d6857b70703f773b9a91414958f1473",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian peony dan mawar krem yang menjuntai di sudut atas layar; dicerminkan untuk sudut kanan"
+    },
+    "images/pm-gate-leaf.webp": {
+      "width": 700,
+      "height": 1273,
+      "bytes": 382162,
+      "sha256": "416887eb4f8b0b215c837054378f8e1221e27de2d9c7ab4ae9fa9df0b19e441c",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Satu daun gerbang besi tempa berhias peony; dicerminkan untuk daun kanan, membuka di sampul dan menutup di penutup"
+    },
+    "images/pm-gate-pillar.webp": {
+      "width": 360,
+      "height": 890,
+      "bytes": 104588,
+      "sha256": "08ab32ea08767d1e46fd081705f11bbb029efe07c2abc18af12a708a5918b16a",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tiang gerbang batu gading dengan lentera besi; mengapit gerbang di sampul dan penutup"
+    },
+    "images/pm-heart.webp": {
+      "width": 300,
+      "height": 268,
+      "bytes": 18210,
+      "sha256": "84fcc0326ad79576b9ff6b8b8cc4d5004573f775474785a53582230f1b37e662",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Hati cat air merah muda penanda tanggal pernikahan di kalender"
+    },
+    "images/pm-manor.webp": {
+      "width": 1000,
+      "height": 1308,
+      "bytes": 429446,
+      "sha256": "c54a96dc9af8f463cd07e9105e336a9d200f472b1d7dc9bd8155002fedfaab5e",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Manor gading bergaya Prancis klasik dengan atap batu tulis; tujuan kamera di sampul, adegan salam dan penutup"
+    },
+    "images/pm-mist.webp": {
+      "width": 1600,
+      "height": 748,
+      "bytes": 176074,
+      "sha256": "56e093e9bf560568fca0061ce9b5aa73f4262b3c172961a532c7cd1833f89f5d",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kabut putih lembut; transisi antar adegan dan awan yang berarak di langit"
+    },
+    "images/pm-paper.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 5132,
+      "sha256": "35370086783dfdfda557ca60d5603a8dbac245f67c2cc043854c39db9997b54a",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tekstur kertas cat air gading (tile)"
+    },
+    "images/pm-park.webp": {
+      "width": 1000,
+      "height": 1166,
+      "bytes": 438016,
+      "sha256": "3039f38d441c212656b563bbd69652ee2fcbb4d0f1d5eba1bdf8e2bdab5b080a",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Taman berkabut dengan jalan setapak, bangku, lampu taman, jembatan dan gazebo; adegan lokasi acara"
+    },
+    "images/pm-peony-border.webp": {
+      "width": 1600,
+      "height": 582,
+      "bytes": 247476,
+      "sha256": "5b627b14e0a6bea2086fb01d1ca238daf40328ce4c357bbec2dfb15209202b03",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Deret peony merah muda dan krem; lapisan terdepan di kaki sampul, Simpan Tanggalnya dan penutup"
+    },
+    "images/pm-peony-cluster.webp": {
+      "width": 900,
+      "height": 891,
+      "bytes": 227958,
+      "sha256": "5afb9c9e0afee96699fa7c6942ea58d097db2e2c576fcfde6d34fd4f9266a9a5",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Buket sudut peony untuk kartu galeri, busana, susunan acara dan RSVP"
+    },
+    "images/pm-peony-stem.webp": {
+      "width": 620,
+      "height": 930,
+      "bytes": 168502,
+      "sha256": "a958d6a551b6adff7744176184083a550a32b444f82cbab53f210aff4149c38e",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Peony bertangkai tinggi yang bergoyang dari pangkalnya di kaki setiap adegan"
+    },
+    "images/pm-petal.webp": {
+      "width": 96,
+      "height": 93,
+      "bytes": 4322,
+      "sha256": "89b532657bd785951370cfabf8b1973593d9b160c8047615d3568a5236569a2c",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelopak peony merah muda untuk partikel jatuh bercahaya"
+    },
+    "images/pm-photo-frame.webp": {
+      "width": 800,
+      "height": 1194,
+      "bytes": 201862,
+      "sha256": "5257797a206a33adaa1acf1055199ca3ee8682a628d7dfef0c6524e4a0cf5145",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai jendela lengkung batu berlilit untaian peony untuk foto mempelai dan kisah cinta"
+    },
+    "images/pm-sky-clear.webp": {
+      "width": 1080,
+      "height": 1890,
+      "bytes": 31362,
+      "sha256": "35bddfa3922b485d164ba047974680d3e99fa7ee0748967c1336858d056513dc",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Langit cat air toska polos tanpa awan; latar semua halaman dan sampul, awan ditaruh terpisah di atasnya"
+    },
+    "images/pm-swan.webp": {
+      "width": 420,
+      "height": 261,
+      "bytes": 22232,
+      "sha256": "f47ef4a827bed6643b4b57c44e2a487a24e4e2a6ca5644950d2f3343dca7ff38",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Angsa putih berenang ke kiri, dipotong di garis air; meluncur di kolam taman"
+    },
+    "images/pm-tree.webp": {
+      "width": 700,
+      "height": 1041,
+      "bytes": 244084,
+      "sha256": "1b8032e76e4d8b4853cb1f6e98e0513e72c63e160b99cab3d96c28c39f26af47",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pohon linden cat air berbatang ramping; mengapit sampul, mempelai dan Simpan Tanggalnya"
+    },
+    "images/pm-treeline.webp": {
+      "width": 1400,
+      "height": 669,
+      "bytes": 382480,
+      "sha256": "9a46b47f886247a7c747451446c43d86ebd89e1128e14146f111e1890dedc706",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Barisan pohon taman berkabut; latar adegan resepsi"
+    },
+    "images/pm-veil-in.webp": {
+      "source": "Procedural mask painted by build-veil.mjs for Peony Manor",
+      "status": "rendered",
+      "licenseStatus": "contoh-owned",
+      "width": 900,
+      "height": 520,
+      "bytes": 22194,
+      "sha256": "5a18b52bdb5c26e7d22b56f25ac58c989f13dff57fc59229f812d478b7fba18d",
+      "purpose": "Topeng tepi cat air; membuka adegan baru dari kanan ke kiri"
+    },
+    "images/pm-veil-out.webp": {
+      "source": "Procedural mask painted by build-veil.mjs for Peony Manor",
+      "status": "rendered",
+      "licenseStatus": "contoh-owned",
+      "width": 900,
+      "height": 520,
+      "bytes": 22312,
+      "sha256": "9f0d83fc4451d209a7ce481e5de7ae3a31f128d9047a507c1227b007f1ce4482",
+      "purpose": "Pasangan pm-veil-in; melarutkan kata-kata adegan lama dari kanan ke kiri"
+    },
+    "images/pm-video-frame.webp": {
+      "width": 1100,
+      "height": 800,
+      "bytes": 136274,
+      "sha256": "b0709f461e4d3bceaa252f41d7db60e9c0d56cbe6170df5ca9cacbe8a075638e",
+      "source": "Original ImageGen illustration for Peony Manor (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai ukir gading dan emas berhias peony untuk film"
+    },
+    "opening.css": {
+      "bytes": 14043,
+      "source": "Written for Peony Manor",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Opening scene styles",
+      "sha256": "18cb5f11f2c3e6476c20b5cd1a6f57d164f985dbfc24c5468d584e83df779c3a"
+    },
+    "video/pm-pre-wedding.webm": {
+      "bytes": 6108450,
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media",
+      "sha256": "2cf8e4fc72b602003171464edf0c6694bb8923e06f97ebf15fa218b3bb27dce9"
+    }
+  }
+}

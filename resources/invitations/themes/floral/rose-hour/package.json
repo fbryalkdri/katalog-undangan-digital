@@ -1,0 +1,9 @@
+{
+  "name": "contoh-rose-hour",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs rose-hour",
+    "typecheck": "node typecheck.mjs"
+  }
+}

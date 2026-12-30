@@ -1,0 +1,9 @@
+{
+  "name": "contoh-wisteria-glasshouse",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs wisteria-glasshouse",
+    "typecheck": "node typecheck.mjs"
+  }
+}

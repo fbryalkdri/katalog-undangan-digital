@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "templateId": "balairung-seri",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Selamat Datang",
+    "text": "Dengan segala hormat, kami menjemput Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu di majelis pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Kehadiran dan doa Anda adalah kehormatan bagi kami sekeluarga.",
+    "source": "#IntanDanHafiz"
+  },
+  "couple": {
+    "bride": {
+      "name": "Intan",
+      "fullName": "Intan Maharani",
+      "parents": "Putri dari Bapak Rustam dan Ibu Zaleha",
+      "photo": "/assets/renderers/balairung-seri/images/bs-photo-bride.webp",
+      "instagram": "@intan.contoh"
+    },
+    "groom": {
+      "name": "Hafiz",
+      "fullName": "Hafiz Ramadhan",
+      "parents": "Putra dari Bapak Azhar dan Ibu Mariam",
+      "photo": "/assets/renderers/balairung-seri/images/bs-photo-groom.webp",
+      "instagram": "@hafiz.contoh"
+    },
+    "hashtag": "#IntanDanHafiz",
+    "quote": "Cahaya pelita di tepi serambi,\nbunga melati harum setaman,\nsudah lama berjanji di hati,\nkini bersanding di pelaminan."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "4 September 2027",
+      "time": "09:00 WIB",
+      "venue": "Balai Seri Contoh",
+      "address": "Pekanbaru. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "startISO": "2027-09-04T09:00:00+07:00",
+      "endISO": "2027-09-04T10:30:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "4 September 2027",
+      "time": "18:00 WIB",
+      "venue": "Balairung Utama Contoh",
+      "address": "Pekanbaru. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pekanbaru",
+      "startISO": "2027-09-04T18:00:00+07:00",
+      "endISO": "2027-09-04T21:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-09-04T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-couple.webp",
+      "alt": "Foto ilustratif pasangan berbusana Melayu di serambi"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-walk.webp",
+      "alt": "Foto ilustratif pasangan berjalan di serambi istana"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-laugh.webp",
+      "alt": "Foto ilustratif pasangan tertawa di taman kemboja"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-seated.webp",
+      "alt": "Foto ilustratif pasangan bersanding di pelaminan"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-window.webp",
+      "alt": "Foto ilustratif mempelai wanita di jendela ukir"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-hands.webp",
+      "alt": "Foto ilustratif tangan berinai dengan cincin emas"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-river.webp",
+      "alt": "Foto ilustratif pasangan di tepi sungai"
+    },
+    {
+      "src": "/assets/renderers/balairung-seri/images/bs-photo-cafe.webp",
+      "alt": "Foto ilustratif pasangan di kedai kopi"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/balairung-seri/audio/bs-malam-berinai.wav",
+    "file": "",
+    "title": "Malam Berinai",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Secawan Teh",
+      "year": "2021",
+      "description": "Kedai kopi penuh sore itu. Kami berbagi meja, lalu berbagi cerita sampai lampu dinyalakan.",
+      "image": "/assets/renderers/balairung-seri/images/bs-photo-cafe.webp"
+    },
+    {
+      "chapter": "Di Tepi Sungai",
+      "year": "2023",
+      "description": "Dermaga kecil menjadi tempat kami pulang setiap kali bertemu.",
+      "image": "/assets/renderers/balairung-seri/images/bs-photo-river.webp"
+    },
+    {
+      "chapter": "Merisik dan Meminang",
+      "year": "2026",
+      "description": "Sirih junjung diantar, dua keluarga duduk bersama, dan janji pun diikat.",
+      "image": "/assets/renderers/balairung-seri/images/bs-photo-hands.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Songket dan Kurung",
+    "description": "Kami akan senang melihat Anda hadir dalam warna-warna berikut.",
+    "colors": [
+      {
+        "hex": "#1D5A63",
+        "name": "Biru telaga"
+      },
+      {
+        "hex": "#8E1B2C",
+        "name": "Merah kesumba"
+      },
+      {
+        "hex": "#C9A35A",
+        "name": "Emas pudar"
+      },
+      {
+        "hex": "#EFE3CC",
+        "name": "Gading"
+      }
+    ],
+    "avoid": [
+      "Kuning diraja, warna kedua mempelai"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Arak-arakan mempelai pria"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Tepuk tepung tawar"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "18.00",
+        "title": "Penyambutan dengan kompang"
+      },
+      {
+        "time": "19.00",
+        "title": "Tari persembahan"
+      },
+      {
+        "time": "19.30",
+        "title": "Santap malam bersama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Rustam",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Azhar",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "lovestory",
+      "gallery",
+      "dresscode",
+      "rundown",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#0B1B1F",
+      "surface": "#11262B",
+      "surface2": "#1B363C",
+      "text": "#F3EADA",
+      "textMuted": "#C6B99F",
+      "textDim": "#A29780",
+      "accent": "#D2AC6B",
+      "gold": "#B08D54",
+      "goldLight": "#EBD6A8",
+      "goldDim": "#7A6038"
+    },
+    "typography": {
+      "displayFont": "IM Fell English",
+      "bodyFont": "Halant",
+      "scriptFont": "IM Fell English"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/balairung-seri/video/bs-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda untuk merayakan hari bahagia Intan dan Hafiz.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/balairung-seri/images/bs-photo-couple.webp",
+        "alt": "Foto ilustratif pasangan berbusana Melayu"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/balairung-seri/images/bs-photo-walk.webp",
+        "alt": "Foto ilustratif pasangan berjalan di serambi istana"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/balairung-seri/images/bs-photo-laugh.webp",
+        "alt": "Foto ilustratif pasangan tertawa di taman"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-08-21"
+}

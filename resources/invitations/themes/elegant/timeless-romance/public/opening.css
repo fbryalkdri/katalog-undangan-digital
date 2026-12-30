@@ -1,0 +1,54 @@
+/* Timeless Romance opening: the reference's dark "top cover" — the names in swash script over the couple in a carved
+   arch, one curtain, three candles trailing smoke. Opening slides the whole cover up (1.8s). */
+.contoh-opening[data-cover=timeless-romance]{--w-arch:16.6% 15.9% 19.0% 15.6%;--r-arch:900/1386;--tro-bg:#17130e;--tro-gold:#b8a274;--tro-ivory:#ece7dc;--tro-ease:cubic-bezier(.23,.56,.38,.78);background:var(--tro-bg)!important;color:var(--tro-ivory);overflow:hidden;opacity:1;transition:transform 1.8s var(--tro-ease),visibility 0s linear 1.8s}
+.contoh-opening[data-cover=timeless-romance]::before,.contoh-opening[data-cover=timeless-romance]::after{display:none!important}
+.contoh-opening[data-cover=timeless-romance][data-state=leaving]{transform:translate3d(0,-120%,0);opacity:1!important;pointer-events:none}
+.tro-scene{position:relative;z-index:1;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;width:100%;height:100%;min-height:100dvh;max-width:520px;margin:0 auto;padding:clamp(34px,7vh,72px) 22px clamp(24px,4vh,40px);box-sizing:border-box;text-align:center}
+.tro-backdrop{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:linear-gradient(135deg,transparent 33%,#000 66%);mask-image:linear-gradient(135deg,transparent 33%,#000 66%);-webkit-mask-size:300% 300%;mask-size:300% 300%;-webkit-mask-position:100% 100%;mask-position:100% 100%}
+.tro-drape{position:absolute;left:0;top:0;width:min(35vw,180px)}.tro-drape img{display:block;width:100%;height:auto}
+.tro-heading{display:grid;gap:8px;justify-items:center}
+.contoh-opening[data-cover=timeless-romance] .tro-label{display:inline-flex;align-items:center;gap:8px;margin:0;font:500 1.06rem/1.4 'Cormorant Garamond',serif;letter-spacing:0;text-transform:none;color:var(--tro-ivory)}
+.contoh-opening[data-cover=timeless-romance] .tro-heading h1{display:grid;margin:0;max-width:none;font:400 min(clamp(3.2rem,15.4vw,4.4rem),195vw/var(--word,1))/1.12 'Imperial Script','Great Vibes',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--tro-gold)!important}
+.tro-heading h1 span:last-child{padding-left:.9em}
+.tro-frame{position:relative;align-self:center;width:min(58vw,260px,calc((100dvh - 430px)*.64));aspect-ratio:var(--r-arch);margin:16px 0}
+.tro-photo{position:absolute;inset:var(--w-arch);overflow:hidden;-webkit-mask:url(images/hero-arch-mask.webp) 0 0/100% 100%;mask:url(images/hero-arch-mask.webp) 0 0/100% 100%;background:#2a221a}.tro-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.tro-arch{position:absolute;inset:0;width:100%;height:100%}
+.tro-candles{position:absolute;right:-27%;bottom:-1%;width:54%;z-index:1}.tro-candles>img{display:block;width:100%;height:auto}
+.tro-flame{position:absolute;width:20%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#FFDf9a88 0,#FFC46426 40%,transparent 70%);mix-blend-mode:screen}
+.tro-flame-1{left:32%;top:4%}.tro-flame-2{left:14%;top:21%}.tro-flame-3{left:45%;top:39%}
+.tro-smoke{position:absolute;left:28%;top:-34%;width:12%;height:36%;pointer-events:none}.tro-smoke i{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e8e2d688,transparent 68%);filter:blur(6px);opacity:0}
+.tro-rose{position:absolute;left:-23%;bottom:-9%;width:47%}.tro-rose img{display:block;width:100%;height:auto}
+.tro-details{display:grid;gap:10px;justify-items:center;position:relative;z-index:2}
+.tro-guest{display:grid;gap:2px;margin:0;font:500 1.06rem/1.4 'Cormorant Garamond',serif;color:var(--tro-ivory)}.tro-guest small{font:500 1rem/1.4 'Cormorant Garamond',serif;color:#cfc4ac}.tro-guest strong{font-weight:600;font-size:1.25rem}
+.tro-date{font:500 1rem/1.4 'Cormorant Garamond',serif;color:#cfc4ac}
+.tro-button{min-height:44px;padding:10px 30px;border:0;border-radius:999px;background:#a29166;color:#17130e;font:600 1.08rem/1 'Cormorant Garamond',serif;cursor:pointer;transition:transform .3s ease,filter .3s ease,opacity .3s}
+.tro-button:disabled{opacity:.6;cursor:progress}.tro-button:not(:disabled):hover{filter:brightness(1.08);transform:translateY(-1px)}.tro-button:focus-visible{outline:2px solid var(--tro-ivory);outline-offset:4px}
+.tro-demo{margin:0;font:500 .9rem/1.4 'Cormorant Garamond',serif;color:#a99c80}
+.tro-scene[data-has-photo=false] .tro-frame{width:min(56vw,230px)}
+
+/* Arrival: the AOS choreography of the reference top cover, compressed for a phone. */
+@keyframes tro-fade-up{from{opacity:0;transform:translate3d(0,60px,0)}to{opacity:1;transform:none}}
+@keyframes tro-zoom-out{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
+@keyframes tro-zoom-in-up{from{opacity:0;transform:translate3d(0,100px,0) scale(.6)}to{opacity:1;transform:none}}
+@keyframes tro-zoom-in{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes tro-reveal{from{-webkit-mask-position:0 0;mask-position:0 0}to{-webkit-mask-position:100% 100%;mask-position:100% 100%}}
+@keyframes tro-flicker{0%,100%{transform:scale(1);opacity:1}30%{transform:scale(.86);opacity:.75}55%{transform:scale(1.08);opacity:.95}80%{transform:scale(.94);opacity:.8}}
+@keyframes tro-smoke{0%{opacity:0;transform:translate(0) scale(.4)}8%{opacity:.58}25%{opacity:.5;transform:translate(-8px,-60px) scale(1.5)}55%{opacity:.25;transform:translate(-26px,-150px) scale(2.4)}80%{opacity:.1}to{opacity:0;transform:translate(-30px,-260px) scale(3.5)}}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-backdrop{animation:tro-reveal 4.5s cubic-bezier(.25,.6,.3,1) both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-label{animation:tro-fade-up 1000ms ease 100ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-heading h1{animation:tro-fade-up 1200ms ease 700ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-frame{animation:tro-zoom-out 2000ms ease both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-candles{animation:tro-zoom-in 3000ms ease 1200ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-rose{animation:tro-zoom-in-up 3000ms ease 2000ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-drape{animation:tro-zoom-out 3000ms ease 600ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-details{animation:tro-fade-up 1200ms ease 1900ms both}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame{animation:tro-flicker 1.6s ease-in-out infinite}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame-2{animation-duration:1.9s;animation-delay:-.6s}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-flame-3{animation-duration:1.4s;animation-delay:-.3s}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i{animation:tro-smoke 7s ease-out infinite}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i:nth-child(2){animation-delay:2.3s}
+.contoh-opening[data-cover=timeless-romance]:not([data-opening-motion=reduced]) .tro-smoke i:nth-child(3){animation-delay:4.6s}
+.contoh-opening[data-cover=timeless-romance][data-opening-motion=reduced]{transition:opacity .2s ease}
+.contoh-opening[data-cover=timeless-romance][data-opening-motion=reduced][data-state=leaving]{transform:none;opacity:0!important}
+@media (prefers-reduced-motion:reduce){.contoh-opening[data-cover=timeless-romance] *{animation:none!important}.contoh-opening[data-cover=timeless-romance]{transition:opacity .2s}.contoh-opening[data-cover=timeless-romance][data-state=leaving]{transform:none;opacity:0!important}.tro-backdrop{-webkit-mask:none;mask:none}}
+

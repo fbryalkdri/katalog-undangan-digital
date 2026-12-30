@@ -1,0 +1,467 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+/*
+ * Wisteria Glasshouse — a spring garden seen from a white glass conservatory. The cover is a slow dolly
+ * back from the fountain, through a stone arch and into the glasshouse, which then dresses itself with
+ * silk drapes, a curtain of wisteria and a border of hydrangeas and roses (see CoverSection). Later pages
+ * are ivory paper over the same painted conservatory, washed pale.
+ * Ink is soft olive (#6E7447), labels are spaced capitals, names are a formal script (Imperial Script).
+ * Accents come from the flowers: wisteria lilac, blush rose, hydrangea blue.
+ * Motion: eased, camera-like moves; ornaments are unveiled solid after the copy; wisteria and stems sway
+ * in a light breeze; petals drift while the page is near the screen.
+ */
+:root{--bg:#F4F0EA;--surface:#FDFBF7;--surface2:#ECE6EE;--text:#4A4536;--textMuted:#76705E;--textDim:#A09885;--accent:#6E7447;--gold:#C9B07A;--goldLight:#E8DCC0;--goldDim:#8F7B4B;--font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Cormorant Garamond',Georgia,serif;--font-script:'Imperial Script','Snell Roundhand',cursive}
+*{box-sizing:border-box}
+html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}
+body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}
+button,a,input,textarea,select{touch-action:manipulation}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.5}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol{margin:0}
+h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.wg-master{--ink:var(--accent);--sage:#8D946A;--blush:#C98896;--lilac:#9C88C4;--hydrangea:#8FA8D2;--pearl:#ECE6EE;--paper:#FDFBF7;--wg-ease:cubic-bezier(.45,0,.25,1);position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:500 18px/1.6 var(--font-body)}
+.wg-master .contoh-slideshow{position:relative;z-index:1;height:100%;width:100%}
+.wg-master [data-scroll-reader]{scrollbar-width:none;background:transparent}
+.wg-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.wg-master [data-continuous-sections] .master-slide{min-height:0}
+.wg-master .master-slide{overflow:clip;background:transparent}
+@media (min-width:700px){.wg-master .master-slide{max-width:600px;margin-inline:auto}}
+
+/* ——— The conservatory over its garden: still behind every page, washed pale so copy stays legible ——— */
+.wg-backdrop{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:var(--bg)}
+.wg-backdrop img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.wg-backdrop img+img{object-position:50% 100%}
+.wg-backdrop::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 50% at 50% 46%,#FDFBF7D9,#FDFBF780 72%,#F4F0EA59),linear-gradient(#F4F0EA4D,#F4F0EA80)}
+
+/* ——— Type ——— */
+.wg-sec{position:relative;padding:76px 24px;text-align:center;isolation:isolate;overflow:clip}
+.wg-script{font:400 clamp(44px,12.5cqw,56px)/1.12 var(--font-script);color:var(--ink);overflow-wrap:anywhere;text-wrap:balance;padding-inline:.12em;text-shadow:0 0 18px #FDFBF7}
+.wg-caps{font:500 13px/1.6 var(--font-display);letter-spacing:.24em;text-transform:uppercase;color:var(--textMuted)}
+.wg-eyebrow{font:500 15px/1.6 var(--font-body);letter-spacing:.06em;color:var(--text)}
+.wg-lede{max-width:320px;margin:8px auto 24px;color:var(--text);text-shadow:0 0 12px #FDFBF7}
+.wg-prose{max-width:320px;margin-inline:auto;color:var(--text);text-wrap:pretty}
+.wg-note{font-size:16px;line-height:1.55;color:var(--textMuted);margin-bottom:12px}
+.wg-art{position:absolute;display:block;pointer-events:none}
+.wg-art>img,.wg-art>i>img{display:block;width:100%;height:auto}
+.wg-sway>img{transform-origin:var(--wg-origin,50% 100%)}
+.wg-art[data-mirror]>img{scale:-1 1;translate:var(--wg-flip,0) 0}
+.wg-amp{display:block;font-size:.62em;line-height:.9;color:var(--ink)}
+.wg-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 26px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--accent-ink,#FDFBF7);font:600 16px/1 var(--font-body);letter-spacing:.08em;text-decoration:none;box-shadow:0 10px 20px -14px #4A4536;transition:filter .3s,translate .3s}
+.wg-button:not(:disabled):hover{filter:brightness(1.12);translate:0 -1px}
+.wg-button-quiet{background:#FDFBF7E6;color:var(--ink)}
+.wg-button-wide{width:100%}
+.wg-text-button{background:none;border:0;color:var(--ink);text-decoration:underline;min-height:44px}
+.wg-copy{min-height:44px;padding:8px 4px;border:0;border-bottom:1px solid currentColor;background:none;color:var(--ink);font-weight:600;letter-spacing:.06em}
+.wg-feedback{display:block;min-height:1.4em;margin-top:6px;font-size:16px;color:var(--ink)}
+.wg-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.wg-hashtag{font:500 17px/1.5 var(--font-body);letter-spacing:.06em;color:var(--textMuted)}
+.wg-icon{width:46px;height:46px}
+
+/* ——— Paper: an ivory sheet with a double hairline and pearl corners ——— */
+.wg-paper{position:relative;max-width:350px;margin:0 auto;padding:34px 24px 30px;border-radius:6px;background:linear-gradient(160deg,#FFFEFBE0,#F8F4EEE0),var(--wg-paper-tile,none) 0 0/256px,#FDFBF7;box-shadow:0 1px 0 #FFFFFF inset,0 22px 40px -28px #4A4536,0 2px 6px -3px #4A453640}
+.wg-paper::before{content:"";position:absolute;inset:9px;border:1px solid #D3C6AE;border-radius:3px;pointer-events:none;box-shadow:inset 0 0 0 3px #FDFBF7,inset 0 0 0 4px #E4DAEA}
+.wg-paper::after{content:"";position:absolute;inset:4px;pointer-events:none;background:radial-gradient(circle at 9px 9px,#E7DCC6 0 3.5px,#0000 4px) top left/50% 50% no-repeat,radial-gradient(circle at calc(100% - 9px) 9px,#E7DCC6 0 3.5px,#0000 4px) top right/50% 50% no-repeat,radial-gradient(circle at 9px calc(100% - 9px),#E7DCC6 0 3.5px,#0000 4px) bottom left/50% 50% no-repeat,radial-gradient(circle at calc(100% - 9px) calc(100% - 9px),#E7DCC6 0 3.5px,#0000 4px) bottom right/50% 50% no-repeat}
+
+/* ——— Arched portrait: the photo clipped to the window's arch, the painted frame and its garland over it ——— */
+.wg-arch-portrait{position:relative;width:min(70%,270px);margin:0 auto;aspect-ratio:720/1064}
+.wg-arch-window{position:absolute;inset:var(--wg-window,12.4% 15.6% 6.2% 12.6%);border-radius:50% 50% 0 0/24% 24% 0 0;overflow:hidden;background:var(--surface2)}
+.wg-arch-window img{display:block;width:100%;height:100%;object-fit:cover}
+.wg-arch-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wg-photo-fallback{display:grid;place-items:center;width:100%;height:100%;font:400 72px/1 var(--font-script);color:var(--ink);background:radial-gradient(#FDFBF7,#E6DEEA)}
+
+/* ═════════ Cover: a slow dolly back from the garden into the conservatory ═════════
+   Three full-bleed paintings share one vanishing point (50% 46%): the garden, the stone arch and the
+   glass conservatory. The camera is each layer's own scale, so the nearer frames travel further than the
+   garden behind them. The arch and conservatory start scaled up until their openings fill the screen. */
+@property --wg-r{syntax:'<percentage>';inherits:false;initial-value:100%}
+.wg-cover{--wg-glide:cubic-bezier(.22,1,.36,1);--wg-sine:cubic-bezier(.37,0,.63,1);--wg-open:cubic-bezier(.33,0,.18,1);position:relative;height:100dvh;min-height:560px;overflow:hidden;background:var(--bg);color:var(--text)}
+.wg-stage{position:absolute;inset:0;overflow:hidden}
+.wg-layer{position:absolute!important;inset:0;transform-origin:50% 46%;will-change:transform}
+.wg-layer>img{width:100%!important;height:100%!important;object-fit:cover}
+.wg-layer-garden{z-index:0;scale:1.18}
+.wg-layer-garden>img{object-position:50% 60%}
+.wg-layer-arch{z-index:1;scale:3.2;opacity:0}
+.wg-layer-hall{z-index:2;scale:4;opacity:0}
+.wg-layer-arch>img,.wg-layer-hall>img{object-position:50% 100%}
+.wg-composition{position:absolute;left:50%;top:50%;z-index:3;width:min(100%,calc(100dvh*702/1300),520px);aspect-ratio:702/1300;translate:-50% -50%;container-type:inline-size}
+.wg-composition>*{position:absolute}
+.wg-layer-bed{left:-8%;bottom:-3%;width:116%;z-index:4;opacity:0}
+.wg-layer-drapes{left:-4%;top:-1%;width:108%;z-index:5;opacity:0}
+.wg-layer-wisteria{top:-3%;opacity:0}
+.wg-layer-wisteria-back{left:-12%;width:124%;z-index:6}
+.wg-layer-wisteria-front{left:-4%;width:112%;top:-5%;z-index:7}
+.wg-stage-urn{bottom:15%;width:33%;opacity:0}
+.wg-stage-urn-left{left:-7%}
+.wg-stage-urn-right{right:-7%}
+.wg-stage-butterfly{z-index:8;width:14%;opacity:0}
+.wg-stage-butterfly-one{left:14%;top:27%}
+.wg-stage-butterfly-two{right:10%;top:55%;width:11%}
+
+/* The invitation lines over the garden: the first frame, matched by the opening scene. */
+/* The first frame's pane: frosted glass with an arched top, a cream-gold and a lilac hairline inside the same
+   curve. Geometry is mirrored exactly by .wgo-pane in public/opening.css (all sizes in cqw of the composition). */
+.wg-stage-copy{top:11%;left:8%;right:8%;bottom:9.5%;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18cqw 7cqw 22cqw;text-align:center;border-radius:50% 50% 2cqw 2cqw/38cqw 38cqw 2cqw 2cqw;background:linear-gradient(#FDFBF7EB,#FDFBF7DB);-webkit-backdrop-filter:blur(4px) saturate(1.05);backdrop-filter:blur(4px) saturate(1.05);box-shadow:0 0 0 1px #FFFFFFB3 inset,0 4cqw 9cqw -5cqw #4A453680}
+.wg-stage-copy::before,.wg-stage-copy::after{content:"";position:absolute;pointer-events:none}
+.wg-stage-copy::before{inset:2.2cqw;border:1px solid #CDBF9F;border-radius:50% 50% 1cqw 1cqw/36cqw 36cqw 1cqw 1cqw}
+.wg-stage-copy::after{inset:3.3cqw;border:1px solid #D7CBE6;border-radius:50% 50% .6cqw .6cqw/35cqw 35cqw .6cqw .6cqw}
+.wg-stage-copy>*{position:relative;z-index:1}
+.wg-pane-sprig{position:absolute!important;top:7cqw;width:21cqw;z-index:2!important}
+.wg-pane-sprig-left{left:-8cqw}
+.wg-pane-sprig-right{right:-8cqw}
+.wg-pane-butterfly{position:absolute!important;left:50%;top:7.5cqw;width:9cqw;translate:-50% 0;rotate:-8deg}
+.wg-stage-copy .wg-caps{margin:0;font:600 3.1cqw/1.5 var(--font-display);letter-spacing:.22em;text-transform:uppercase;color:#6B6650}
+.wg-stage-copy .wg-caps-large{margin-top:.6cqw;font-size:6.4cqw;font-weight:500;letter-spacing:.16em;line-height:1.15;color:var(--accent)}
+.wg-pane-flourish{display:flex;align-items:center;gap:2.4cqw;margin:3.2cqw 0;color:#9C88C4}
+.wg-pane-flourish::before,.wg-pane-flourish::after{content:"";width:15cqw;height:1px;background:linear-gradient(90deg,#9C88C400,#9C88C4)}
+.wg-pane-flourish::after{background:linear-gradient(90deg,#9C88C4,#9C88C400)}
+.wg-pane-flourish i{width:1.7cqw;height:1.7cqw;rotate:45deg;border:1px solid currentColor;box-shadow:-2.6cqw 2.6cqw 0 -.6cqw #D9A3AE,2.6cqw -2.6cqw 0 -.6cqw #D9A3AE}
+.wg-stage-names{display:grid;margin:0;padding:0 .1em;font:400 16cqw/.98 var(--font-script);color:var(--accent);text-shadow:none}
+.wg-stage-names span:first-child{translate:-7% 0}
+.wg-stage-names span:last-child{translate:7% 0}
+.wg-stage-names .wg-amp{font-size:.5em;line-height:1.1;color:#9C88C4}
+.wg-pane-date{margin:0;font:700 3.6cqw/1.4 var(--font-display);letter-spacing:.24em;text-transform:uppercase;color:#6B6650}
+.wg-pane-guest{display:grid;gap:.6cqw;margin:4.4cqw 0 0;font:700 5cqw/1.25 var(--font-display);color:var(--accent);overflow-wrap:anywhere}
+.wg-pane-guest small{font:600 2.9cqw/1.4 var(--font-display);letter-spacing:.22em;text-transform:uppercase;color:#76705E}
+.wg-pane-cluster{position:absolute!important;left:-7cqw;right:-7cqw;bottom:-13cqw;width:auto!important;z-index:2!important}
+.wg-pane-cluster>img{filter:drop-shadow(0 2cqw 2.4cqw #4A453633)}
+
+/* The title inside the conservatory doorway: caption, names letter by letter, date. */
+.wg-stage-title{top:29%;left:7%;right:7%;z-index:2;display:grid;justify-items:center;gap:1cqw;text-align:center;opacity:0}
+.wg-stage-title::before{content:"";position:absolute;inset:-14% -10% -12%;z-index:-1;background:radial-gradient(closest-side,#FDFBF7E6,#FDFBF7B3 55%,#FDFBF700);opacity:0}
+.wg-cover[data-wg-play=play] .wg-stage-title::before{animation:wg-solid 1.4s var(--wg-sine) 5.8s both}
+.wg-cover[data-wg-play=done] .wg-stage-title::before{opacity:1}
+.wg-stage-caption{font:500 5.2cqw/1.3 var(--font-display);letter-spacing:.04em;color:#6B6650;text-shadow:0 0 2.4cqw #FDFBF7,0 0 .8cqw #FDFBF7}
+.wg-stage-couple{display:grid;justify-items:center;margin-top:1.4cqw;font-size:15.5cqw;line-height:1.02;color:var(--accent);text-shadow:0 0 3cqw #FDFBF7,0 0 1.2cqw #FDFBF7;padding:0}
+.wg-stage-couple .wg-amp{font-size:.5em;line-height:1}
+.wg-letters{display:block;white-space:nowrap}
+.wg-letter{display:inline-block}
+.wg-stage-date{margin-top:2.6cqw;font:700 3.8cqw/1.4 var(--font-display);letter-spacing:.22em;text-transform:uppercase;color:#6B6650;text-shadow:0 0 2cqw #FDFBF7}
+
+.wg-scroll-cue{position:absolute;left:50%;bottom:max(18px,env(safe-area-inset-bottom));z-index:9;translate:-50% 0;display:grid;justify-items:center;gap:6px;font:600 12px/1 var(--font-display);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);opacity:0;transition:opacity .8s}
+.wg-scroll-cue span{width:1px;height:26px;background:linear-gradient(var(--accent),#6E744700)}
+
+/* The calendar printed on the arched garden card (sizes follow the card, a size container). */
+.wg-calendar{display:grid;align-content:center;justify-items:center;color:#5E6440;font-family:var(--font-display)}
+.wg-calendar-month{font:400 8.6cqw/1 var(--font-script)}
+.wg-calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:0 1.2cqw;width:100%;margin:1cqw 0 .6cqw;padding:0;list-style:none;font:600 3.4cqw/1.22 var(--font-display);text-align:center;font-variant-numeric:lining-nums tabular-nums}
+.wg-calendar-weekday{font-style:italic;font-size:3cqw;color:#8A7366}
+.wg-calendar-grid li{position:relative}
+.wg-calendar-grid li[data-selected]{font-weight:700}
+.wg-calendar-heart{position:absolute;left:50%;top:50%;width:190%;translate:-50% -54%;overflow:visible;fill:none;stroke:#B98271;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.wg-calendar-stamp{padding-top:.6cqw;border-top:1px solid #B9A28F;font:600 3.2cqw/1.3 var(--font-display);letter-spacing:.1em;font-variant-numeric:lining-nums}
+
+
+.wg-scroll-cue{position:absolute;left:50%;bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:grid;justify-items:center;gap:6px;translate:-50% 0;font:600 12px/1 var(--font-body);letter-spacing:.3em;text-transform:uppercase;color:#5E6440;opacity:0;transition:opacity .8s}
+.wg-scroll-cue span{width:1px;height:26px;background:linear-gradient(#5E6440,#5E644000)}
+
+
+/* Final frame (reduced motion, "no animation", and the end of the film). */
+.wg-cover[data-wg-play=done] .wg-stage-copy{opacity:0;visibility:hidden}
+.wg-cover[data-wg-play=done] :is(.wg-layer-garden,.wg-layer-arch,.wg-layer-hall){scale:1;opacity:1}
+.wg-cover[data-wg-play=done] :is(.wg-layer-bed,.wg-layer-drapes,.wg-layer-wisteria,.wg-stage-urn,.wg-stage-butterfly,.wg-stage-title){opacity:1}
+.wg-cover[data-wg-play=done] .wg-scroll-cue{opacity:1}
+
+/* The film. Delays mirror STAGE_TIMELINE in CoverSection. Paintings never cross-fade as see-through ghosts:
+   each is unveiled solid by a soft mask edge (--wg-r sweeps from -22% to 100%) in its own direction —
+   drapes and wisteria unroll downwards, the flower border and urns grow up from the floor. */
+.wg-cover[data-wg-play=play] :is(.wg-layer-drapes,.wg-layer-wisteria){-webkit-mask-image:linear-gradient(180deg,#000 var(--wg-r),#0000 calc(var(--wg-r) + 20%));mask-image:linear-gradient(180deg,#000 var(--wg-r),#0000 calc(var(--wg-r) + 20%))}
+.wg-cover[data-wg-play=play] .wg-layer-bed{-webkit-mask-image:linear-gradient(0deg,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%));mask-image:linear-gradient(0deg,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%))}
+.wg-cover[data-wg-play=play] .wg-stage-urn{-webkit-mask-image:radial-gradient(ellipse 140% 120% at 50% 100%,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%));mask-image:radial-gradient(ellipse 140% 120% at 50% 100%,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%))}
+/* The opening scene's own pane fades over this one, so the stage clears its copy at once (no double image). */
+.wg-cover[data-wg-play=play] .wg-stage-copy{opacity:0;visibility:hidden}
+.wg-cover[data-wg-play=play] .wg-layer-garden{animation:wg-dolly-garden 4.8s var(--wg-sine) both}
+.wg-cover[data-wg-play=play] .wg-layer-arch{animation:wg-dolly-arch 3.2s cubic-bezier(.4,0,.2,1) .4s both}
+.wg-cover[data-wg-play=play] .wg-layer-hall{animation:wg-dolly-hall 3.2s cubic-bezier(.4,0,.2,1) 1.6s both}
+.wg-cover[data-wg-play=play] .wg-layer-drapes{animation:wg-unveil 1.6s var(--wg-open) 3.8s both,wg-solid .3s linear 3.8s both,wg-drop 1.6s var(--wg-glide) 3.8s both}
+.wg-cover[data-wg-play=play] .wg-layer-wisteria-back{animation:wg-unveil 2s var(--wg-open) 4.1s both,wg-solid .3s linear 4.1s both,wg-drop 2s var(--wg-glide) 4.1s both}
+.wg-cover[data-wg-play=play] .wg-layer-wisteria-front{animation:wg-unveil 2s var(--wg-open) 4.5s both,wg-solid .3s linear 4.5s both,wg-drop 2s var(--wg-glide) 4.5s both}
+.wg-cover[data-wg-play=play] .wg-layer-bed{animation:wg-unveil 1.8s var(--wg-open) 4.3s both,wg-solid .3s linear 4.3s both,wg-rise 1.8s var(--wg-glide) 4.3s both}
+.wg-cover[data-wg-play=play] .wg-stage-urn-left{animation:wg-unveil 1.7s var(--wg-open) 4.6s both,wg-solid .3s linear 4.6s both,wg-lift 1.7s var(--wg-glide) 4.6s both}
+.wg-cover[data-wg-play=play] .wg-stage-urn-right{animation:wg-unveil 1.7s var(--wg-open) 4.8s both,wg-solid .3s linear 4.8s both,wg-lift 1.7s var(--wg-glide) 4.8s both}
+.wg-cover[data-wg-play=play] .wg-stage-butterfly-one{animation:wg-fly-x 3.6s cubic-bezier(.3,.15,.25,1) 5s both,wg-fly-y 3.6s linear 5s both}
+.wg-cover[data-wg-play=play] .wg-stage-butterfly-two{animation:wg-fly-x2 3.4s cubic-bezier(.3,.15,.25,1) 5.7s both,wg-fly-y 3.4s linear 5.7s both}
+.wg-cover[data-wg-play=play] .wg-stage-title{opacity:1}
+.wg-cover[data-wg-play=play] .wg-stage-caption{animation:wg-letter 1.2s var(--wg-glide) 6s both}
+.wg-cover[data-wg-play=play] .wg-letter{animation:wg-letter 1.3s var(--wg-glide) var(--at) both}
+.wg-cover[data-wg-play=play] .wg-stage-date{animation:wg-letter 1.2s var(--wg-glide) 9s both}
+
+@keyframes wg-dolly-garden{from{scale:1.18}to{scale:1}}
+@keyframes wg-dolly-arch{0%{scale:3.2;opacity:0}12%{opacity:1}100%{scale:1;opacity:1}}
+@keyframes wg-dolly-hall{0%{scale:4;opacity:0}12%{opacity:1}100%{scale:1;opacity:1}}
+@keyframes wg-unveil{from{--wg-r:-22%}to{--wg-r:100%}}
+@keyframes wg-solid{from{opacity:0}to{opacity:1}}
+@keyframes wg-drop{from{translate:0 -10%}to{translate:0 0}}
+@keyframes wg-rise{from{translate:0 14%}to{translate:0 0}}
+@keyframes wg-lift{from{translate:0 4%;scale:.96}to{translate:0 0;scale:1}}
+/* Each glyph sharpens out of its own soft blur as it settles; no bounce. */
+@keyframes wg-letter{from{opacity:0;filter:blur(1.6cqw);translate:0 .12em;scale:1.06}60%{filter:blur(0)}to{opacity:1;filter:blur(0);translate:0 0;scale:1}}
+/* Butterfly flights: x eases along one long curve while y rises and dips on its own sine beats. */
+@keyframes wg-fly-x{from{translate:-520% 0}to{translate:0 0}}
+@keyframes wg-fly-x2{from{translate:560% 0}to{translate:0 0}}
+@keyframes wg-fly-y{
+  0%{opacity:0;transform:translateY(320%) rotate(-14deg);animation-timing-function:cubic-bezier(.37,0,.63,1)}
+  14%{opacity:1}
+  42%{transform:translateY(-90%) rotate(8deg);animation-timing-function:cubic-bezier(.37,0,.63,1)}
+  70%{transform:translateY(60%) rotate(-6deg);animation-timing-function:cubic-bezier(.37,0,.63,1)}
+  100%{opacity:1;transform:translateY(0) rotate(0deg)}
+}
+
+/* ——— Headings: a script title framed by two wisteria sprays hanging from the top corners ——— */
+.wg-wisteria-head{position:relative;width:min(100%,380px);margin:-40px auto 6px;padding:118px 18% 0;z-index:2}
+.wg-wisteria-head .wg-script{position:relative;text-wrap:balance}
+.wg-head-sprig{top:0;width:24%;z-index:-1}
+.wg-head-sprig-left{left:2%}
+.wg-head-sprig-right{right:2%}
+/* ——— A few words: an arched paper window under a wisteria canopy, hydrangeas at its sill ———
+   The panel's top follows the conservatory's arches (a half-ellipse over the full width); a double hairline
+   (cream-gold, then lilac) runs inside the same curve. Sprigs hang from both shoulders, a butterfly rests at
+   the crown, and the canopy behind is cut off by a soft fade so it never meets the copy. */
+.wg-greeting{display:flex;flex-direction:column;justify-content:center;min-height:min(100dvh,920px);padding-top:96px;padding-bottom:56px}
+.wg-greeting-canopy{left:-14%;top:-18px;width:128%;z-index:-1;-webkit-mask-image:linear-gradient(#000 55%,#0000);mask-image:linear-gradient(#000 55%,#0000)}
+.wg-greeting-arch{position:relative;width:min(100%,340px);margin:0 auto;padding:92px 30px 70px;border-radius:50% 50% 8px 8px/150px 150px 8px 8px;background:radial-gradient(120% 70% at 50% 0%,#FFFFFF,#FFFFFF00 70%),var(--wg-paper-tile,none) 0 0/256px,#FDFBF7;box-shadow:0 1px 0 #FFFFFF inset,0 30px 50px -32px #4A4536,0 3px 10px -6px #4A453659}
+.wg-greeting-arch::before,.wg-greeting-arch::after{content:"";position:absolute;pointer-events:none;border-radius:50% 50% 3px 3px/141px 141px 3px 3px}
+.wg-greeting-arch::before{inset:9px;border:1px solid #D3C6AE}
+.wg-greeting-arch::after{inset:13px;border:1px solid #DCD2E8;border-radius:50% 50% 2px 2px/137px 137px 2px 2px}
+.wg-greeting-arch .wg-script{position:relative;z-index:1;font-size:clamp(40px,12cqw,46px);line-height:1.08}
+.wg-greeting-butterfly{left:50%;top:34px;width:38px;translate:-50% 0;z-index:2}
+.wg-flourish{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;margin:10px auto 18px;color:var(--lilac)}
+.wg-flourish::before,.wg-flourish::after{content:"";width:62px;height:1px;background:linear-gradient(90deg,#9C88C400,#9C88C4)}
+.wg-flourish::after{background:linear-gradient(90deg,#9C88C4,#9C88C400)}
+.wg-flourish i{width:7px;height:7px;rotate:45deg;border:1px solid currentColor;box-shadow:-11px 11px 0 -2.5px var(--blush),11px -11px 0 -2.5px var(--blush)}
+.wg-greeting .wg-prose{position:relative;z-index:1;max-width:270px;font-size:17px;line-height:1.7}
+.wg-greeting-quote{position:relative;z-index:1;max-width:260px;margin:24px auto 0;padding-top:30px;font-style:italic;font-size:17px;line-height:1.6;color:var(--ink);text-wrap:balance}
+.wg-greeting-quote::before{content:"\201C";position:absolute;left:50%;top:-8px;translate:-50% 0;font:400 56px/1 var(--font-display);color:var(--lilac);opacity:.75}
+.wg-greeting-quote p{margin:0}
+.wg-greeting-sprig{top:30px;width:25%;z-index:2}
+.wg-greeting-sprig-left{left:-11%}
+.wg-greeting-sprig-right{right:-11%}
+.wg-greeting-cluster{position:relative!important;display:block;width:min(100%,360px);margin:-58px auto 0;z-index:3}
+.wg-greeting-cluster>img{filter:drop-shadow(0 10px 12px #4A453626)}
+
+/* ——— Couple ——— */
+.wg-couple header{margin-bottom:12px}
+.wg-person{position:relative;margin-top:34px}
+.wg-person-stage{position:relative;width:min(72%,280px);margin:0 auto 14px}
+.wg-person-stage .wg-arch-portrait{width:100%}
+.wg-person-cluster{bottom:-6%;width:74%;z-index:2}
+.wg-person-start .wg-person-cluster{left:-34%}
+.wg-person-end .wg-person-cluster{right:-34%}
+.wg-person-butterfly{top:6%;width:44px;z-index:3}
+.wg-person-start .wg-person-butterfly{right:-10%}
+.wg-person-end .wg-person-butterfly{left:-10%}
+.wg-person-name{font-size:clamp(42px,12cqw,52px)}
+.wg-parents{display:grid;justify-items:center;gap:8px;max-width:300px;margin:6px auto 0}
+.wg-ig{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor}
+.wg-ig svg{width:18px}
+
+/* ——— Save the date: the calendar on an arched garden card and a light countdown ——— */
+.wg-plaque{position:relative;width:min(100%,380px);margin:14px auto 0;container-type:inline-size}
+.wg-plaque-art{position:relative!important}
+.wg-plaque .wg-calendar{position:absolute;inset:var(--wg-card-text,37% 11% 9%)}
+.wg-countdown{display:flex;justify-content:center;align-items:flex-start;margin:22px auto 24px;font-family:var(--font-display)}
+.wg-countdown div{display:grid;justify-items:center;min-width:64px}
+.wg-countdown div+div::before{content:":";position:absolute;translate:-34px 2px;font:300 40px/1 var(--font-display);color:var(--textDim)}
+.wg-countdown div{position:relative}
+.wg-countdown dd{font:300 46px/1 var(--font-display);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.wg-countdown div[data-unit="3"] dd,.wg-countdown div[data-unit="3"] dt{color:var(--blush)}
+.wg-countdown dt{margin-top:6px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--textMuted)}
+.wg-savedate-butterfly{top:12%;right:6%;width:48px}
+
+/* ——— Agenda ——— */
+.wg-date-band{margin-top:4px}
+.wg-weekday{color:var(--ink)}
+.wg-date-row time{display:flex;justify-content:center;align-items:center;margin-top:4px;color:var(--ink);font-size:18px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.wg-date-row span{padding:4px 18px}
+.wg-date-row span+span{border-left:1px solid var(--goldDim)}
+.wg-event{position:relative;width:min(100%,360px);margin:34px auto 0;padding-bottom:30px}
+.wg-event-card{display:grid;justify-items:center;gap:6px;padding:36px 22px 34px}
+.wg-event-icon{color:var(--ink)}
+.wg-event .wg-script{font-size:clamp(40px,11cqw,48px)}
+.wg-event-time{font-weight:700;letter-spacing:.12em;color:var(--ink)}
+.wg-venue{font-weight:700;color:var(--text)}
+.wg-address{font-style:italic;font-size:16px;color:var(--textMuted);text-wrap:balance}
+.wg-event .wg-actions{flex-direction:column;align-items:center;gap:8px}
+.wg-event-cluster{left:50%;bottom:-6px;width:min(70%,250px);translate:-50% 0;z-index:2}
+.wg-event-sprig{top:-4%;width:18%;z-index:2}
+.wg-event-akad .wg-event-sprig{left:-7%}
+.wg-event-resepsi .wg-event-sprig{right:-7%}
+.wg-agenda-second{padding-top:8px}
+
+/* ——— Dress code ——— */
+.wg-dress-card{padding-bottom:40px}
+.wg-dress-theme{margin:2px 0 10px}
+.wg-dress-note{max-width:300px;margin:0 auto 16px;color:var(--text)}
+.wg-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.wg-swatch-item{display:grid;justify-items:center;gap:4px}
+.wg-swatch-item small{font-size:12px;color:var(--textMuted);max-width:60px;line-height:1.25}
+.wg-swatch{display:block;width:44px;height:30px;border-radius:7px;background:var(--wg-swatch);box-shadow:0 0 0 1px #FFFFFF inset,0 0 0 1px #CFC3AE,0 6px 10px -6px #4A4536}
+.wg-attire{display:flex;justify-content:center;gap:34px;margin-top:20px;color:var(--ink)}
+.wg-attire span{display:grid;justify-items:center;gap:4px}
+.wg-attire small{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--textMuted)}
+.wg-attire-avoid{max-width:300px;margin:18px auto 0;padding:12px 16px;border-top:1px solid #DCD2C2}
+.wg-attire-avoid h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--textMuted)}
+.wg-dress-bouquet{right:-6%;bottom:38px;width:56%;z-index:2}
+
+/* ——— Rundown ——— */
+.wg-rundown-card{margin-top:18px;text-align:left}
+.wg-itinerary+.wg-itinerary{margin-top:14px}
+.wg-itinerary h3{text-align:center;font-size:36px}
+.wg-itinerary ol{list-style:none;padding:0;margin:8px 0 10px}
+.wg-itinerary li{position:relative;display:grid;grid-template-columns:72px 1fr;gap:26px;padding:10px 0}
+.wg-itinerary li::before{content:"";position:absolute;left:84px;top:0;bottom:0;border-left:1px solid #D3C6AE}
+.wg-itinerary li::after{content:"";position:absolute;left:79.5px;top:17px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFFFFF,#E4DAEA);box-shadow:0 0 0 1px #D3C6AE}
+.wg-itinerary time{font-size:16px;font-weight:700;color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+
+/* ——— Gallery: one photograph at a time in an arched ivory frame ——— */
+.wg-gallery-stage{position:relative;margin-inline:-24px;padding-bottom:70px}
+.wg-carousel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:13%;padding:8px;border-radius:200px 200px 10px 10px;background:#FDFBF7;scrollbar-width:none;overscroll-behavior-x:contain;box-shadow:0 0 0 1px #D3C6AE,0 24px 36px -26px #4A4536}
+.wg-carousel::-webkit-scrollbar{display:none}
+.wg-slide{flex:0 0 100%;aspect-ratio:4/5;padding:0;border:0;border-radius:192px 192px 6px 6px;background:#E6DEEA;overflow:hidden;scroll-snap-align:center}
+.wg-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.wg-thumbs{display:flex;gap:8px;overflow-x:auto;margin:16px 13% 0;padding:3px;scrollbar-width:none}
+.wg-thumbs::-webkit-scrollbar{display:none}
+.wg-thumb{flex:0 0 68px;height:68px;padding:0;border:0;border-radius:50%;overflow:hidden;background:#E6DEEA;opacity:.7;transition:opacity .3s}
+.wg-thumb[aria-current=true]{opacity:1;outline:1.5px solid var(--ink);outline-offset:2px}
+.wg-thumb img{width:100%;height:100%;object-fit:cover}
+.wg-gallery-bouquet{left:0;right:0;bottom:0;width:min(78%,320px);margin-inline:auto;z-index:2}
+.wg-master [data-gallery-dialog]{background:#2E2B22F2!important;color:#fff!important}
+.wg-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}
+.wg-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Video ——— */
+.wg-footage{max-width:370px;margin-top:20px;padding:16px}
+.wg-film video{display:block;width:100%;border-radius:4px;background:#2E2B22}
+.wg-caption{margin-top:14px;font-style:italic;color:var(--ink)}
+
+/* ——— Love story: an oval photograph and its chapter card ——— */
+.wg-story-stage{position:relative;margin-top:18px}
+.wg-book{display:grid;max-width:320px;margin:0 auto}
+.wg-page{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .8s cubic-bezier(.37,0,.63,1),visibility 0s .8s}
+.wg-page[data-active=true]{opacity:1;visibility:visible;transition-delay:0s}
+.wg-page-photo{width:78%}
+.wg-page-card{position:relative;margin-top:-10px;padding:22px 20px 16px;border-radius:6px;background:#FDFBF7F2;box-shadow:0 0 0 1px #D3C6AE,0 18px 30px -24px #4A4536}
+.wg-page-card h3{font:700 18px/1.4 var(--font-body);letter-spacing:.06em;color:var(--ink)}
+.wg-page-year{font-size:14px;letter-spacing:.2em;color:var(--textMuted)}
+.wg-page-card>p:last-of-type{margin-top:8px;text-wrap:pretty}
+.wg-book-nav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.wg-arrow{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:#FDFBF7;font:400 26px/1 var(--font-body)}
+.wg-count{font-weight:700;letter-spacing:.1em}
+.wg-dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+.wg-dots i{width:8px;height:8px;border:1px solid var(--ink);border-radius:50%}
+.wg-dots i[data-active=true]{background:var(--ink)}
+.wg-story-sprig{left:-4%;bottom:12%;width:20%;z-index:-1}
+
+/* ——— RSVP ——— */
+.wg-rsvp .wg-wisteria-head{margin-bottom:0}
+.wg-rsvp-card{padding-top:44px}
+.wg-rsvp-cluster{right:-12%;top:40px;width:46%;z-index:3}
+.wg-card{position:relative;margin-top:8px;text-align:left}
+.wg-rsvp label{display:block;margin:12px 0 4px;font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--text)}
+.wg-rsvp input:not([type=radio]),.wg-rsvp textarea{width:100%;min-height:46px;padding:10px 14px;border:1px solid #DCD2C2;border-radius:8px;background:#FFFEFB;color:var(--text);font-size:17px}
+.wg-rsvp fieldset{border:0;margin:0;padding:0;min-width:0}
+.wg-attendance{margin-top:12px!important}
+.wg-attendance legend{font-size:15px;font-weight:700;margin-bottom:6px}
+.wg-attendance label{display:flex!important;align-items:center;gap:10px;min-height:46px;margin:6px 0!important;padding:8px 14px;border:1px solid #DCD2C2;border-radius:999px;background:#FFFEFB;font-weight:600!important}
+.wg-attendance label:has(input:checked){border-color:var(--ink);background:var(--ink);color:#FDFBF7}
+.wg-attendance input{accent-color:var(--ink);width:18px;height:18px}
+.wg-rsvp .wg-button{margin-top:18px}
+
+/* ——— Gift ——— */
+.wg-gift-butterfly{position:relative!important;width:64px;margin:0 auto 10px}
+.wg-account{display:grid;justify-items:center;gap:2px;margin-bottom:16px}
+.wg-account h3{margin-bottom:8px;font-size:15px;letter-spacing:.24em;color:var(--ink)}
+.wg-account-label{font-size:14px;color:var(--textMuted)}
+.wg-account-number{font-size:23px;font-weight:700;letter-spacing:.08em;color:var(--ink);font-variant-numeric:lining-nums}
+.wg-shipping{margin-top:28px}
+.wg-shipping .wg-script{font-size:40px}
+.wg-shipping-name{font-weight:700;color:var(--ink)}
+
+/* ——— Families, thanks, finale ——— */
+.wg-families{display:grid;gap:14px}
+.wg-family h3{font:700 18px/1.4 var(--font-body);color:var(--ink)}
+.wg-family p{color:var(--textMuted)}
+.wg-thanks{padding-bottom:30px}
+.wg-thanks .wg-prose{margin-top:34px}
+.wg-signoff{display:grid;margin-top:16px;color:var(--ink);font-weight:700}
+.wg-signoff span{font-style:italic;font-weight:500;color:var(--textMuted)}
+.wg-finale{min-height:min(900px,100dvh);padding:56px 24px 260px}
+.wg-finale-card{position:relative;width:min(84%,330px);margin:0 auto;aspect-ratio:820/1046;container-type:inline-size}
+.wg-finale-lace{inset:0}
+.wg-finale-lace>img{width:100%;height:100%}
+.wg-finale-copy{position:absolute;left:15%;right:15%;top:var(--wg-card-top,33%);display:grid;justify-items:center;gap:1.4cqw}
+.wg-finale-copy .wg-caps{font-size:3.6cqw}
+.wg-finale-names{display:grid;font-size:15cqw;line-height:1.02;color:var(--accent);text-shadow:none;padding:0}
+.wg-finale-date{font:700 4cqw/1.3 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:#6B6650}
+.wg-finale-copy .wg-hashtag{font-size:4.2cqw}
+.wg-finale-bouquet{left:10%;width:80%;bottom:-10%}
+.wg-finale-line{position:relative;z-index:3;margin-top:42px;font-style:italic;font-size:19px;color:var(--ink)}
+.wg-finale-urn{bottom:70px;width:min(34%,150px);z-index:3}
+.wg-finale-urn-left{left:-4%}
+.wg-finale-urn-right{right:-4%}
+.wg-finale-colonnade{left:-8%;right:-8%;bottom:-6px;width:116%;z-index:2}
+.wg-finale-butterfly{top:16%;right:10%;width:50px;z-index:4}
+.wg-finale{position:relative}
+.wg-finale-spray{top:0;width:min(22%,96px);z-index:1}
+.wg-finale-spray-left{left:-10px}
+.wg-finale-spray-right{right:-10px}
+.wg-account{position:relative}
+.wg-brand{position:relative;display:flex;justify-content:center;padding:26px 0 30px;background:var(--bg);color:var(--ink)}
+.wg-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.wg-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px}
+
+/* ——— Falling petals (Warisan ambient) ——— */
+.wg-petals{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.wg-petals span{position:absolute;top:-40px;width:var(--size);opacity:0;animation:wg-petal-fall var(--fall) linear var(--delay) infinite}
+.wg-petals img{display:block;width:100%;height:auto;animation:wg-petal-spin 5s ease-in-out infinite alternate}
+@keyframes wg-petal-fall{0%{opacity:0;translate:0 0}8%{opacity:.85}90%{opacity:.75}100%{opacity:0;translate:var(--drift) 110dvh}}
+@keyframes wg-petal-spin{from{rotate:-30deg;scale:1 1}to{rotate:40deg;scale:.7 1}}
+@media (max-width:480px){.wg-petals span:nth-child(n+9){display:none}}
+
+/* ——— Reveal: pending poses; shown = rest. Individual translate/scale so layout transforms survive ——— */
+.wg-master[data-animation=on] [data-wg-reveal]{transition:opacity 1.1s cubic-bezier(.33,0,.2,1) var(--wg-delay,0ms),translate 1.3s cubic-bezier(.22,1,.36,1) var(--wg-delay,0ms),scale 1.3s cubic-bezier(.22,1,.36,1) var(--wg-delay,0ms)}
+.wg-master[data-animation=on] [data-wg-role=ornament]{transition-duration:1.6s}
+/* Porcelain ornaments are unveiled solid from their base (soft mask edge), not faded in as ghosts over the
+   copy; the opacity only covers the first few frames. Butterflies keep their flight. A masked ornament keeps
+   its drop-shadow on the <img> inside: mask and filter on one element paint a pale box in Chromium. */
+.wg-master[data-animation=on] [data-wg-role=ornament]:not(.wg-butterfly){-webkit-mask-image:radial-gradient(ellipse 140% 120% at 50% 100%,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%));mask-image:radial-gradient(ellipse 140% 120% at 50% 100%,#000 var(--wg-r),#0000 calc(var(--wg-r) + 22%));transition:opacity .35s linear var(--wg-delay,0ms),--wg-r 1.7s cubic-bezier(.33,0,.18,1) var(--wg-delay,0ms),translate 1.7s cubic-bezier(.22,1,.36,1) var(--wg-delay,0ms),scale 1.7s cubic-bezier(.22,1,.36,1) var(--wg-delay,0ms)}
+.wg-master[data-animation=on] [data-wg-role=ornament][data-wg-state=pending]:not(.wg-butterfly){--wg-r:-22%}
+.wg-master[data-animation=on] [data-wg-state=pending]{opacity:0}
+.wg-master[data-animation=on] [data-wg-reveal=rise][data-wg-state=pending]{translate:0 16px}
+.wg-master[data-animation=on] [data-wg-reveal=fall][data-wg-state=pending]{translate:0 -16px}
+.wg-master[data-animation=on] [data-wg-reveal=left][data-wg-state=pending]{translate:-16px 0}
+.wg-master[data-animation=on] [data-wg-reveal=right][data-wg-state=pending]{translate:16px 0}
+.wg-master[data-animation=on] [data-wg-reveal=zoom][data-wg-state=pending]{scale:.86}
+.wg-master[data-animation=on] [data-wg-reveal=settle][data-wg-state=pending]{scale:1.04}
+.wg-master[data-animation=on] [data-wg-reveal=fade][data-wg-state=pending]{opacity:0}
+.wg-master[data-animation=on] [data-wg-reveal=from-top-left][data-wg-state=pending]{translate:-14px -14px;scale:.97}
+.wg-master[data-animation=on] [data-wg-reveal=from-top-right][data-wg-state=pending]{translate:14px -14px;scale:.97}
+.wg-master[data-animation=on] [data-wg-reveal=from-bottom-left][data-wg-state=pending]{translate:-14px 14px;scale:.97}
+.wg-master[data-animation=on] [data-wg-reveal=from-bottom-right][data-wg-state=pending]{translate:14px 14px;scale:.97}
+
+/* ——— Ambient (Warisan): stems sway ±2° from the root, the wisteria curtain breathes from its top edge,
+   butterflies hover and keep beating ——— */
+@keyframes wg-curtain{from{transform:skewX(-1.1deg) scaleY(1)}to{transform:skewX(1.1deg) scaleY(1.012)}}
+.wg-master[data-ambient=on] .wg-cover .wg-layer-wisteria>img{transform-origin:50% 0;animation:wg-curtain 7.5s ease-in-out var(--wg-beat,0s) infinite alternate}
+@keyframes wg-sway{from{rotate:-2deg}to{rotate:2deg}}
+@keyframes wg-flap{0%,100%{scale:1 1}50%{scale:.72 1}}
+@keyframes wg-hover{from{translate:0 0;rotate:-5deg}to{translate:8px -10px;rotate:5deg}}
+.wg-master[data-ambient=on] .wg-sway>img{transform-origin:var(--wg-origin,50% 100%);animation:wg-sway var(--wg-sway-time,6s) ease-in-out var(--wg-beat,0s) infinite alternate}
+.wg-master[data-ambient=on] .wg-butterfly>i{display:block;animation:wg-hover 6s ease-in-out infinite alternate}
+.wg-master[data-ambient=on] .wg-butterfly img,.wg-cover[data-wg-play=play] .wg-stage-butterfly img{animation:wg-flap .9s ease-in-out infinite}
+.wg-master [data-wg-visible=false] :is(.wg-sway>img,.wg-butterfly>i,.wg-butterfly img,.wg-petals span),.wg-master:has(dialog[open]) :is(.wg-sway>img,.wg-butterfly>i,.wg-butterfly img,.wg-petals span){animation-play-state:paused}
+
+@media (prefers-reduced-motion:reduce){
+  .wg-master *,.wg-master *::before,.wg-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .wg-master [data-wg-state]{opacity:1!important;translate:none!important;scale:none!important;-webkit-mask-image:none!important;mask-image:none!important}
+  .wg-petals{display:none}
+  .wg-carousel,.wg-thumbs{scroll-behavior:auto}
+}
+.wg-master[data-animation=off] [data-wg-state]{opacity:1!important;translate:none!important;scale:none!important;transition:none!important}
+@media (min-width:700px){.wg-sec{padding-inline:40px}}

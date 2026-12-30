@@ -1,0 +1,252 @@
+@import "tailwindcss" source(none);
+@import "../../public/opening.css";
+@source "../";
+
+/*
+ * Rose Hour — a rose garden where time runs a little oddly, after the structure of the reference: a standing cover whose
+ * scenes change with the scroll, paintings that stand still while words pass over them, things falling past between two
+ * sections, and a swag of roses where one painting truly ends. One painting per idea, in one painter's hand (Codex renders); words sit straight on
+ * the sky or on a painting taken out of focus, never on a card unless the thing is a card.
+ */
+:root{--bg:#BBDEF8;--surface:#FFFBF0;--surface2:#E9F1DC;--text:#3B2A12;--textMuted:#5B4726;--accent:#6A1F33;--gold:#B98A35;--goldLight:#F0D48C;--font-display:'IM Fell English',Georgia,serif;--font-body:Halant,Georgia,serif;--font-script:'Pinyon Script','Snell Roundhand',cursive}
+*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden}body{background:var(--bg);font-family:var(--font-body);color:var(--text)}
+button,input,textarea,select{font:inherit}button,a,input,textarea,select{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.6}a{color:inherit}img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote,ol{margin:0}ol{list-style:none;padding:0}h1,h2,h3{font-weight:400}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #6A1F33;outline-offset:3px}
+
+.rh-master{--w-door:10.1% 15.5% 7.1% 13.0%;--r-door:820/1233;--w-clock:50% 58%;--ink:#3B2A12;--rh-play:paused;--rh-out:cubic-bezier(.22,1,.36,1);position:relative;height:100dvh;width:100%;overflow:hidden;isolation:isolate;container-type:inline-size;background:var(--bg);color:var(--text);font:500 17px/1.6 var(--font-body)}
+/* The opening is the cover's own first frame: the shared fade-in would dim it halfway through the dissolve. */
+html[data-contoh-opening=open] body{animation:rh-wake 700ms linear both!important}
+/* Invisible, but it must run: the frame was inert while closed, and without a fresh frame the browser keeps ignoring wheel and touch. */
+@keyframes rh-wake{from{opacity:.999}}
+html[data-contoh-opening] .rh-master [data-slide-id=cover]{animation:none!important;opacity:1!important;transform:none!important}
+.rh-master .contoh-slideshow{height:100%;width:100%}
+.rh-master [data-scroll-reader]{scrollbar-width:none;background:var(--bg)}.rh-master [data-scroll-reader]::-webkit-scrollbar{display:none}
+.rh-master [data-continuous-sections] .master-slide,.rh-master [data-continuous-sections] .master-slide>.snap-section{min-height:0}
+.rh-master .master-stage{overflow-x:hidden;scroll-behavior:auto!important}
+.rh-art{display:block;pointer-events:none;user-select:none}.rh-art>img{display:block;width:100%;height:auto;max-width:none}
+
+/* ——— Shared type and section ground ——— */
+.rh-sec{position:relative;padding:118px 30px 120px;text-align:center}
+.rh-sec>*{position:relative}
+.rh-sec,.rh-meet{overflow-x:clip}
+.rh-backdrop{position:absolute!important;inset:-140px 0 0;overflow:clip;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(#0000,#000 140px);mask-image:linear-gradient(#0000,#000 140px)}
+/* Sections melt into each other; only under a swag of roses does one painting end and the next begin. */
+.rh-sec:has(>.rh-seam)>.rh-backdrop{top:0;-webkit-mask-image:none;mask-image:none}
+.rh-backdrop img{position:sticky;top:0;display:block;width:100%;height:100dvh;max-width:none;object-fit:cover;object-position:50% 100%}
+.rh-script{font:400 clamp(46px,13.6cqw,62px)/1.12 var(--font-script);color:var(--accent);overflow-wrap:anywhere;text-wrap:balance;padding:.06em .1em}
+.rh-lede,.rh-prose{max-width:288px;margin:12px auto 0;text-wrap:pretty}.rh-prose{white-space:pre-line;overflow-wrap:anywhere}
+.rh-note{font-size:15px;line-height:1.45;color:var(--textMuted)}
+.rh-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;padding:8px 24px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink,#fff);font:500 17px/1.25 var(--font-body);text-decoration:none;transition:filter .3s,scale .2s}
+.rh-button:hover{filter:brightness(1.15)}.rh-button:active{scale:.97}
+.rh-text-button{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.rh-feedback{display:block;font-size:15px;line-height:1.45;margin-top:6px;overflow-wrap:anywhere}
+.rh-photo-fallback{position:absolute;inset:0;display:grid;place-items:center;background:#DDEBD6;font:400 64px var(--font-script);color:var(--accent)}
+.rh-seam{position:absolute!important;z-index:4;left:50%;top:0;width:max(112cqw,430px);translate:-50% -42%;margin-left:0}
+/* One painting a section, each with room of its own. */
+.rh-focal{margin-inline:auto}
+.rh-branch{position:absolute!important;z-index:1;right:0;top:min(4cqw,24px);width:min(78cqw,430px)}
+.rh-climber{position:absolute!important;z-index:0;left:-30px;top:0;width:min(17cqw,74px)}
+.rh-pavilion{width:min(80cqw,400px);margin:56px auto 0}
+.rh-toast{width:min(46cqw,210px);margin-top:48px}
+.rh-gift-box{width:min(42cqw,190px);margin-bottom:20px}
+.rh-doves{width:min(62cqw,290px);margin-bottom:24px}
+
+/* ——— The cover film: scenes change, the camera goes in ——— */
+.rh-journey{position:relative;height:380dvh}
+.rh-journey>.rh-stage{position:sticky;top:0}
+.rh-stage-garden,.rh-stage-crown,.rh-stage-corner,.rh-stage-key,.rh-scene{transition:transform 1.25s var(--rh-ease),opacity .7s ease}
+.rh-part{transition:opacity .6s ease,transform 1.15s var(--rh-ease),visibility 0s linear .6s}
+.rh-part[data-state=active]{transition:opacity .7s ease .28s,transform 1.15s var(--rh-ease),visibility 0s}
+.rh-part[data-state=upcoming]{opacity:0;transform:translateY(34px) scale(.88);visibility:hidden}
+.rh-part[data-state=passed]{opacity:0;transform:translateY(-26px) scale(1.16);visibility:hidden}
+.rh-stage-watch{position:absolute;z-index:4;left:50%;top:56%;width:min(94cqw,54dvh);translate:-50% -56%}
+.rh-stage-watch::before{content:"";position:absolute;inset:var(--w-watch);border-radius:50%;background:radial-gradient(circle,#1B3A22e0 40%,#142C1Aef);transform:scale(1.03)}
+.rh-stage-watch>img{position:relative}
+.rh-stage-dial{position:absolute;z-index:5;left:50%;top:56%;width:min(94cqw,54dvh);aspect-ratio:var(--r-watch);translate:-50% -56%;color:#FFF8E6}
+.rh-stage-dial{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:var(--w-watch);text-wrap:balance}
+.rh-stage-dial>p{max-width:78%}
+.rh-dial-script{font:400 min(8.4cqw,4.9dvh,38px)/1.24 var(--font-script)}
+.rh-dial-words{font:400 min(6cqw,3.5dvh,27px)/1.34 var(--font-display)}
+.rh-stage-quote p{max-width:340px;margin:0 auto;font:400 min(clamp(26px,8.2cqw,38px),4.3dvh)/1.16 var(--font-script);color:var(--accent);text-wrap:balance}
+.rh-stage-hare{position:absolute;z-index:5;right:-1cqw;top:calc(56% - min(33cqw,19dvh) - 11dvh);width:min(36cqw,20dvh)}
+.rh-stage-hare>img{-webkit-mask-image:linear-gradient(#000 80%,#0000);mask-image:linear-gradient(#000 80%,#0000)}
+.rh-stage[data-stage=quote] .rh-stage-garden{transform:scale(1.1)}.rh-stage[data-stage=quote] .rh-stage-crown{transform:scale(1.06)}.rh-stage[data-stage=quote] .rh-stage-corner{transform:scale(1.1)}
+.rh-stage[data-stage=quote] .rh-stage-door{transform:translateY(1dvh) scale(1.1)}
+.rh-stage[data-stage=quote] .rh-door-window img+img{opacity:1}
+.rh-stage:is([data-stage=letter],[data-stage=promise]) :is(.rh-stage-crown,.rh-stage-key){transform:translateY(-3dvh) scale(1.1)}
+.rh-stage[data-stage=letter] .rh-stage-garden{transform:scale(1.22)}.rh-stage[data-stage=letter] .rh-stage-corner{transform:scale(1.18)}
+.rh-stage[data-stage=promise] .rh-stage-garden{transform:scale(1.34)}.rh-stage[data-stage=promise] .rh-stage-corner{transform:scale(1.26)}
+.rh-stage[data-stage=promise] :is(.rh-stage-watch,.rh-stage-hare){transform:scale(1.05)}
+.rh-stage[data-stage=enter] .rh-scene{transform:scale(3.4);opacity:0;transition:transform 1.35s cubic-bezier(.6,.02,.5,1),opacity .6s ease .6s}
+.rh-stage[data-stage=enter] .rh-stage-watch{opacity:1;visibility:visible;transform:none}
+
+/* ——— Greeting and story: words in the sky ——— */
+.rh-greeting{margin-top:-46dvh;padding-top:min(38cqw,200px);padding-bottom:120px}
+.rh-greeting>.rh-backdrop{top:0;-webkit-mask-image:linear-gradient(#0000,#000 150px);mask-image:linear-gradient(#0000,#000 150px)}
+.rh-verse{max-width:310px;margin:22px auto 0;white-space:pre-line;font:italic 400 20px/1.5 var(--font-display);text-wrap:pretty}
+.rh-tale{padding-top:10px;padding-bottom:150px}
+.rh-tale ol{max-width:400px;margin:0 auto}
+.rh-tale li{position:relative;margin-top:58px;perspective:1300px}
+.rh-card{position:relative;width:min(62cqw,262px);aspect-ratio:5/7;margin-inline:auto;transform-style:preserve-3d}
+.rh-tale li[data-side=left] .rh-card{rotate:-3deg}.rh-tale li[data-side=right] .rh-card{rotate:3deg}
+.rh-card-face,.rh-card-back{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.rh-card-back{transform:rotateY(180deg)}
+.rh-card-face{border-radius:12px;background:linear-gradient(#FFFDF6,#F6EBD3);box-shadow:inset 0 0 0 1px #B8955A,inset 0 0 0 4px #FFFBF0,inset 0 0 0 5px #B8955A66}
+.rh-card-back{border-radius:12px;background:var(--accent);box-shadow:inset 0 0 0 6px var(--accent),inset 0 0 0 7px #E3C98F}
+.rh-card-photo{position:absolute;inset:15% 10% 7%;overflow:hidden;border-radius:4px}.rh-card-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.rh-card-face b{position:absolute;left:0;right:0;top:5.4%;font:400 22px/1 var(--font-display);color:var(--accent)}
+.rh-chapter{margin-top:22px}.rh-chapter h3{font:400 27px/1.25 var(--font-display);color:var(--accent)}.rh-chapter p{max-width:290px;margin:6px auto 0;text-wrap:pretty}
+
+/* ——— Two doors: the camera visits one, then the other ——— */
+.rh-meet{position:relative;height:300dvh}
+.rh-meet-stage{position:sticky;top:0;height:100dvh;overflow:clip;text-align:center;z-index:1}
+.rh-meet-camera{position:absolute;inset:0;max-width:520px;margin-inline:auto;transform-origin:0 0;transition:transform 1.3s cubic-bezier(.6,.02,.22,1)}
+.rh-meet-stage[data-stage=bride] .rh-meet-camera{transform:translate(3.5%,-24%) scale(1.5)}
+.rh-meet-stage[data-stage=groom] .rh-meet-camera{transform:translate(-53.5%,-10%) scale(1.5)}
+.rh-meet-door{position:absolute;display:block;width:min(46cqw,25dvh,230px);padding:0;border:0;background:none;color:inherit;translate:-50% -50%;transition:filter .9s ease,opacity .9s ease}
+.rh-meet-bride{left:31%;top:62%}.rh-meet-groom{left:69%;top:52.5%}
+.rh-meet-stage[data-stage=bride] .rh-meet-groom,.rh-meet-stage[data-stage=groom] .rh-meet-bride{filter:blur(4px);opacity:.4}
+.rh-meet-plate{position:absolute;left:50%;bottom:-20px;display:grid;place-items:center;width:84%;height:40px;translate:-50% 0;border-radius:20px;background:linear-gradient(#FFFDF6,#F6EBD3);box-shadow:inset 0 0 0 1px #B8955A,inset 0 0 0 4px #FFFBF0,inset 0 0 0 5px #B8955A66}
+.rh-meet-plate b{max-width:78%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:400 19px/1.3 var(--font-display);color:#5A2A12}
+.rh-meet-corner{position:absolute;bottom:-8px;width:min(34cqw,180px)}.rh-meet-corner-right{right:-6px;scale:-1 1}
+.rh-meet-words{position:absolute;left:0;right:0;top:min(16dvh,126px);padding:0 30px}
+.rh-meet-words .rh-script{font-size:min(clamp(40px,12.4cqw,56px),6.6dvh,176cqw/var(--word,1))}
+.rh-person{padding-block:10px}
+.rh-meet-stage::before{content:"";position:absolute;inset:0 0 auto;height:52dvh;background:linear-gradient(#FFFBF000,#FFFBF088 26%,#FFFBF088 58%,#FFFBF000);opacity:0;transition:opacity .9s;pointer-events:none;z-index:1}
+.rh-meet-stage:not([data-stage=all])::before{opacity:1}.rh-meet-words,.rh-meet-corner{z-index:2}
+.rh-label-text{font:400 18px/1.4 var(--font-display)}
+.rh-parents{max-width:270px;margin:2px auto 0;line-height:1.45;text-wrap:balance}
+.rh-ig{display:inline-flex;align-items:center;gap:7px;min-height:44px;text-underline-offset:5px;text-decoration-thickness:1px}.rh-ig svg{width:18px;height:18px}
+
+@media (max-height:720px){.rh-meet-stage[data-stage=bride] .rh-meet-camera{transform:translate(9.7%,-9%) scale(1.3)}.rh-meet-stage[data-stage=groom] .rh-meet-camera{transform:translate(-39.7%,-1%) scale(1.3)}}
+
+/* ——— Falling down the garden, then the date ——— */
+.rh-drop{padding-top:0;padding-bottom:150px}
+.rh-fall{height:115dvh;margin-inline:-30px;overflow:clip;--p:.5;contain:layout paint}
+.rh-falling{position:absolute;will-change:transform;transform:translate3d(0,calc((var(--p) - .5)*var(--drop)),0) rotate(calc((var(--p) - .5)*var(--turn)*2))}
+.rh-date-ring{position:relative;display:grid;place-content:center;width:min(84cqw,400px);aspect-ratio:1;margin-inline:auto;padding:17% 15%}.rh-wreath{position:absolute!important;inset:0}.rh-date-ring .rh-script{font-size:min(11.5cqw,52px)}
+.rh-savedate-date{font:400 25px/1.35 var(--font-display)}
+.rh-countdown{display:grid;grid-template-columns:repeat(4,1fr);max-width:330px;margin:26px auto 0}
+.rh-countdown dd{margin:0;font:400 42px/1.1 var(--font-display);color:var(--accent);font-variant-numeric:lining-nums tabular-nums}.rh-countdown dt{font-size:15px}
+
+/* ——— Ceremonies ——— */
+.rh-day{padding-top:150px;padding-bottom:150px}.rh-day-second{padding-top:0;padding-bottom:140px}
+.rh-event{max-width:340px;margin:0 auto}
+.rh-clock{position:relative;display:block;margin-inline:auto}.rh-clock .rh-hands{position:absolute;left:var(--cx,50%);top:var(--cy,62%);width:var(--cw,64%);translate:-50% -50%;overflow:visible;fill:#4A2A12;filter:drop-shadow(0 1px 1px #3b2a1255)}
+.rh-hand-hour{transform:rotate(var(--hour,300deg));transition:transform 2.1s cubic-bezier(.5,0,.2,1)}.rh-hand-minute{transform:rotate(var(--minute,60deg));transition:transform 2.1s cubic-bezier(.5,0,.2,1)}
+.rh-master[data-animation=on] [data-rh-state=pending] .rh-hand-hour{transform:rotate(0)}.rh-master[data-animation=on] [data-rh-state=pending] .rh-hand-minute{transform:rotate(-250deg)}
+.rh-event-watch{width:min(40cqw,176px);margin-bottom:12px}
+.rh-event-date{font:400 23px/1.4 var(--font-display)}.rh-event-time{font:400 23px/1.4 var(--font-display);color:var(--accent)}
+.rh-venue{margin-top:12px;font-weight:600;font-size:19px;line-height:1.35;text-wrap:balance}.rh-address{white-space:pre-line;line-height:1.5;text-wrap:balance}
+.rh-actions{display:grid;justify-items:center;gap:4px;margin-top:18px}
+
+/* ——— Attire, dyed in the couple's palette ——— */
+.rh-dresscode{padding-bottom:150px}
+.rh-dress{max-width:300px;margin:8px auto 0}.rh-dress h3{font:400 24px/1.35 var(--font-display)}
+.rh-wardrobe{display:flex;justify-content:center;align-items:flex-end;margin:34px -26px 0;height:min(78cqw,380px)}
+.rh-garment{position:relative;flex:0 1 auto;width:min(27cqw,132px)}.rh-garment:first-child{width:min(42cqw,205px)}.rh-garment+.rh-garment{margin-left:-2cqw}.rh-garment:nth-child(even){z-index:1}
+.rh-garment i{position:absolute;inset:0;background:var(--dye);mix-blend-mode:multiply;-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.rh-garment{filter:drop-shadow(0 5px 7px #2f4a2255)}
+.rh-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 4px;max-width:360px;margin:26px auto 0;padding:18px 10px 14px;border-radius:24px;background:#FFFBF0ee}
+.rh-swatch-item{display:grid;justify-items:center;align-content:start;gap:7px;width:72px}.rh-swatch{width:46px;height:46px;border-radius:50%;background:var(--rh-swatch);box-shadow:inset 0 0 0 1px #3b2a1233}.rh-swatch-item small{font-size:15px;line-height:1.2}
+.rh-attire-avoid{width:fit-content;margin:14px auto 0;padding:10px 24px;border-radius:20px;background:#FFFBF0ee}.rh-attire-avoid h4{font-weight:600;font-size:16px}
+
+/* ——— The day by the watch ——— */
+.rh-rundown{padding-bottom:140px}
+.rh-hours{display:grid;grid-template-columns:min(35cqw,170px) 1fr;gap:18px;max-width:430px;margin:26px auto 0;text-align:left}
+.rh-hours-watch{position:sticky!important;top:calc(50dvh - min(26cqw,126px));width:100%}
+.rh-itinerary h3{font:400 23px/1.3 var(--font-display);color:var(--accent);padding-top:18px}
+.rh-itinerary li{display:flex;align-items:center;min-height:98px;transition:opacity .7s ease}.rh-itinerary li[data-active=false]{opacity:.8}
+.rh-itinerary time{display:block;font:400 28px/1.15 var(--font-display);font-variant-numeric:lining-nums}.rh-itinerary li[data-active=true] time{color:var(--accent)}.rh-itinerary li span{line-height:1.35;display:block}
+
+/* ——— Album ——— */
+.rh-gallery{padding-inline:0;padding-bottom:140px}
+.rh-easel{position:relative;width:min(80cqw,400px);margin:24px auto 0}
+.rh-easel-photo{position:relative;display:block;width:100%;aspect-ratio:1/1.08;padding:0;border:7px solid #FFFBF0;border-radius:22px;overflow:hidden;background:#DDEBD6;box-shadow:0 12px 26px #2f4a2240}
+.rh-easel-photo>span{position:absolute;inset:0;opacity:0;scale:1.05;transition:opacity .8s ease,scale 1.4s var(--rh-out)}.rh-easel-photo>span[data-front=true]{opacity:1;scale:1}
+.rh-easel-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.rh-arrow{position:absolute;top:50%;display:grid;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:#FFFBF0;color:var(--accent);translate:0 -50%;box-shadow:0 4px 12px #2f4a2233}.rh-arrow svg{width:22px;height:22px}.rh-arrow-previous{left:-22px}.rh-arrow-next{right:-22px}
+.rh-ribbons{display:grid;gap:12px;margin-top:38px}
+.rh-ribbon{overflow:hidden}.rh-ribbon[data-loops=false] .rh-ribbon-track{justify-content:center;width:auto;animation:none!important}
+.rh-ribbon-track{display:flex;width:max-content;animation:rh-drift 60s linear infinite;animation-play-state:var(--rh-play)}.rh-ribbon-track[data-reverse]{animation-direction:reverse}
+.rh-ribbon:is(:hover,:focus-within) .rh-ribbon-track{animation-play-state:paused}
+@keyframes rh-drift{to{transform:translateX(-50%)}}
+.rh-print{position:relative;flex:none;width:min(27cqw,130px);aspect-ratio:1;margin-right:12px;padding:0;border:4px solid #FFFBF0;border-radius:16px;overflow:hidden;background:#DDEBD6}.rh-print img{display:block;width:100%;height:100%;object-fit:cover}
+.rh-print[aria-current]{border-color:var(--accent)}
+.rh-master:is([data-animation=off]) .rh-ribbon{overflow-x:auto}.rh-master[data-animation=off] .rh-ribbon-track{animation:none}
+.rh-master [data-gallery-hint]{margin:14px 30px 0!important;font-size:15px!important}
+.rh-master [data-gallery-controls]{display:none!important}.rh-master [data-gallery-dialog] [data-gallery-controls]{display:flex!important}
+.rh-master [data-gallery-dialog]{background:#FFFBF0!important}
+.rh-lightbox-image{display:grid;place-items:center;touch-action:pan-y pinch-zoom}.rh-lightbox-image img{width:100%;height:70dvh;object-fit:contain}
+
+/* ——— Film ——— */
+.rh-video{padding-bottom:150px}
+.rh-footage{position:relative;width:min(92cqw,480px);left:50%;translate:-50% 0;margin-top:26px;aspect-ratio:16/10.5;padding:12px;border-radius:6px;background:linear-gradient(#FFFDF6,#F6EBD3);box-shadow:inset 0 0 0 1px #B8955A,inset 0 0 0 4px #FFFBF0,inset 0 0 0 5px #B8955A66}
+.rh-footage-corner{position:absolute;right:-10px;top:-14px;width:25%;rotate:180deg}
+.rh-footage-window{height:100%;overflow:hidden;border-radius:3px;background:#1d2a1b}
+.rh-film,.rh-film>div{position:relative;height:100%}.rh-film video{display:block;width:100%;height:100%!important;object-fit:cover}.rh-film video:fullscreen{object-fit:contain}.rh-film [role=alert]{position:absolute;inset:0;display:grid;place-content:center;padding:14px;background:#FFFBF0;font-size:15px}
+
+/* ——— Reply ——— */
+.rh-rsvp{padding-bottom:150px}
+.rh-rsvp-letter{position:absolute;left:50%;bottom:calc(100% - 18px);width:min(50cqw,220px);translate:-50% 0}
+.rh-reply{position:relative;max-width:390px;margin:min(47cqw,200px) auto 0;padding:26px 22px 22px;border-radius:28px;background:#FFFBF0;text-align:left}
+.rh-reply .rh-note{margin-bottom:8px}
+.rh-reply fieldset{border:0;margin:0;padding:0;min-width:0}.rh-reply label,.rh-reply legend{display:block;margin-bottom:5px;padding:0;font-size:16px;font-weight:600}
+.rh-reply input:not([type=radio]),.rh-reply textarea{display:block;width:100%;min-height:50px;margin:0 0 15px;padding:10px 16px;border:1px solid #8C7650;border-radius:18px;background:#fff;color:var(--ink);font-size:17px}
+.rh-reply textarea{resize:vertical}
+.rh-attendance{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:15px!important}
+.rh-attendance label{position:relative;display:grid;place-items:center;min-height:58px;margin:0;padding:8px;border:1px solid #8C7650;border-radius:18px;background:#fff;text-align:center;font-weight:500;line-height:1.25;cursor:pointer;transition:background .35s,color .35s}
+.rh-attendance label:has(:checked){background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}.rh-attendance label:has(:focus-visible){outline:3px solid #6A1F33;outline-offset:2px}
+.rh-attendance input{position:absolute;opacity:0;width:1px;height:1px}
+.rh-reply button[type=submit]{width:100%}
+
+/* ——— Presents ——— */
+.rh-gift{padding-bottom:140px}
+.rh-gift>.rh-lede{max-width:330px;padding:14px 18px;border-radius:20px;background:#FFFBF0e0}
+.rh-presents{display:grid;gap:16px;max-width:390px;margin:22px auto 0}
+.rh-present{position:relative;padding:22px;border-radius:24px;background:#FFFBF0;text-align:left;line-height:1.4;overflow:hidden;overflow-wrap:anywhere}
+.rh-present h3{font:400 23px/1.3 var(--font-display);color:var(--accent)}.rh-present .rh-prose{margin:0;max-width:none}.rh-account-number{font-size:21px;font-weight:600;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}.rh-present .rh-button{margin-top:12px}
+.rh-gift-note{width:fit-content;margin:14px auto 0;padding:4px 16px;border-radius:14px;background:#FFFBF0e0}
+.rh-rosebed{position:absolute!important;left:50%;bottom:0;width:max(108cqw,440px);translate:-50% 0}
+
+/* ——— Families, farewell ——— */
+.rh-inviting{padding-block:110px 170px}.rh-family{max-width:270px;margin:24px auto 0}.rh-family h3{font:400 23px/1.35 var(--font-display)}
+.rh-closing{padding-top:min(42cqw,220px);padding-bottom:min(62cqw,330px)}
+.rh-closing-door{width:min(66cqw,300px);margin:26px auto 22px}
+.rh-signoff{margin-top:22px;font:400 21px/1.4 var(--font-display)}.rh-closing-names{font-size:min(clamp(46px,14cqw,64px),max(38px,170cqw/var(--line,1)),176cqw/var(--word,1))}
+.rh-brand{position:absolute!important;z-index:5;left:50%;bottom:20px;display:grid;place-items:center;width:74px;height:74px;translate:-50% 0;border-radius:50%;background:#FFFBF0;color:#3B2A12}.rh-brand svg,.rh-brand img{height:34px;width:auto}
+
+.rh-loading{height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:30px;text-align:center;background:var(--bg);color:var(--text)}
+.rh-loading button{min-height:44px;padding:12px 24px;border:1px solid var(--accent);background:transparent;color:var(--accent)}
+
+
+/* ——— Arrivals ——— */
+.rh-master[data-animation=on] [data-rh-reveal]{transition-property:opacity,transform;transition-duration:var(--rh-dur,1200ms);transition-timing-function:var(--rh-out);transition-delay:var(--rh-delay,0ms)}
+.rh-master[data-animation=on] [data-rh-state=pending]{opacity:0;transition-duration:0s;transition-delay:0s}
+.rh-master[data-animation=on] [data-rh-reveal=fade][data-rh-state=pending]{transform:none}
+.rh-master[data-animation=on] [data-rh-reveal=rise][data-rh-state=pending]{transform:translate3d(0,34px,0)}
+.rh-master[data-animation=on] [data-rh-reveal=drop][data-rh-state=pending]{transform:translate3d(0,-46px,0)}
+.rh-master[data-animation=on] [data-rh-reveal=right][data-rh-state=pending]{transform:translate3d(60px,0,0)}
+.rh-master[data-animation=on] [data-rh-reveal=pop][data-rh-state=pending]{transform:scale(.88)}
+.rh-master[data-animation=on] [data-rh-reveal=write]{transition-property:clip-path;transition-timing-function:cubic-bezier(.6,.05,.36,1)}
+.rh-master[data-animation=on] [data-rh-reveal=write][data-rh-state=pending]{opacity:1;clip-path:inset(-20% 100% -20% -4%)}
+.rh-master[data-animation=on] [data-rh-reveal=write][data-rh-state=shown]{clip-path:inset(-20% -4% -20% -4%)}
+.rh-master[data-animation=on] [data-rh-reveal=flip]{transition-timing-function:cubic-bezier(.45,.05,.2,1)}
+.rh-master[data-animation=on] [data-rh-reveal=flip][data-rh-state=pending]{opacity:1;transform:rotateY(180deg)}
+
+/* ——— What keeps moving: only while its section is on screen ——— */
+.rh-master [data-rh-visible=true]{--rh-play:running}.rh-master:has(dialog[open]) [data-rh-visible=true]{--rh-play:paused}
+@keyframes rh-sway{from{rotate:-1.6deg}to{rotate:1.6deg}}@keyframes rh-nod{from{rotate:-2deg}to{rotate:3deg}}
+.rh-master[data-ambient=on] :is(.rh-stage-key,.rh-event-watch .rh-art,.rh-hours-watch .rh-art)>img{transform-origin:50% 0;animation:rh-sway 3.6s ease-in-out infinite alternate;animation-play-state:var(--rh-play)}
+.rh-master[data-ambient=on] :is(.rh-stage-crown,.rh-seam)>img{transform-origin:50% 0;animation:rh-sway 7s ease-in-out infinite alternate;animation-play-state:var(--rh-play);scale:1.03}
+.rh-master[data-ambient=on] .rh-stage-hare>img{transform-origin:55% 100%;animation:rh-nod 2.6s ease-in-out infinite alternate;animation-play-state:var(--rh-play)}
+
+@media (min-width:700px){.rh-stage-copy{left:0;right:0}.rh-greeting,.rh-sec{padding-inline:max(30px,50% - 260px)}.rh-gallery{padding-inline:0}.rh-fall{margin-inline:0}}
+@media (prefers-reduced-motion:reduce){
+  .rh-master *,.rh-master *::before,.rh-master *::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .rh-master [data-rh-state]{opacity:1!important;transform:none!important;clip-path:none!important}
+  .rh-ribbon{overflow-x:auto}
+}
+.rh-master[data-animation=off] :is([data-rh-state],[data-rh-reveal]){opacity:1!important;transform:none!important;clip-path:none!important}
+.rh-master[data-animation=off] *{transition:none!important}

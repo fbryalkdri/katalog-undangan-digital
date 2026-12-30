@@ -1,0 +1,300 @@
+{
+  "templateId": "wisteria-glasshouse",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/wisteria-glasshouse",
+  "reference": "workspace-references: Pinterest video pin 1020206121858962580 (garden fountain → stone arch → wisteria glass conservatory film), analysed frame by frame",
+  "referenceLimit": "Composition, palette and camera timing were studied from the reference film. No reference frame, ornament or photo is copied; every painted slot is an original ImageGen render made for Wisteria Glasshouse.",
+  "replaceableSlots": "Every painted WebP keeps its role in its name (wg-garden, wg-arch, wg-conservatory, wg-wisteria…). wg-arch and wg-conservatory are full 1080 × 1890 frames sharing the garden's vanishing point; other transparent slots are trimmed to their object. A new render with the same name and proportions replaces a slot without code changes; run build-assets.mjs on the PNG renders.",
+  "assets": {
+    "audio/wg-garden-waltz.wav": {
+      "bytes": 6467412,
+      "source": "resources/invitations/themes/floral/flower-garden/public/audio/fg-spring-path.wav",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "icon.png": {
+      "bytes": 153187,
+      "source": "resources/invitations/themes/floral/conte-fleuri-scroll/public/icon.png",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Renderer icon"
+    },
+    "images/wg-arch-frame.webp": {
+      "width": 720,
+      "height": 1064,
+      "bytes": 136768,
+      "sha256": "b42f362c62ea18fa3c0a2b3495fb7fdc05627bc6d82dc997d3d0690b7235d0c9",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai jendela lengkung dengan untaian wisteria untuk foto mempelai dan kisah cinta"
+    },
+    "images/wg-arch.webp": {
+      "width": 1080,
+      "height": 1890,
+      "bytes": 419518,
+      "sha256": "9b393ac5a4ce62b7456cb9a909bf201472033710563d7a99329e19ebb3b52ff5",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lengkung batu dengan sulur dedalu dan lantai marmer; bingkai tengah yang dilewati kamera saat mundur"
+    },
+    "images/wg-butterfly.webp": {
+      "width": 220,
+      "height": 233,
+      "bytes": 18296,
+      "sha256": "39756d93e3acc5583094242ad5a766442e0474949806780bc1d78fe3f618d85b",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kupu-kupu merah muda pastel yang terbang dan melayang"
+    },
+    "images/wg-conservatory.webp": {
+      "width": 1080,
+      "height": 1890,
+      "bytes": 552292,
+      "sha256": "4efd98fb57009a40b1d80bc45f85b1fb6ddd5bd8daaf242e9a5ce0c78d5f0215",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rumah kaca Victoria berwarna gading dengan jendela lengkung; bingkai terdekat panggung sampul dan latar halaman"
+    },
+    "images/wg-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-bride.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-couple.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-3.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-4.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-5.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-6.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-7.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-8.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-groom.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-poster.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/wg-drapes.webp": {
+      "width": 1400,
+      "height": 714,
+      "bytes": 152164,
+      "sha256": "f0535df4c7db1197400e49b68dde89d100018d45507948bd9fadabd0d751753a",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tirai sutra gading yang menjuntai di atas panggung sampul"
+    },
+    "images/wg-flowerbed.webp": {
+      "width": 1400,
+      "height": 374,
+      "bytes": 222220,
+      "sha256": "5bb939f719cb73ae558c9f2efad1da1e6bc29ba73c64fcbe18a3295bdf3ec70d",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bedeng hydrangea biru, mawar merah muda dan aster putih di kaki sampul dan penutup"
+    },
+    "images/wg-garden-arch-card.webp": {
+      "width": 820,
+      "height": 1046,
+      "bytes": 126912,
+      "sha256": "a3fb96e6089240ca9c9bed9ef4285a1af994559b52722c6ce663370115d25947",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kartu kertas berpuncak lengkung dengan wisteria dan mawar; kalender Simpan Tanggalnya dan kartu penutup"
+    },
+    "images/wg-garden.webp": {
+      "width": 1080,
+      "height": 1890,
+      "bytes": 277174,
+      "sha256": "6840687fa1e31e48386caac3598a63b32224d18b2b884e31284d2c1f763df8d2",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Taman klasik dengan air mancur tiga tingkat, balustrade dan bunga pastel; lapisan terjauh panggung sampul dan latar semua halaman"
+    },
+    "images/wg-hydrangea-cluster.webp": {
+      "width": 900,
+      "height": 330,
+      "bytes": 110324,
+      "sha256": "9e823d68ec4522c01c7041aa17554508a07944e6b10d2a084b87ae07f9b7712e",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Rangkaian hydrangea, mawar dan aster di kaki kartu, galeri, busana dan RSVP"
+    },
+    "images/wg-paper.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 13442,
+      "sha256": "d6280257f37b02063ada5f8f84aa786bdcc7df38ae2355edb7c1a1a0200194a9",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tekstur kertas katun gading (tile)"
+    },
+    "images/wg-petal.webp": {
+      "width": 96,
+      "height": 84,
+      "bytes": 3616,
+      "sha256": "8c23b36b764ce7ccae8b54197a04d228681f62a79a7f3db28492b36999dd77bd",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kelopak mawar merah muda untuk partikel jatuh"
+    },
+    "images/wg-urn-flowers.webp": {
+      "width": 560,
+      "height": 837,
+      "bytes": 175212,
+      "sha256": "fcfe69ccdd2714e653dda5b82910c1715d5a807c9b97c95ccace43a970efb512",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Guci batu dengan rangkaian mawar dan hydrangea di kiri dan kanan sampul serta penutup"
+    },
+    "images/wg-wisteria-sprig.webp": {
+      "width": 300,
+      "height": 565,
+      "bytes": 52158,
+      "sha256": "17e4b46e87dcc7d43a7d13fed3698cbaa3334c2c7593941e5f291345c5367cd2",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Untaian wisteria tunggal yang menggantung di judul, kartu acara dan penutup"
+    },
+    "images/wg-wisteria.webp": {
+      "width": 1400,
+      "height": 790,
+      "bytes": 425298,
+      "sha256": "6d861e386e325e83c52d96254bb7381ac9f6964e763e9b13673f2684f5523ce8",
+      "source": "Original ImageGen illustration for Wisteria Glasshouse (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tirai wisteria lilac, ungu, kuning dan merah muda yang turun dari atas sampul"
+    },
+    "opening.css": {
+      "bytes": 5810,
+      "source": "Written for Wisteria Glasshouse",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Opening scene styles"
+    },
+    "video/wg-pre-wedding.webm": {
+      "bytes": 6108450,
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    }
+  }
+}

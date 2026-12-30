@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "templateId": "wisteria-glasshouse",
+  "templateVersion": "1.0.0",
+  "locale": "id",
+  "coverTitle": "Undangan Pernikahan",
+  "greeting": {
+    "heading": "Sepatah Kata",
+    "text": "Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari pernikahan kami."
+  },
+  "closing": {
+    "heading": "Terima Kasih",
+    "text": "Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu. Terima kasih telah menjadi bagian dari musim semi kisah kami.",
+    "source": "#KiranaRakaBersemi"
+  },
+  "couple": {
+    "bride": {
+      "name": "Kirana",
+      "fullName": "Kirana Ayudia",
+      "parents": "Putri dari Bapak Hadi Santoso dan Ibu Laras Wening",
+      "photo": "/assets/renderers/wisteria-glasshouse/images/wg-demo-bride.webp",
+      "instagram": "@kirana.contoh"
+    },
+    "groom": {
+      "name": "Raka",
+      "fullName": "Raka Pradipta",
+      "parents": "Putra dari Bapak Wisnu Pradipta dan Ibu Sekar Ayu",
+      "photo": "/assets/renderers/wisteria-glasshouse/images/wg-demo-groom.webp",
+      "instagram": "@raka.contoh"
+    },
+    "hashtag": "#KiranaRakaBersemi",
+    "quote": "Cinta tidak tumbuh dalam semalam; ia dirawat setiap hari, seperti taman yang kami sirami bersama."
+  },
+  "events": {
+    "akad": {
+      "title": "Akad Nikah",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "09:00 WIB",
+      "venue": "Rumah Kaca Wisteria",
+      "address": "Jl. Contoh Kebun Raya No. 7, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T09:00:00+07:00",
+      "endISO": "2027-04-10T10:00:00+07:00"
+    },
+    "resepsi": {
+      "title": "Resepsi",
+      "day": "Sabtu",
+      "date": "10 April 2027",
+      "time": "11:00 – 14:00 WIB",
+      "venue": "Rumah Kaca Wisteria",
+      "address": "Jl. Contoh Kebun Raya No. 7, Bogor. Lokasi ilustratif",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bogor",
+      "startISO": "2027-04-10T11:00:00+07:00",
+      "endISO": "2027-04-10T14:00:00+07:00"
+    }
+  },
+  "weddingDate": "2027-04-10T09:00:00+07:00",
+  "gallery": [
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-1.webp",
+      "alt": "Foto ilustratif: berjalan di taman"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-2.webp",
+      "alt": "Foto ilustratif: potret di bangku batu"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-3.webp",
+      "alt": "Foto ilustratif: di depan rumah kaca"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-4.webp",
+      "alt": "Foto ilustratif: detail genggaman tangan"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-5.webp",
+      "alt": "Foto ilustratif: tertawa dengan buket"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-6.webp",
+      "alt": "Foto ilustratif: di tepi pagar batu"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-7.webp",
+      "alt": "Foto ilustratif: menari di bawah wisteria"
+    },
+    {
+      "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-8.webp",
+      "alt": "Foto ilustratif: bersandar di bahu"
+    }
+  ],
+  "music": {
+    "src": "/assets/renderers/wisteria-glasshouse/audio/wg-garden-waltz.wav",
+    "file": "",
+    "title": "Spring Path",
+    "artist": "Contoh · Komposisi demo orisinal"
+  },
+  "loveStory": [
+    {
+      "chapter": "Pertemuan Pertama",
+      "year": "2021",
+      "description": "Kami pertama kali bertemu di rumah kaca kecil saat pameran anggrek, berebut melihat bunga yang sama.",
+      "image": "/assets/renderers/wisteria-glasshouse/images/wg-demo-story-1.webp"
+    },
+    {
+      "chapter": "Tumbuh Bersama",
+      "year": "2023",
+      "description": "Musim demi musim kami belajar merawat satu sama lain dengan sabar, seperti merawat bunga.",
+      "image": "/assets/renderers/wisteria-glasshouse/images/wg-demo-story-2.webp"
+    },
+    {
+      "chapter": "Janji di Taman",
+      "year": "2026",
+      "description": "Di antara jendela-jendela lengkung yang bermandi cahaya, sebuah pertanyaan sederhana dijawab dengan sepenuh hati.",
+      "image": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-7.webp"
+    }
+  ],
+  "dressCode": {
+    "theme": "Taman Musim Semi",
+    "description": "Kami akan berbahagia bila Anda hadir mengenakan warna-warna pernikahan kami.",
+    "colors": [
+      {
+        "hex": "#B9A8D6",
+        "name": "Lilac"
+      },
+      {
+        "hex": "#E8B9C2",
+        "name": "Merah muda pucat"
+      },
+      {
+        "hex": "#A9BEDF",
+        "name": "Biru hydrangea"
+      },
+      {
+        "hex": "#A8B09A",
+        "name": "Hijau sage"
+      }
+    ],
+    "avoid": [
+      "Putih pengantin"
+    ]
+  },
+  "bankAccounts": [
+    {
+      "bank": "BANK DEMO",
+      "name": "DEMO · Jangan melakukan transfer",
+      "number": "0000 0000 0000"
+    }
+  ],
+  "rundown": {
+    "akad": [
+      {
+        "time": "08.30",
+        "title": "Kedatangan keluarga"
+      },
+      {
+        "time": "09.00",
+        "title": "Akad nikah"
+      },
+      {
+        "time": "10.00",
+        "title": "Doa dan foto bersama"
+      }
+    ],
+    "resepsi": [
+      {
+        "time": "11.00",
+        "title": "Penyambutan tamu"
+      },
+      {
+        "time": "11.30",
+        "title": "Potong kue dan sambutan"
+      },
+      {
+        "time": "12.00",
+        "title": "Sesi foto"
+      },
+      {
+        "time": "13.00",
+        "title": "Dansa pertama"
+      }
+    ]
+  },
+  "turutMengundang": [
+    {
+      "name": "Keluarga Besar Bapak Hadi Santoso",
+      "note": "Keluarga mempelai wanita"
+    },
+    {
+      "name": "Keluarga Besar Bapak Wisnu Pradipta",
+      "note": "Keluarga mempelai pria"
+    }
+  ],
+  "sections": {
+    "order": [
+      "cover",
+      "greeting",
+      "couple",
+      "akad",
+      "resepsi",
+      "dresscode",
+      "rundown",
+      "gallery",
+      "lovestory",
+      "video",
+      "rsvp",
+      "gift",
+      "turut",
+      "closing"
+    ],
+    "enabled": {
+      "cover": true,
+      "greeting": true,
+      "couple": true,
+      "akad": true,
+      "resepsi": true,
+      "dresscode": true,
+      "rundown": true,
+      "gallery": true,
+      "lovestory": true,
+      "video": true,
+      "rsvp": true,
+      "gift": true,
+      "turut": true,
+      "closing": true
+    }
+  },
+  "rsvp": null,
+  "theme": {
+    "colors": {
+      "bg": "#F4F0EA",
+      "surface": "#FDFBF7",
+      "surface2": "#ECE6EE",
+      "text": "#4A4536",
+      "textMuted": "#76705E",
+      "textDim": "#A09885",
+      "accent": "#6E7447",
+      "gold": "#C9B07A",
+      "goldLight": "#E8DCC0",
+      "goldDim": "#8F7B4B"
+    },
+    "typography": {
+      "displayFont": "Cormorant Garamond",
+      "bodyFont": "Cormorant Garamond",
+      "scriptFont": "Imperial Script"
+    }
+  },
+  "entitlements": {
+    "photos": null,
+    "story": true,
+    "video": true,
+    "customMusic": true,
+    "customStyle": true,
+    "shipping": true
+  },
+  "timeZone": "Asia/Jakarta",
+  "shareUrl": "",
+  "giftShipping": {
+    "recipient": "Penerima contoh",
+    "address": "Alamat ilustratif. Jangan mengirim hadiah",
+    "notes": "Data ini hanya untuk preview desain."
+  },
+  "demoVideo": "/assets/renderers/wisteria-glasshouse/video/wg-pre-wedding.webm",
+  "shareMessage": "Kami mengundang Anda merayakan hari bahagia Kirana dan Raka di rumah kaca wisteria.",
+  "sectionPhotos": {
+    "cover": [
+      {
+        "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-couple.webp",
+        "alt": "Foto ilustratif pasangan di taman"
+      }
+    ],
+    "video": [
+      {
+        "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-poster.webp",
+        "alt": "Poster video pre-wedding ilustratif"
+      }
+    ],
+    "closing": [
+      {
+        "src": "/assets/renderers/wisteria-glasshouse/images/wg-demo-gallery-7.webp",
+        "alt": "Foto ilustratif menari di taman"
+      }
+    ]
+  },
+  "rsvpDeadline": "2027-04-03"
+}

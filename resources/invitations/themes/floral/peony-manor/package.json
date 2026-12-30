@@ -1,0 +1,9 @@
+{
+  "name": "contoh-peony-manor",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../../../js/build/build-renderers.mjs peony-manor",
+    "typecheck": "node typecheck.mjs"
+  }
+}

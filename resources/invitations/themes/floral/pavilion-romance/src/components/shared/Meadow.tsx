@@ -1,0 +1,3 @@
+import PaintedBotanical from "./PaintedBotanical";
+const SPRIGS=["TallSwayBloom1.webp","SwayLeafBranch.webp","TallSwayBloom2.webp","SwayVineSprig.webp"];
+export default function Meadow({sprigs=7,zIndex=1}:{sprigs?:number;zIndex?:number}) {const count=Math.max(0,Math.min(12,Math.floor(sprigs)));return <div className="pavilion-meadow" data-enter="bottom" aria-hidden="true" style={{zIndex}}>{Array.from({length:count},(_,i)=><PaintedBotanical key={i} file={SPRIGS[i%SPRIGS.length]} sway={i%5} className="pavilion-meadow-sprig" style={{left:count===1?"40%":`${i/(count-1)*90-8}%`,width:70+i%3*14,height:150+i%3*24}}/>)}</div>;}

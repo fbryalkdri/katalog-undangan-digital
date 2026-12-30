@@ -1,0 +1,35 @@
+/* Ivory Swan Garden opening: the first frame of the renderer's cover stage — the garden painting, the
+   spaced-capital invitation and script names, and the closed pearl envelope with its gold seal — plus
+   the guest's name and the button. Geometry matches the stage (a 702 × 1300 composition) exactly, so on
+   "Buka Undangan" the copy and button fade (350ms) while the whole scene dissolves (450ms from 150ms)
+   onto the identical stage underneath, which then lifts the seal and opens the flap. */
+.contoh-opening[data-cover=ivory-swan-garden]{--isgo-ink:#6E5145;--isgo-muted:#7A5E52;--isgo-cream:#FBF8F1;background:#F3EEE2!important;color:var(--isgo-ink);overflow:hidden;opacity:1;transition:opacity .45s cubic-bezier(.45,0,.25,1) .15s,visibility 0s linear .6s}
+.contoh-opening[data-cover=ivory-swan-garden]::before,.contoh-opening[data-cover=ivory-swan-garden]::after{display:none!important}
+.contoh-opening[data-cover=ivory-swan-garden][data-state=leaving]{transform:none!important;opacity:0!important;pointer-events:none}
+.contoh-opening[data-cover=ivory-swan-garden][data-state=leaving] :is(.isgo-invite,.isgo-copy){opacity:0;transition:opacity .35s ease-in}
+.isgo-scene{position:relative;width:100%;height:100%;min-height:100dvh;overflow:hidden}
+.isgo-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.isgo-composition{position:absolute;left:50%;top:50%;width:min(100%,calc(100dvh*702/1300),520px);aspect-ratio:702/1300;translate:-50% -50%;container-type:inline-size}
+.isgo-composition>*{position:absolute}
+.isgo-copy{top:8.5%;left:6%;right:6%;z-index:1;display:grid;justify-items:center;gap:.6cqw;text-align:center;font-family:'Cormorant Garamond',Georgia,serif}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-caps{margin:0;font:500 3.3cqw/1.6 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--isgo-muted)}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-caps-large{font-size:5.6cqw;letter-spacing:.1em;line-height:1.1;color:var(--isgo-ink)}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-names{display:grid;margin:3cqw 0 0;max-width:none;font:400 13.5cqw/.95 'Great Vibes',cursive!important;letter-spacing:0!important;text-transform:none!important;color:var(--isgo-ink)!important;text-shadow:0 0 3cqw #FBF8F1,0 0 1cqw #FBF8F1}
+.isgo-names span:first-child{translate:-9% 0}
+.isgo-names span:last-child{translate:9% 0}
+.isgo-amp{display:block;font-size:.55em;line-height:.9}
+.isgo-env{left:12.5%;top:43%;width:75%;height:28.8%;background:var(--isgo-paper) 50%/34cqw #ECE5D8}
+.isgo-env-back{z-index:2;border-radius:.6cqw;background-color:#E2D8C6;background-blend-mode:multiply;box-shadow:0 2.4cqw 4cqw -2cqw #4E3E3666}
+.isgo-env-front{z-index:5;background:linear-gradient(115deg,#FFFFFF59 0%,#FFFFFF00 38%,#FFFFFF2E 58%,#FFFFFF00 72%),var(--isgo-paper) 50%/34cqw #EFE9DD;clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%);filter:drop-shadow(0 -.3cqw .4cqw #5A463C30)}
+.isgo-env-front::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,#0000 49.55%,#5A463C3D 50%,#FFFFFF66 50.4%,#0000 50.9%),linear-gradient(to top left,#0000 49.55%,#5A463C3D 50%,#FFFFFF66 50.4%,#0000 50.9%),linear-gradient(#FFFFFF2E,#0000 40%,#5A463C1A);box-shadow:inset 0 0 0 .25cqw #FFFFFF59,inset 0 -1.6cqw 2cqw -1.6cqw #5A463C33}
+.isgo-env-flap{z-index:6;height:17.9%;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(160deg,#FFFFFF66,#FFFFFF00 45%),linear-gradient(#0000 55%,#5A463C24),var(--isgo-paper) 50%/34cqw #F1EBDF}
+.isgo-seal{left:42.5%;top:56.6%;width:15%;height:auto;z-index:7;filter:drop-shadow(0 .8cqw 1cqw #5A463C59)}
+.isgo-invite{left:8%;right:8%;top:74.5%;z-index:8;display:grid;justify-items:center;gap:.8cqw;padding:3.4cqw 4cqw 3cqw;border-radius:2cqw;background:radial-gradient(closest-side,#FBF8F1F2,#FBF8F1D9 70%,#FBF8F100);text-align:center}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-for{margin:0;font:600 3.2cqw/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.2em;text-transform:uppercase;color:var(--isgo-muted)}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-guest{margin:0;font:700 5cqw/1.3 'Cormorant Garamond',Georgia,serif;color:var(--isgo-ink);overflow-wrap:anywhere}
+.isgo-date{font:600 3.2cqw/1.4 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--isgo-muted)}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-button{min-height:46px;margin-top:1.6cqw;padding:12px 30px;border:0;border-radius:999px;background:var(--isgo-ink);color:var(--isgo-cream);font:600 16px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 12px 22px -14px #4E3E36;cursor:pointer}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-button:disabled{opacity:.6;cursor:progress}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-button:focus-visible{outline:2px solid var(--isgo-ink);outline-offset:4px}
+.contoh-opening[data-cover=ivory-swan-garden] .isgo-demo{margin:0;font:500 2.9cqw/1.4 'Cormorant Garamond',Georgia,serif;color:var(--isgo-muted)}
+@media (prefers-reduced-motion:reduce){.contoh-opening[data-cover=ivory-swan-garden]{transition:none}}

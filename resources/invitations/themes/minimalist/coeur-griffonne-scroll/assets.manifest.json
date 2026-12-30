@@ -1,0 +1,384 @@
+{
+  "templateId": "coeur-griffonne-scroll",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/coeur-griffonne-scroll",
+  "reference": "https://www.behance.net/gallery/248863097/sajt-priglashenie-na-svadbu-Wedding-invitation",
+  "referenceLimit": "Palette, type roles, the scalloped wine blocks, the record player, the memory game, the colour-chip dress-code slider, the programme with a travelling heart and the confetti were taken as ideas from the reference. No reference file, illustration, photograph, font or music is used: every illustration and photograph here is a new render, the song is an original composition, and the fonts are OFL.",
+  "replaceableSlots": "Every hand-drawn WebP keeps its role in its name (cg-frame-ribbon, cg-vinyl, cg-seal…). A new render with the same name, a transparent background and similar proportions replaces it without code changes; cg-frame-ribbon must keep an empty aperture of about 11% inset on the sides, 12.6% at the top and 5% at the bottom.",
+  "assets": {
+    "images/cg-frame-ribbon.webp": {
+      "width": 1000,
+      "height": 1362,
+      "bytes": 197592,
+      "sha256": "0d5c05d14f7e7895ac57660ab50008397cac0dd4de54a91476a1d5d687898207",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Bingkai pita bergelombang dengan pita di atas; lubangnya menampung foto sampul"
+    },
+    "images/cg-heart.webp": {
+      "width": 1100,
+      "height": 1005,
+      "bytes": 53070,
+      "sha256": "5d3e41e3b3a7e2a887ee29164ec6d592eb92146e622fd7ad136a3fa2da696a56",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Hati blush polos sebagai alas foto sampul dan foto mempelai"
+    },
+    "images/cg-heart-couple.webp": {
+      "width": 1100,
+      "height": 1011,
+      "bytes": 162748,
+      "sha256": "2629ea69d618778051ba943978000d916d03739f413751502096435fb9530a28",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Hati blush dengan pasangan berdansa untuk layar pembuka dan ikon"
+    },
+    "images/cg-bow.webp": {
+      "width": 700,
+      "height": 685,
+      "bytes": 63506,
+      "sha256": "03dbc730649c9d81120569ec9bd25ba3b28ecd95a057e6ad8eb845b141f195ee",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pita wine untuk sudut busana dan video"
+    },
+    "images/cg-couple-dance.webp": {
+      "width": 900,
+      "height": 992,
+      "bytes": 284282,
+      "sha256": "0a2679af9bb913000e26ff6e01a4b6280c709fe20227d3969c98363b44f09455",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pasangan berdansa di sampul piringan hitam"
+    },
+    "images/cg-venue.webp": {
+      "width": 1300,
+      "height": 794,
+      "bytes": 333392,
+      "sha256": "059ad341210184fd209aa431206702fef27297117931ef1f78afc6fd80ef9743",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sketsa vila tempat acara di bawah tanggal"
+    },
+    "images/cg-table.webp": {
+      "width": 1200,
+      "height": 948,
+      "bytes": 307904,
+      "sha256": "ec9f64cc95776a0e77cae226e15e8431a7418043cf9b3ac2cecb990c92f5f958",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Meja makan pesta di halaman terima kasih"
+    },
+    "images/cg-bouquet.webp": {
+      "width": 600,
+      "height": 886,
+      "bytes": 204848,
+      "sha256": "2d63bd09b2e99adcb73e952dae17758f6bea25aa1497091f2762ebee9240ca2f",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Buket untuk turut mengundang"
+    },
+    "images/cg-glasses.webp": {
+      "width": 700,
+      "height": 737,
+      "bytes": 115044,
+      "sha256": "c4c5dbb59a8f7f7231eb1dd97494081db4999563bfe14ae4522bcb07aad8c887",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gelas bersulang untuk resepsi dan susunan acara"
+    },
+    "images/cg-envelope.webp": {
+      "width": 1100,
+      "height": 733,
+      "bytes": 79858,
+      "sha256": "4c709dbb86c97400a13234728de8e44079d2c2447db71d79cbc6ae75ba8f8529",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Amplop bersegel untuk tanda kasih"
+    },
+    "images/cg-candle.webp": {
+      "width": 360,
+      "height": 922,
+      "bytes": 76008,
+      "sha256": "a862ce9ff45174207000ad9a6b28b805d48bf84367e115f5017a6f4023874529",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lilin berpita di samping sapaan"
+    },
+    "images/cg-hands.webp": {
+      "width": 1400,
+      "height": 506,
+      "bytes": 137176,
+      "sha256": "cb2c4f4febd801eeb633724ef57c8f5d41f88f076c1601212a26c4aee3574f7b",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Dua tangan hampir bersentuhan di penutup"
+    },
+    "images/cg-vinyl.webp": {
+      "width": 900,
+      "height": 899,
+      "bytes": 136086,
+      "sha256": "d30e7fd4d1bc485b6fee6739d36513b1a0bd31161cc7734b83976da9c4c1d139",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Piringan hitam pemutar musik dan tombol musik mini"
+    },
+    "images/cg-tonearm.webp": {
+      "width": 360,
+      "height": 1269,
+      "bytes": 65286,
+      "sha256": "704753a6852ee83233477695fdaa0be8f7f92560204c3a0c9a137c36fe6c24d2",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Lengan jarum pemutar musik"
+    },
+    "images/cg-bubble.webp": {
+      "width": 900,
+      "height": 575,
+      "bytes": 65272,
+      "sha256": "2ad64040ca7d5ae8ce9c2b04b7580999150fa08f51b8eea3c52a2e3ef6ebfce1",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Gelembung percakapan \"akhirnya!\" di sampul"
+    },
+    "images/cg-seal.webp": {
+      "width": 600,
+      "height": 675,
+      "bytes": 67716,
+      "sha256": "04516a69298717928287c3f4513a67a77f7fcfa722d0d4bf1e5b76e9c820a385",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Segel lilin di kartu RSVP"
+    },
+    "images/cg-sparkles.webp": {
+      "width": 507,
+      "height": 544,
+      "bytes": 35746,
+      "sha256": "fd44da0ca574f3d57c8371a0a2d85af245637071acff64ae664e8e3b588daf94",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Kilau kecil di pemutar musik dan kisah"
+    },
+    "images/cg-icon-rings.webp": {
+      "width": 300,
+      "height": 234,
+      "bytes": 23838,
+      "sha256": "6bdaa3a7406d52c8ce41eda26691cce5726ed333030d98a74c399e31d0c2c11c",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ikon cincin (akad, susunan acara)"
+    },
+    "images/cg-icon-cloche.webp": {
+      "width": 300,
+      "height": 288,
+      "bytes": 22724,
+      "sha256": "5572122219482efc14c98336aafa26a7f2be13c60920ef7631f7f346fec90e5b",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ikon makan malam (susunan acara)"
+    },
+    "images/cg-icon-cake.webp": {
+      "width": 300,
+      "height": 411,
+      "bytes": 39872,
+      "sha256": "69a5d4d26593f72c2820c56b2e255d902cb0ea95e812f1c1c7cbba300e6cb6a8",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ikon kue (susunan acara)"
+    },
+    "images/cg-icon-music.webp": {
+      "width": 300,
+      "height": 217,
+      "bytes": 24722,
+      "sha256": "0137117fc40d804a3fc24b46c372ac3f2129077368b9284fb380afd27e71cb1f",
+      "source": "Original ImageGen illustration for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ikon musik (susunan acara)"
+    },
+    "images/cg-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 105288,
+      "sha256": "3fe50f2d1c5b905220b15b355bebd4972a21fe226a3890811deb9013bbb82c15",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-cover.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 74448,
+      "sha256": "157426205b6a3d3a25fa2fd64ae7fe53f4733dbb1b3542a37703f316fa8ef5c8",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-1.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 93014,
+      "sha256": "bf3f16cd9fed70d7846f2c2b807019adb73168af6227df4025c7bc2ebf76c9b6",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-2.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 72020,
+      "sha256": "d98fdb2d5d9ad395a92a93437793031cab881d08a4102f94dd734a201609e445",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-3.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 78832,
+      "sha256": "4d57b30c67636e1aebdae74554f075b1e7d28b14502ec2776052d8f9de33d664",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-4.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 85188,
+      "sha256": "f9f3eb8f8fef4c97fdfcce7cf439848dc73b67e75ebc3bad791b9b27a14046ea",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-5.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 87750,
+      "sha256": "0e5071e18181f0cbd37989d2f32ccb3d9e40a8c3526563e94a19e0c5ab9a4584",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-gallery-6.webp": {
+      "width": 900,
+      "height": 900,
+      "bytes": 95820,
+      "sha256": "8f52ade12fe781092b22fa586bddd15016fc4261bc9334b4599760007c2cd42a",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 60840,
+      "sha256": "3ae88fdd0fa0dcbcd701af17d3d89c9f629185cce69de8919be75dc21fda59b5",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 96782,
+      "sha256": "5d531c7f20e216660c60ed968441eefb82143e4d3b960fe51f1b5e0240cd2a14",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 76046,
+      "sha256": "8745c10d918ef4f6b8c711f3be9211f5d8aa1d0cc28de867def46f31c280188f",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "images/cg-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 77402,
+      "sha256": "95c65abaeb0c64ae2d6059db0336d6a202b4676cf1215de570dba8721b1e1be5",
+      "source": "Original ImageGen photograph of a fictional couple for Coeur Griffonné (Codex render, 2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media"
+    },
+    "audio/cg-music-box.wav": {
+      "bytes": 920392,
+      "sha256": "d47fcf1fbc0d6b4edc304d23901c0a7378329936b5f6d3a121baf21188e74923",
+      "source": "Original music-box waltz synthesised for Coeur Griffonné (2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "video/cg-film.webm": {
+      "bytes": 2163618,
+      "sha256": "7b9a63a98fd9c097f0c5051a277630f22a36ec0119c4e314c9bb45ed790dda16",
+      "source": "Ken Burns slideshow of the Coeur Griffonné demo photographs, recorded for the template (2026-12-18)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "icon.png": {
+      "bytes": 28576,
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f",
+      "source": "resources/invitations/themes/floral/salvia-scroll/public/icon.png",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Renderer icon (Contoh logo silhouette, also the brand-footer mask)"
+    },
+    "opening.css": {
+      "bytes": 6821,
+      "sha256": "e58ec26afbecd2f79cf1826db228f100c39804fb215bf86e47f6ad6cae8f20ee",
+      "source": "Written for Coeur Griffonné",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Opening scene styles"
+    },
+    "type/Prata-latin.woff2": {
+      "bytes": 19224,
+      "sha256": "1b85a8c794709747c9f689b791984c430a2d9716a5cf9440d955bd7d20dad9d0",
+      "source": "Google Fonts, Prata (latin subset)",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Prata headings (SIL OFL 1.1, see type/Prata-OFL.txt)"
+    },
+    "type/Caveat-latin.woff2": {
+      "bytes": 50904,
+      "sha256": "edbfb1a768829d4e85127cd327e59faaec9701cb043e96430938f1f66acf009f",
+      "source": "Google Fonts, Caveat variable (latin subset)",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Caveat handwritten notes (SIL OFL 1.1, see type/Caveat-OFL.txt)"
+    },
+    "type/Prata-OFL.txt": {
+      "bytes": 4476,
+      "sha256": "1e055d25bde41906cc2e1a08bc156e7776d5084e1640d75dbd0065a937b488e3",
+      "source": "github.com/google/fonts ofl/prata/OFL.txt",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Font licence"
+    },
+    "type/Caveat-OFL.txt": {
+      "bytes": 4385,
+      "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+      "source": "github.com/google/fonts ofl/caveat/OFL.txt",
+      "licenseStatus": "ofl-1.1",
+      "purpose": "Font licence"
+    }
+  }
+}

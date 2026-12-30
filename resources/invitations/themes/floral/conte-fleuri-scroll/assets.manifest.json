@@ -1,0 +1,526 @@
+{
+  "templateId": "conte-fleuri-scroll",
+  "version": "1.0.0",
+  "basePath": "/assets/renderers/conte-fleuri-scroll",
+  "reference": "assets/bloomshire-floral/design.md",
+  "referenceLimit": "Layout, palette rhythm and motion were measured from the reference. No reference file is copied; every painted slot is an original ImageGen illustration rendered for Conte Fleuri and every baroque ornament is newly drawn as SVG.",
+  "replaceableSlots": "Each painted WebP keeps its role in its name (cf-cover-garden, cf-willow, cf-bluebell…). A new render with the same name and similar proportions replaces it without code changes.",
+  "assets": {
+    "audio/cf-valse-fleurie.wav": {
+      "bytes": 6941812,
+      "sha256": "25314ab6cbf14853d4452918745394381232a9d21b73fe6f9685b79e4e94710b",
+      "source": "Original composition for Conte Fleuri: harp and celesta waltz synthesised from code (2026-12-16), no samples",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    },
+    "images/cf-bluebell.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 191338,
+      "sha256": "4767d468ae5c855546045b59d68f25c28038a05ac30545588bce17e10fd20817",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 70a7b1d8, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-bouquet-left.webp": {
+      "width": 532,
+      "height": 560,
+      "bytes": 170798,
+      "sha256": "ac6b5d81e11aa6b1d1954d3242ca155af9124ce5039dfefe39f7e496aafadbc9",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render de3dbab4, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-bouquet-right.webp": {
+      "width": 532,
+      "height": 560,
+      "bytes": 119958,
+      "sha256": "1c23e2c5d55414ccbee3d26feaf90b2dd45cfd29a7748ab5fb713a55c7322488",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render cc8aac9f, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-butterfly-lilac.webp": {
+      "width": 320,
+      "height": 226,
+      "bytes": 30856,
+      "sha256": "3413d91d4a6623c8a1e43d3255650bce797bae6c303a9bc8c7ab77b2dbc8fc8a",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 41e219ae, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-butterfly-pink.webp": {
+      "width": 320,
+      "height": 226,
+      "bytes": 21040,
+      "sha256": "6b852f6fc9b865c2fdc50d458a029d400d63750ee1e537ee4da30e2b91fe102c",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render d9ffe875, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-castle.svg": {
+      "bytes": 744,
+      "sha256": "5c06f9223dad16d86a46dee98fc45ebf9b9952a76fa9501fa4a44083d56cc559",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Distant castle silhouette"
+    },
+    "images/cf-climbing-rose.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 142218,
+      "sha256": "de963a62ecda3632267e65a21f9e190f18b355518540dda07d03f70e0f969fbd",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 0851d05b, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-corner.svg": {
+      "bytes": 528,
+      "sha256": "acec2dbca29ba921f78f32f53b9a43e240ff4d944f2fb10303ce4244f858cc02",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Opening and finale gold line corner"
+    },
+    "images/cf-cover-garden.webp": {
+      "width": 1000,
+      "height": 1500,
+      "bytes": 109752,
+      "sha256": "4d1bf1b927190af41bee94dabd37bc6ced1efa5e2b499771319f00e23c2a4613",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 5acb6a1f, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-crest.svg": {
+      "bytes": 1304,
+      "sha256": "4e6b441f38aea0ab4a8fa038a69cb9cb7c6ba9e088ea939cb17eb9cccbef5973",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Crown over the monogram cartouche"
+    },
+    "images/cf-crown-pattern.svg": {
+      "bytes": 370,
+      "sha256": "8181889bf275c196d02a660aa3a87bd9c58354f319be1b7d0e98ab0df2a8b825",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Crown watermark tile for sage pages"
+    },
+    "images/cf-curtain.svg": {
+      "bytes": 748,
+      "sha256": "0010d3f788c3f82dd96abd211102fd7f4cb719c7e997bfba1092f2b4394c9100",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Blush stage curtain drape"
+    },
+    "images/cf-cut-frame.svg": {
+      "bytes": 1551,
+      "sha256": "f3247d1f87a09a94dc491f7b26bc290c6965e6c949800e41d24ea86d71e8fb81",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Paper-cut sage photo frame"
+    },
+    "images/cf-cut-mask.svg": {
+      "bytes": 275,
+      "sha256": "ec97d49237323ad558aea18a49f0c213bc93014a5dbd6a60a8e43001b6e55398",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Window mask of the paper-cut frame"
+    },
+    "images/cf-demo-bride.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 91930,
+      "sha256": "32a4f82fa4dfe9306ae408a23aa749046e9b31e6a2d180b2775c26c7576cfae4",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-bride.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-couple.webp": {
+      "width": 1024,
+      "height": 1536,
+      "bytes": 105576,
+      "sha256": "46a799dfeeb062fa3fa9e2911055410df2855f7f2e5c9f12c258ca411a8afbe0",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-couple.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-1.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 97894,
+      "sha256": "9d4b54161861a36858459febc967cdb156258de99deb074abdf3e3d57b2ce8c9",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-2.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 53870,
+      "sha256": "a83ab1818dfd569db4a3a82c2786dc7d7e98982fb7b6f48b795b8d3c20785eff",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-3.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 89490,
+      "sha256": "7df56765f15d513f2c9d1d92ca852a3bf4a2f213bc02c9abbb911ab6729e193b",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-3.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-4.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 37798,
+      "sha256": "740bd8060e7dbf4163318e33f13821d692be470eaa6566911a6608646e1aae1e",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-4.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-5.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 41786,
+      "sha256": "36f17b0bcef948856516759b45b4748a8644c7f1b39c1efa788183eb377a22ed",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-5.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-6.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 88650,
+      "sha256": "ddeac8b049c01a7ac03e2eb4104fa268f4740ed1d4813d7f0cb7fbfe0b2ae070",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-6.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-7.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 68642,
+      "sha256": "aac40cb963f2e42d33916ab8693688e88ef56c3a73a73afb874f1f5b69b27a26",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-7.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-gallery-8.webp": {
+      "width": 768,
+      "height": 512,
+      "bytes": 27266,
+      "sha256": "70fd36b84fe53c8e7043fa01fc1012dda09a86858cfbf15c435449d080fef597",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-gallery-8.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-groom.webp": {
+      "width": 900,
+      "height": 1350,
+      "bytes": 50698,
+      "sha256": "dc3d24788d00f0294c9881d829ca75486d296ee7561878176ecf6449995d68b8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-groom.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-poster.webp": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 111224,
+      "sha256": "0f5537cc3d7280d186c70d3b7c95dc64e0c60e65873ef5ba89e636037fcfc2a8",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-poster.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-story-1.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 109966,
+      "sha256": "d3ed003e9b3254a9a73c63eedb6c31e6b20015441937aed475edc08629e1e5ae",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-1.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-demo-story-2.webp": {
+      "width": 1086,
+      "height": 724,
+      "bytes": 75754,
+      "sha256": "e023402d023efe413a33645559d8e45f336f6bfe7d1d82c5841b71df400372bb",
+      "source": "resources/invitations/themes/floral/flower-garden/public/images/fg-demo-story-2.webp",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only illustrative media; never inserted into empty customer uploads"
+    },
+    "images/cf-divider.svg": {
+      "bytes": 378,
+      "sha256": "79509c9fffb6e1d3c49e1178dbcc3109c98e89e8f56318be307d8e2587871b89",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Gold scroll divider"
+    },
+    "images/cf-garland-blossom.webp": {
+      "width": 590,
+      "height": 206,
+      "bytes": 53944,
+      "sha256": "ab5580caaa22c30e252609cf07d84022f153f451e1b9b739f1120be3c1902074",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 0ac11227, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-garland-peony.webp": {
+      "width": 596,
+      "height": 248,
+      "bytes": 83190,
+      "sha256": "ecfc53214aecf2bf72ff21b1df12a67199ca5210cfe28793038843f4576d6fcd",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 580fe421, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-garland-wild.webp": {
+      "width": 578,
+      "height": 236,
+      "bytes": 120666,
+      "sha256": "9bca6d962ebdc672fbd13040bad4e2eeab95f92362aaca0bb49cf0a473975b6f",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 93a2cd77, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-gazebo.webp": {
+      "width": 760,
+      "height": 793,
+      "bytes": 305404,
+      "sha256": "15cf0752c3293eb664012bfb4a19f61b53c0e48bce2f1d5d520a7d1a5b3d8a34",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 8ae9b068, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-hanging-blossom.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 207002,
+      "sha256": "37e81c27b4c8ffc4f455a32eb716dbb2c5b1b260eadf313490ffe7a2816a74b5",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render cc07e4f6, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-hollyhock.webp": {
+      "width": 536,
+      "height": 588,
+      "bytes": 76562,
+      "sha256": "95a4ab365b69c3cfc8efff867c8045f94d5964d935a939bb053361a67e545898",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render b8826402, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-hydrangea.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 172838,
+      "sha256": "cae26accbaad912b1539963cf9ac7753d8a4ebcfc09bc053e5731643910172d1",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 8eced48a, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-leaf-sprig.webp": {
+      "width": 526,
+      "height": 542,
+      "bytes": 102502,
+      "sha256": "720f1b6e949cf24f50aed5ff147af618c718c08f1752509c09a4ecd91ea9d914",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render cfd97e9d, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-mirror.svg": {
+      "bytes": 1301,
+      "sha256": "f9183590038dfdb0203aeaf177096eb6e31bec6a640c67713f3a9a662b027311",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Gilt rococo mirror for the cover photo"
+    },
+    "images/cf-peony-cluster.webp": {
+      "width": 546,
+      "height": 554,
+      "bytes": 130726,
+      "sha256": "b79951c77b5b47a8003231143a72fd1d3e08e09b8860c5d7d876f2503173ba7d",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 8085037c, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-peony-rose.webp": {
+      "width": 760,
+      "height": 507,
+      "bytes": 107332,
+      "sha256": "0527407db7e7b499e9744b1fbdc2dc752bb79369250c5075e73f1c8089c647c2",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 9d20459c, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-peony.webp": {
+      "width": 598,
+      "height": 532,
+      "bytes": 108408,
+      "sha256": "81c1244714a14e2022a7f62226347aee4b91cd3fd6a2856f800816e71dc8e942",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render f9b93d6e, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-ribbon-bow.webp": {
+      "width": 1120,
+      "height": 440,
+      "bytes": 130560,
+      "sha256": "052b77c29b91940e48804760b3bacda22e10ad99bf5a20b3a9308becbde411b2",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 69a0c8ea, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-rococo-corner.svg": {
+      "bytes": 846,
+      "sha256": "0cb256d6529a7114faea5054b62af2d490bb9f9e14e1e61ac5fea5e01dc5b0ee",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Heavy rococo corner for love-story photos"
+    },
+    "images/cf-rose-corner.webp": {
+      "width": 760,
+      "height": 760,
+      "bytes": 177804,
+      "sha256": "c27de970a22794ab0a84820a1d0b2c469416c0456c0f3a7fff71b91a5e956d5f",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 096dc234, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-rose-garland.webp": {
+      "width": 1500,
+      "height": 500,
+      "bytes": 230196,
+      "sha256": "336abce5783dff86ecbf437844b937430b1bd22c97672ba1786dfbbdf9a3cd66",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render e874f89f, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-rose.webp": {
+      "width": 880,
+      "height": 880,
+      "bytes": 225994,
+      "sha256": "c41d0a319d78b4b8835aeae510b53fbf38abc44f8f3fc8af80fe36a1f03f6183",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 02754f87, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-satin.svg": {
+      "bytes": 546,
+      "sha256": "ad94212b4a7dfd5794386b6cb7dcc8b5cab224970cf530fe8a00bd62a62b2e69",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Olive satin ribbon"
+    },
+    "images/cf-scallop-frame.svg": {
+      "bytes": 4735,
+      "sha256": "da30fd44df0361ae6e03b88e3aa45bc028e71acdc6e5e020ddfc9df86ca18aa7",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Scalloped blush and sage portrait frame"
+    },
+    "images/cf-scroll-corner.svg": {
+      "bytes": 419,
+      "sha256": "d6b381172dc606361467d63d5996e392ecffd814839746938736ff6205f8e19e",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Gold scroll corner for cards"
+    },
+    "images/cf-stem-cosmos.webp": {
+      "width": 292,
+      "height": 588,
+      "bytes": 67674,
+      "sha256": "af0735864b9d643e3f31ce989fa481f8f1249e9be1ccf05fe0906827bbd49d23",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 3ace8ff6, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-stem-delphinium.webp": {
+      "width": 300,
+      "height": 610,
+      "bytes": 70524,
+      "sha256": "b6cc4dce0a1d86fac06d73051b7602ca5ca5fbef82855959105f5fca4fa6bac7",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 3986fbe9, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-stem-foxglove.webp": {
+      "width": 348,
+      "height": 610,
+      "bytes": 71578,
+      "sha256": "9d87efb568f04771b448cba2927dce6b17ee92c837d80313290fbd7bffd8007e",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 9b7af87e, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-stem-iris.webp": {
+      "width": 376,
+      "height": 608,
+      "bytes": 56646,
+      "sha256": "ec2123141c20cbc5231a9028380fc12cc1299c381038cfd040fb20975773f5d3",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 0063e574, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-stem-lavender.webp": {
+      "width": 232,
+      "height": 604,
+      "bytes": 60096,
+      "sha256": "ed819768c0e1c9e28b945be2c0e8daaec2e0e4a31dbf6867f70fab38d18ab68f",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 0bd98671, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-swan-1.webp": {
+      "width": 520,
+      "height": 384,
+      "bytes": 67848,
+      "sha256": "aaa0665af229ace34e61ba32ae19391a41331955c9ea232e5b0f6a29cf4c2171",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 825133f4, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-swan-2.webp": {
+      "width": 520,
+      "height": 360,
+      "bytes": 56172,
+      "sha256": "9ab623578f6eaf26d0d900ad588e12d325a28a990b59ff925b301abcbbd7cd72",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 81dcb73e, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-tulips.webp": {
+      "width": 612,
+      "height": 312,
+      "bytes": 86954,
+      "sha256": "541dc50336267269a234e5788ef06e7d844687dd13cf58acd2ea0b911a13daa4",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 0efa8234, 2026-12-18, detail pass)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "images/cf-valance.svg": {
+      "bytes": 570,
+      "sha256": "5bf1152e0fd14604a97e397daf24f91d8a5066c96f04e21a60cadab5e07ddc7c",
+      "source": "Hand-drawn vector for Conte Fleuri",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Swagged curtain valance"
+    },
+    "images/cf-willow.webp": {
+      "width": 600,
+      "height": 900,
+      "bytes": 151830,
+      "sha256": "e0295117b31a639879de7cbd50aaae73ee11aa09e61b24383e96fa9173e2fcb3",
+      "source": "Original ImageGen illustration for Conte Fleuri (Codex render 60c55013, 2026-12-16)",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Painted illustration for Conte Fleuri"
+    },
+    "video/cf-pre-wedding.webm": {
+      "bytes": 6108450,
+      "source": "resources/invitations/themes/floral/flower-garden/public/video/fg-pre-wedding.webm",
+      "licenseStatus": "contoh-owned",
+      "purpose": "Catalog-only demo media"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "templateId": "balairung-seri",
+  "assets": {
+    "audio/bs-malam-berinai.wav": {
+      "source": "Contoh demo media",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 512044,
+      "sha256": "5f9ab3b659daecf3e17ff4785f311fe7999223984d0c9236a0077d872821551f"
+    },
+    "icon.png": {
+      "source": "Contoh demo media",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 28576,
+      "sha256": "e8cd58eb54f10f04b64ae6e56959329ddf08de61bd3e519a629b0eafbaa8f59f"
+    },
+    "images/bs-border.webp": {
+      "width": 1560,
+      "height": 104,
+      "bytes": 37002,
+      "sha256": "3b4e96b9e13c3898f5ed6bc2303a600f0d465e6ce77e25574452452d1cd9e2c6",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Pucuk rebung dari benang emas"
+    },
+    "images/bs-cloth.webp": {
+      "width": 460,
+      "height": 637,
+      "bytes": 12538,
+      "sha256": "9b157403235dbaa2d43da6fc9b516cd35f15827f69b2b789e8ef98c128a930f2",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Songket putih terlipat, diwarnai sesuai palet busana"
+    },
+    "images/bs-court-wide.webp": {
+      "width": 1800,
+      "height": 1200,
+      "bytes": 62460,
+      "sha256": "b28b698defbca0f8569f932620d11e7a44f1c453b850a1b8160892c5d6a6dca9",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Balai Melayu di malam hari, layar lebar"
+    },
+    "images/bs-court.webp": {
+      "width": 1200,
+      "height": 1800,
+      "bytes": 73502,
+      "sha256": "5d852130622128cd21a05555a8a1e291042befd27c737da4bcf1b6ecfc0db02b",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Balai Melayu di malam hari, layar tegak"
+    },
+    "images/bs-crest.webp": {
+      "width": 720,
+      "height": 95,
+      "bytes": 14306,
+      "sha256": "d1df769f8b67b2fe58e40c28d476fb2ade825c0ff266592edaa1c3a29dfe6e5b",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tampuk manggis dan sulur awan larat emas tipis"
+    },
+    "images/bs-door.webp": {
+      "width": 900,
+      "height": 1800,
+      "bytes": 55928,
+      "sha256": "38379b7e26d7abbda0b7ee721d762c0e1703a0c8e976044499c88ac88c78a641",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Daun pintu kayu gelap dengan garis emas"
+    },
+    "images/bs-hall-wide.webp": {
+      "width": 1800,
+      "height": 1200,
+      "bytes": 56908,
+      "sha256": "3fa39622d2c06dca80a001d46dd506dc0408246cb845749d32603d6156f24158",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ruang pelaminan gading, layar lebar"
+    },
+    "images/bs-hall.webp": {
+      "width": 1200,
+      "height": 1800,
+      "bytes": 69996,
+      "sha256": "43e916619c8739f28044757cc4f1a4807d5568db65c19a0dea3235a52480cdf1",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Ruang pelaminan gading, layar tegak"
+    },
+    "images/bs-photo-bride.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 213186,
+      "sha256": "17b7253ea5b9d2307455651772e63e778610d87e8a152e50100bda8825d38bc3",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-cafe.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 103222,
+      "sha256": "9cb4081fae972ac61ec6e2484764e1820a6e6023cc5f8c84fbaadba43ec6978b",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-couple.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 242064,
+      "sha256": "e6870acd9364545005794bcbffd03f61fda32b7e598bb7a8461f1897c96de920",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-groom.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 171978,
+      "sha256": "3092e8aaa4ea79d52ba067c0953d15d09645947cf787700970942e6585e5cb0c",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-hands.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 236056,
+      "sha256": "795dec8cd30ec42ef13f6b5981bdab3a19774c3238d05649d1bd29f3297b39df",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-laugh.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 248638,
+      "sha256": "f2bf48182741e453c7fb3eaddee17c512fd0a0f501fe30c0679c0c1aba609b7b",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-river.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 109194,
+      "sha256": "79435c75d5d48c5dbb335ca55f30c4e9b0b0ff16e71b0a40cfb1dd2e49c89ac9",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-seated.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 348130,
+      "sha256": "3ee263b513beba06cb2b4d45d77cb27b9ab7fa2a15494d0e7916f361bc75a41f",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-walk.webp": {
+      "width": 1200,
+      "height": 800,
+      "bytes": 179980,
+      "sha256": "2d55104c80631ca353e889b6cf0f2218863360c5151d59514d5b793548261242",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-photo-window.webp": {
+      "width": 900,
+      "height": 1200,
+      "bytes": 208448,
+      "sha256": "1f4e6482e211381f5ca3e3adccabf471cf9ab2323cdc222b7fc7e25214b24af7",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Foto demo pasangan fiktif"
+    },
+    "images/bs-shutter.webp": {
+      "width": 480,
+      "height": 960,
+      "bytes": 11714,
+      "sha256": "c2a878b12f879692a8669bd05dc885fa935605cc67d1631bdd6d65bf521b06b3",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Daun jendela dengan panel tebuk awan larat"
+    },
+    "images/bs-songket.webp": {
+      "width": 920,
+      "height": 920,
+      "bytes": 27728,
+      "sha256": "6be7444a7c031c31f0d9181f555c1abbcf8464e9dfa39c96f80b5a9f24805f70",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Sutra gelap bertabur tampuk manggis untuk halaman"
+    },
+    "images/bs-tepak.webp": {
+      "width": 860,
+      "height": 507,
+      "bytes": 37930,
+      "sha256": "c946c238f8fd39b6bcb26d5f220b807860a8512875d6122e601d57c2c483c504",
+      "source": "Original ImageGen illustration for Balairung Seri (Codex render, December 2026)",
+      "licenseStatus": "contoh-owned",
+      "status": "rendered",
+      "purpose": "Tepak sirih untuk tanda kasih"
+    },
+    "opening.css": {
+      "licenseStatus": "contoh-owned",
+      "status": "authored",
+      "purpose": "Gaya layar pembuka",
+      "bytes": 4569,
+      "sha256": "fd9f25be3f13b99285b77fcdc2fcc678cde63f51396cc1de8a09b0aa39a5961f"
+    },
+    "video/bs-pre-wedding.webm": {
+      "source": "Contoh demo media",
+      "licenseStatus": "contoh-owned",
+      "status": "supplied",
+      "purpose": "Media demo ilustratif",
+      "bytes": 3658769,
+      "sha256": "2c28be654c578a1f0684824cd72651d9835f368a35548a524ab4128bc966187e"
+    }
+  }
+}
